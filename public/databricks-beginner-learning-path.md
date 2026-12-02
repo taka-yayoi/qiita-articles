@@ -7,7 +7,7 @@ tags:
   - Databricks
   - 生成AI
 private: false
-updated_at: '2025-11-22T09:33:58+09:00'
+updated_at: '2026-12-02T12:42:31+09:00'
 id: 1fe076a0f87a7442d39a
 organization_url_name: databricks
 slide: false
@@ -15,6 +15,12 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+:::note info
+2026年12月に、現在の環境に合わせた新しい学習ガイドを書きました。これから学び始める方はこちらをご覧ください。
+
+[【2027年版】Databricks初心者のための学習ガイド: Genie Code に作らせて学ぶ、やりたいこと別のロードマップ](https://qiita.com/taka_yayoi/items/81b6578681e0e02c139a)
+:::
+
 ## Databricksとは？
 
 **Databricks = データ分析・機械学習・生成AIのための統合クラウドプラットフォーム**
