@@ -1,0 +1,76 @@
+{
+ "quick_links": [
+  {
+   "title": "Databricksセミナー・ハンズオンまとめページ",
+   "url": "https://qiita.com/taka_yayoi/items/68452723299f90d3c3b8",
+   "description": "開催予定と開催済みのイベント"
+  },
+  {
+   "title": "Databricksリリースノート(毎日更新)",
+   "url": "https://qiita.com/taka_yayoi/items/57923e2d159a65a22118",
+   "description": "製品の更新情報"
+  },
+  {
+   "title": "生成AIによるDatabricks最新記事まとめ",
+   "url": "https://qiita.com/taka_yayoi/items/2af61d3fa992a589ec26",
+   "description": "過去30日のDatabricks記事の要約"
+  },
+  {
+   "title": "JEDAIもくもく会まとめページ",
+   "url": "https://qiita.com/taka_yayoi/items/9fd0176dca136264a8b5",
+   "description": "もくもく会の予定と開催レポート"
+  }
+ ],
+ "sections": [
+  {
+   "page": "matome1",
+   "heading": "# 登壇・コミュニティ",
+   "before": "# Databricksチュートリアル"
+  },
+  {
+   "page": "matome1",
+   "heading": "# 振り返り・見解",
+   "before": "# Databricksチュートリアル"
+  },
+  {
+   "page": "matome3",
+   "heading": "# AI関数",
+   "before": "### はじめてのDatabricks"
+  },
+  {
+   "page": "matome4",
+   "heading": "# Omnigent・ハーネス",
+   "before": "# DatabricksにおけるLLMOps"
+  },
+  {
+   "page": "matome4",
+   "heading": "# LLMジャッジ",
+   "before": "# MLflow"
+  },
+  {
+   "page": "matome4",
+   "heading": "# Unity Gateway",
+   "before": "# Mosaic AI"
+  },
+  {
+   "page": "matome4",
+   "heading": "# Genie",
+   "before": "# Databricks Apps"
+  },
+  {
+   "page": "matome4",
+   "heading": "## Genie Agent",
+   "before": "# Databricks Apps"
+  },
+  {
+   "page": "matome4",
+   "heading": "## Genie One",
+   "before": "# Databricks Apps"
+  },
+  {
+   "page": "matome4",
+   "heading": "## Genie Code",
+   "before": "# Databricks Apps"
+  }
+ ]
+}

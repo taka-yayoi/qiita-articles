@@ -6,9 +6,19 @@ on:
     # 毎日の日本時間9時（UTC 0時）に実行
     - cron: '0 0 * * *'
   workflow_dispatch:  # 手動実行も可能
+  push:
+    # 対応表や設定が push されたら、すぐにまとめページへ反映する
+    branches:
+      - main
+    paths:
+      - 'matome/**'
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-matome
+  cancel-in-progress: false
 
 jobs:
   update_matome:

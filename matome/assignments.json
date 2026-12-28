@@ -1,0 +1,548 @@
+{
+ "22e20dec53ed16293c12": {
+  "page": "matome1",
+  "section": "# 振り返り・見解",
+  "date": "2026-12-27",
+  "title": "Databricksの投稿記事から見る2026年の振り返り"
+ },
+ "f2188e15201d5cb362cb": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2026-12-26",
+  "title": "Databricksアドベントカレンダー2026の振り返り: 初めての6シリーズ、40名で127本"
+ },
+ "9c58bcbd8b865aea6222": {
+  "page": "matome1",
+  "section": "## Databricks Free Edition",
+  "date": "2026-12-24",
+  "title": "Databricksを使い始めたときに感じる疑問を、5年後のFree Editionで確かめ直してみた"
+ },
+ "e0794af807e76afbc40c": {
+  "page": "matome1",
+  "section": "# Databricksノートブック",
+  "date": "2026-12-23",
+  "title": "Databricksの小技集を、5年後の画面で確かめ直してみた"
+ },
+ "176dbfba8d9ef0e2d58f": {
+  "page": "matome2",
+  "section": "# Lakeflow",
+  "date": "2026-12-22",
+  "title": "Databricks のバイテンポラル AUTO CDC を試す：SCDタイプ2との違いは、直す前の内容を残すかどうか"
+ },
+ "72ba2415627d393e7b2c": {
+  "page": "matome4",
+  "section": "## Genie One",
+  "date": "2026-12-20",
+  "title": "Databricks の Genie One で MCP アプリを試す：Excalidraw の MCP サーバーをつないで、会話の中に図を表示する"
+ },
+ "23adf440b90fc21dc275": {
+  "page": "matome4",
+  "section": "# DatabricksにおけるAIエージェント開発",
+  "date": "2026-12-18",
+  "title": "Databricks Free Edition で学ぶ AI エージェントの評価と改善：学生向けハンズオンの作り方"
+ },
+ "5c4af9c987404e5124a6": {
+  "page": "matome2",
+  "section": "# Unity Catalog",
+  "date": "2026-12-17",
+  "title": "Databricks が公開した Unity Ontology のオープンソース版をローカルで動かす"
+ },
+ "03a091729ee79043df96": {
+  "page": "matome4",
+  "section": "## Genie Agent",
+  "date": "2026-12-15",
+  "title": "Databricks Genie Agent のベンチマークに LLMOps の評価の流れが入った: LLM ジャッジ、評価基準、人のレビューを試す"
+ },
+ "17797a054aa43d30b7c6": {
+  "page": "matome3",
+  "section": "# Databricksにおける機械学習",
+  "date": "2026-12-14",
+  "title": "2023年に作ったMLOps資料を2026年のDatabricksで作り直した"
+ },
+ "aaa945c4aedcf2d5fbb8": {
+  "page": null,
+  "section": null,
+  "date": "2026-12-11",
+  "title": "個人運営のPHPサイトでMySQLの同時接続数が枯渇した原因は、JavaScriptを実行するボットの巡回だった"
+ },
+ "2563f2ff804a649c1c53": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2026-12-11",
+  "title": "DatabricksではじめてのAIエージェントもくもく会を開催しました "
+ },
+ "c3cdfe7115fd9a26a8e2": {
+  "page": "matome4",
+  "section": "# Agent Bricks",
+  "date": "2026-12-10",
+  "title": "Databricks の Agent Bricks CLI で、エージェントの作り変えを Claude Code に任せてみた"
+ },
+ "bac80f0b02760d7d980d": {
+  "page": "matome4",
+  "section": "# DatabricksにおけるLLMOps",
+  "date": "2026-12-10",
+  "title": "AI エージェントのトレースは3つのポイントで読む: ツールの呼び出し、返ってきた結果、回答の妥当性"
+ },
+ "b64eea55cc00fe8b9129": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2026-12-09",
+  "title": "Databricks の ai_embed 関数で、SQL だけでテキストをベクトルにして類似検索まで試してみた"
+ },
+ "e0bef7c7312d09ffe2af": {
+  "page": "matome2",
+  "section": "# Databricksにおけるツール・サービス連携",
+  "date": "2026-12-08",
+  "title": "Claude のカスタムコネクタで Databricks SQL MCP server につなぐ：OAuth アプリのスコープと「常に許可」の設定"
+ },
+ "9ccb1f3602d4d246b07e": {
+  "page": "matome3",
+  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "date": "2026-12-08",
+  "title": "Word の数式を LaTeX にする：OMML・埋め込み数式・画像の3つの形式を変換してみた"
+ },
+ "e9ef0727ae0744e46bf2": {
+  "page": "matome1",
+  "section": "# 振り返り・見解",
+  "date": "2026-12-06",
+  "title": "Databricks の歴史を、入社から6年間に見てきたことでたどる"
+ },
+ "9ac370f9ba9dd03a41e3": {
+  "page": "matome4",
+  "section": "## Genie Agent",
+  "date": "2026-12-05",
+  "title": "Databricks の Genie エージェントにサブエージェントを紐づけて、領域をまたぐ質問に答えさせる"
+ },
+ "6f0348349dfffed9f4a9": {
+  "page": "matome1",
+  "section": "# 振り返り・見解",
+  "date": "2026-12-05",
+  "title": "生成 AI を導入する前に聞いておきたい5つの問い: 使いこなすための技術は、もう生まれている"
+ },
+ "8229d286de7e1afff7ec": {
+  "page": "matome4",
+  "section": "# DatabricksにおけるLLMOps",
+  "date": "2026-12-04",
+  "title": "LLMOps は柱の一覧ではなく、つなぎ目で見る: 半年ぶんの検証を並べて分かったこと"
+ },
+ "be680235e7b3b46e8fd6": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2026-12-03",
+  "title": "Databricks の2つのトレースの関係を確かめた: MLflow のトレースと Unity Gateway の統合トレーステーブル"
+ },
+ "81b6578681e0e02c139a": {
+  "page": "matome1",
+  "section": "# Databricks学習コンテンツ",
+  "date": "2026-12-02",
+  "title": "【2027年版】Databricks初心者のための学習ガイド: Genie Code に作らせて学ぶ、やりたいこと別のロードマップ"
+ },
+ "6b1a31347b2ae7fb6906": {
+  "page": "matome4",
+  "section": "# LLMジャッジ",
+  "date": "2026-12-01",
+  "title": "LLM ジャッジを確かめる人のラベルは、20件で足りるのか: 選び方で kappa が0.04にも0.79にもなった"
+ },
+ "6e18c15ed27bdd038182": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2026-11-30",
+  "title": "Databricks の MLflow は今何ができるのか: 機械学習の実験管理から AI エージェントの品質改善まで"
+ },
+ "764dbb9439529c9ba388": {
+  "page": "matome4",
+  "section": "# LLMジャッジ",
+  "date": "2026-11-29",
+  "title": "その判定に LLM ジャッジは要るのか: コード、判定モデル、LLM ジャッジを私が使い分ける基準"
+ },
+ "1fffe5e80e31145547dd": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2026-11-28",
+  "title": "インドの Databricks User Group で MLflow の登壇をしてきました: Vadodara DUG キックオフ"
+ },
+ "83b0422ae5b348b52c6a": {
+  "page": "matome1",
+  "section": "# Databricksイベント",
+  "date": "2026-11-27",
+  "title": "Databricks Data + AI World Tour Tokyo 2026 をブースと X の声で振り返る"
+ },
+ "5b3a0a0af91a2cf8ee47": {
+  "page": "matome4",
+  "section": "# LLMジャッジ",
+  "date": "2026-11-26",
+  "title": "LLM ジャッジを本番で使う前に、私が確認している5つのこと"
+ },
+ "e670931c258c065e8f53": {
+  "page": "matome2",
+  "section": "# Lakebase",
+  "date": "2026-11-25",
+  "title": "Databricks の Lakebase、Lakehouse//RT、LTAP の関係を整理する"
+ },
+ "10d1607018bb61c0145c": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2026-11-24",
+  "title": "Databricks の MLflow レビューキューで、帳票画像の分類に人が正解を付けて評価に使うまでを試す"
+ },
+ "fbf7d66eb7edcfe7f7ef": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2026-11-23",
+  "title": "Databricks の MLflow トレースに個人情報を残さない: スパンプロセッサーで送信前に書き換える"
+ },
+ "e21496d252a2aa3e533f": {
+  "page": "matome4",
+  "section": "# DatabricksにおけるLLMOps",
+  "date": "2026-11-20",
+  "title": "LLM を呼ぶパイプラインも生成 AI アプリ: Databricks で検証と作り直しを組み込んだ要約パイプラインを試す"
+ },
+ "a2be53bd9d784de480eb": {
+  "page": "matome4",
+  "section": "# Unity Gateway",
+  "date": "2026-11-19",
+  "title": "Databricks Unity Gateway の Insights でコーディングエージェントの使われ方をレポートにする"
+ },
+ "b0c4a88482f516cbd8ec": {
+  "page": "matome4",
+  "section": "## Genie Code",
+  "date": "2026-11-18",
+  "title": "Databricks の Genie Code CLI が一般提供になったので、AGENTS.md と Genie One MCP で自分の環境に合わせてみた"
+ },
+ "2524ad5eb46107cba519": {
+  "page": "matome1",
+  "section": "# 振り返り・見解",
+  "date": "2026-11-16",
+  "title": "Databricksに入社して6年目の振り返り"
+ },
+ "898b2fb743cf829dad0d": {
+  "page": "matome4",
+  "section": "# Omnigent・ハーネス",
+  "date": "2026-11-14",
+  "title": "ハーネスは「普通の人」にも関係してきた: Muse、DeepSeek Harness、Databricks Genie ZeroOps から考える"
+ },
+ "28ae7d900463e0f28483": {
+  "page": "matome4",
+  "section": "# LLMジャッジ",
+  "date": "2026-11-14",
+  "title": "Databricks で MLflow の MemAlign と GEPA をつなぐ: MemAlign を飛ばして最適化すると、ジャッジのスコアは1.0、人の基準では0.00だった"
+ },
+ "1f1219cd56116755dd19": {
+  "page": "matome4",
+  "section": "# Genie",
+  "date": "2026-11-13",
+  "title": "Databricks Genie ZeroOps(ベータ)を試す: 失敗したジョブの原因特定から修正までをエージェントに任せる"
+ },
+ "49129c0d657364f3bd04": {
+  "page": "matome4",
+  "section": "# Genie",
+  "date": "2026-11-12",
+  "title": "新Genieの発表を受けて、Genieファミリーの変遷と構成、今後の方向性を整理する"
+ },
+ "a2fd7f096c7cdc637a5f": {
+  "page": "matome2",
+  "section": "# Lakebase",
+  "date": "2026-11-11",
+  "title": "Databricks の Lakebase Search で日本語の全文検索 (BM25) が使えるようになったので試してみた"
+ },
+ "2eafeb0f6282b8d8ac85": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2026-11-11",
+  "title": "『Databricksではじめる AIエージェントのためのデータ基盤入門』でOpenTelemetryとMLflowをつなぐ章を書きました"
+ },
+ "391d777feefcbfe62184": {
+  "page": "matome3",
+  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "date": "2026-11-09",
+  "title": "音声・画像・帳票を1本のパイプラインで処理するDatabricksハンズオンを公開しました"
+ },
+ "67ddbb08ef7e211f06ab": {
+  "page": "matome4",
+  "section": "# Databricks Apps",
+  "date": "2026-11-08",
+  "title": "Databricks Apps のコードセキュリティスキャンを Free Edition で試してみた"
+ },
+ "44109b31adf5a7f882c6": {
+  "page": "matome1",
+  "section": "# Databricksにおけるジョブ管理",
+  "date": "2026-11-06",
+  "title": "Databricks ジョブの AI 関数タスクで、請求書 PDF の解析・抽出・分類を SQL なしで組んでみた"
+ },
+ "7293e92f0bd84f47d6c7": {
+  "page": "matome4",
+  "section": "# LLMジャッジ",
+  "date": "2026-11-05",
+  "title": "MLflowの既定のジャッジはDatabricks Notebookの外からも呼べる"
+ },
+ "cef7b3377520af4a09c1": {
+  "page": "matome1",
+  "section": "# Databricksにおけるジョブ管理",
+  "date": "2026-11-04",
+  "title": "Databricksのジョブ完了トリガーで、2つのジョブがそろってから下流ジョブを起動する"
+ },
+ "1beba4da59a900e293c8": {
+  "page": "matome4",
+  "section": "# Unity Gateway",
+  "date": "2026-11-04",
+  "title": "Databricks の Genie Code と Genie One のトレースを統合トレーステーブルで読む"
+ },
+ "e38da57b6ae0baa17bb9": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2026-11-02",
+  "title": "『MLflowで実践するLLMOps』の出版後、MLflow 3.10〜3.17で変わったことをサンプルコードを直しながらなぞる"
+ },
+ "7767dbdfb9234560de1a": {
+  "page": "matome4",
+  "section": "# Omnigent・ハーネス",
+  "date": "2026-10-31",
+  "title": "Databricks発のOSS Omnigentの解説書『Omnigentによるメタハーネス入門』が全3巻そろいました — エンタープライズ編の中身と、どの巻から読むか"
+ },
+ "6db8b9fdbbff78d2ef34": {
+  "page": "matome4",
+  "section": "# LLMジャッジ",
+  "date": "2026-10-29",
+  "title": "MLflowのGuidelinesジャッジの判定がぶれるとき、ガイドラインの書き方で直せること"
+ },
+ "250b8c6cedd2cef3b1b3": {
+  "page": "matome1",
+  "section": "## Databricks Free Edition",
+  "date": "2026-10-27",
+  "title": "Databricks Free Edition で授業をするときに、先に確かめておくこと"
+ },
+ "d75f22490d7d82127599": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2026-10-26",
+  "title": "OpenTelemetryのspan linkをDatabricksのUnity Catalogトレースに送ってみた"
+ },
+ "a0c5c4f5fba482c36688": {
+  "page": "matome4",
+  "section": "# DatabricksにおけるAIエージェント開発",
+  "date": "2026-10-26",
+  "title": "受講者が「ループ」になる AI エージェントのハンズオンを作った：Databricks Free Edition で、仕組みから評価まで"
+ },
+ "3efc82120727a012c036": {
+  "page": "matome4",
+  "section": "# Omnigent・ハーネス",
+  "date": "2026-10-23",
+  "title": "「ハーネス」とは何か: Claude Code の裏側で起きていることから理解する"
+ },
+ "1934014bb61f24fb3e51": {
+  "page": "matome2",
+  "section": "# Apache Spark",
+  "date": "2026-10-23",
+  "title": "Databricks のサーバーレスコンピュートで df.cache() が使えるようになったので試してみた"
+ },
+ "f1002c32c8523def2217": {
+  "page": "matome4",
+  "section": "# LLMジャッジ",
+  "date": "2026-10-22",
+  "title": "MLflow 3.17 で Jev を make_judge() のモデルに指定できるようになったので試した"
+ },
+ "0b9a70f57ac47df6d8ba": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2026-10-22",
+  "title": "JEDAIもくもく会開催レポート: Databricksメトリクスビューと、いただいた質問への回答"
+ },
+ "6ffffcc8d61062814c62": {
+  "page": "matome4",
+  "section": "# Omnigent・ハーネス",
+  "date": "2026-10-21",
+  "title": "Omnigent の omnigent agent add で GitHub のエージェントを登録して、更新の反映まで確かめた"
+ },
+ "2e14c862f95a169648d1": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2026-10-17",
+  "title": "MLflowの問題検出で、仕込んだ4つの問題が見つかるか試してみた"
+ },
+ "78d44b5a8eb2c6cc798b": {
+  "page": "matome4",
+  "section": "# Unity Gateway",
+  "date": "2026-10-16",
+  "title": "Unity Gateway の統合トレーステーブルを試す: 計装なしでプロンプトと応答まで記録される"
+ },
+ "d2eaadcf24c378a824d7": {
+  "page": "matome4",
+  "section": "# Agent Bricks",
+  "date": "2026-10-15",
+  "title": "Agent Bricks CLI のクイックスタートを試してみた"
+ },
+ "afff1a2fbdf0a29aa847": {
+  "page": "matome4",
+  "section": "# Unity Gateway",
+  "date": "2026-10-12",
+  "title": "Unity Gateway は Unity Catalog の上に乗っている: 2つの製品の役割分担を整理する"
+ },
+ "8b9cdf2de822bf7c97f6": {
+  "page": "matome4",
+  "section": "# LLMジャッジ",
+  "date": "2026-10-12",
+  "title": "人のラベルと突き合わせて見つけたプロンプトの書き漏れを、MLflow の align() で直せるか試した"
+ },
+ "04b9c7e7ed713f16d3dc": {
+  "page": "matome4",
+  "section": "# Unity Gateway",
+  "date": "2026-10-10",
+  "title": "DatabricksのサービスポリシーでOpenJevをjudgeにしたガードレールを作る"
+ },
+ "c6de36677c884dae1300": {
+  "page": "matome4",
+  "section": "## Genie Code",
+  "date": "2026-10-07",
+  "title": "Genie Code CLIで、Claude CodeのようにターミナルからDatabricksを操作してみた"
+ },
+ "91e13561a4ef3751df37": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2026-10-04",
+  "title": "MLflow 3.14の @mlflow.test で、エージェントの評価をpytestのテストにする"
+ },
+ "addace789ad1b90ca503": {
+  "page": "matome2",
+  "section": "# Lakeflow",
+  "date": "2026-10-02",
+  "title": "【実践】Lakeflow Designer で始めるノーコードETL — 日本語の指示だけでパイプラインを作る"
+ },
+ "5e5b4baa7781ff6008bd": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2026-10-01",
+  "title": "Jev のような判定モデルを SQL から呼べる ai_decide を日本語で試した"
+ },
+ "2d9a466694880bb22d82": {
+  "page": "matome4",
+  "section": "## Genie Code",
+  "date": "2026-09-29",
+  "title": "Genie Code にドキュメント処理パイプラインを作らせてみた"
+ },
+ "bcb8f5729e162d851e79": {
+  "page": "matome2",
+  "section": "# Unity Catalog",
+  "date": "2026-09-28",
+  "title": "集計済みのビューを配るのをやめる。Databricksメトリクスビューを触ってみた"
+ },
+ "b83967d5625b250accb6": {
+  "page": "matome1",
+  "section": "# 振り返り・見解",
+  "date": "2026-09-27",
+  "title": "AIはQ&Aだけの道具ではない: 方向性を渡し、結果を返してサイクルを回す"
+ },
+ "201d723e3ca38941977f": {
+  "page": "matome4",
+  "section": "# Omnigent・ハーネス",
+  "date": "2026-09-27",
+  "title": "メタハーネスはなぜ必要なのか ― ハーネスの境目で人がやっている4つの作業から考える"
+ },
+ "46809e081d97601bb190": {
+  "page": "matome4",
+  "section": "# LLMジャッジ",
+  "date": "2026-09-26",
+  "title": "Databricks で open-Jev (SemIf) を動かし、Jev と LLM ジャッジとして比べた"
+ },
+ "3cc901e872209835491a": {
+  "page": "matome4",
+  "section": "# LLMジャッジ",
+  "date": "2026-09-25",
+  "title": "Jev は LLM ジャッジに使えるか、紛らわしい誤答72件で確かめた"
+ },
+ "bcd435d61e751132f70b": {
+  "page": "matome4",
+  "section": "# Databricks Apps",
+  "date": "2026-09-24",
+  "title": "Genie App BuilderでDatabricks Appsを自然言語から作ってデプロイする"
+ },
+ "f3b673098f183727be79": {
+  "page": "matome1",
+  "section": "# Databricks学習コンテンツ",
+  "date": "2026-09-20",
+  "title": "Databricks Certified Context Engineer Associate に合格しました: テストセンター受験と、90分で45問を英語で解く読み方"
+ },
+ "dd61d12eb496e8490aa3": {
+  "page": "matome4",
+  "section": "# Omnigent・ハーネス",
+  "date": "2026-09-18",
+  "title": "Omnigentのコスト制御を設定して、予算が実際にどう効くか確かめた"
+ },
+ "47f97fd70310c83f8b1c": {
+  "page": "matome2",
+  "section": "# Delta Lake",
+  "date": "2026-09-18",
+  "title": "Databricks のマネージド Iceberg テーブルを一通り試す — Delta との差はどこに出るか"
+ },
+ "fac113af9ac5c61728ef": {
+  "page": "matome4",
+  "section": "# Omnigent・ハーネス",
+  "date": "2026-09-16",
+  "title": "WindowsでOmnigentを動かす ― ネイティブの限界とWSL2、そしてDatabricks連携まで"
+ },
+ "29cefd93b8fbcba929cf": {
+  "page": "matome4",
+  "section": "# Omnigent・ハーネス",
+  "date": "2026-09-15",
+  "title": "『Omnigentによるメタハーネス入門』が9/30に刊行されます — 全3巻の構成と、どの巻から読むか"
+ },
+ "3302c5471aa0984fd1b0": {
+  "page": "matome1",
+  "section": "# Databricksノートブック",
+  "date": "2026-09-12",
+  "title": "Databricks Gitフォルダサーバーレス (ベータ) を試す — 2つ目のノートブックでは環境設定をしなくていい"
+ },
+ "8f19fd2fbfa311d01c40": {
+  "page": "matome4",
+  "section": "## Genie Agent",
+  "date": "2026-09-11",
+  "title": "Databricks の Metric View は直接 JOIN できない ― Genie が生成する SQL が「揺れる」理由と対処"
+ },
+ "b05d10c40b1d5cb876fa": {
+  "page": "matome2",
+  "section": "# Databricks SQL",
+  "date": "2026-09-10",
+  "title": "Databricksの time_bucket で任意幅の時間バケットを切る"
+ },
+ "699a92dd93d63ed12e90": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2026-09-10",
+  "title": "MLflowでAgent Skillを評価する - トレースのスパン順序で、LLM judgeなしに手順の正しさを測る"
+ },
+ "a3090627aff141f97bad": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2026-09-08",
+  "title": "DatabricksのFMAPI直叩きとai_query、大きな違いはレート制御を誰が担当するか"
+ },
+ "0dcb3a13e1598f237dd0": {
+  "page": "matome2",
+  "section": "# Delta Lake",
+  "date": "2026-09-07",
+  "title": "Databricksの自動チェンジデータフィード (Auto CDF) が一般提供になったので試してみた"
+ },
+ "9f5885bf98b38484a05b": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2026-09-06",
+  "title": "MLflowのspan linkを試してみた"
+ },
+ "914d8f795753c270228e": {
+  "page": "matome1",
+  "section": "# Databricksにおけるジョブ管理",
+  "date": "2026-09-04",
+  "title": "Lakeflowジョブに追加されたGenie Codeタスクを試してみた"
+ },
+ "635c0c415af63c0d9036": {
+  "page": "matome4",
+  "section": "## Genie Code",
+  "date": "2026-09-02",
+  "title": "Genie Codeワークショップの資料を公開しました: 一人で辿るための進め方つき"
+ },
+ "36d28edbf03da449a12c": {
+  "page": "matome4",
+  "section": "# Databricks AI/BI",
+  "date": "2026-09-02",
+  "title": "Databricks AI/BIダッシュボードにパスマップが追加されたので東京の地下鉄で試してみた"
+ }
+}

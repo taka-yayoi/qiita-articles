@@ -1,8 +1,17 @@
 #!/usr/bin/env python3
 """
 まとめ記事の自動更新スクリプト
-- 新記事をまとめページに追加
-- 人気マーカーを更新
+
+分類はこのスクリプトでは行わない。記事をどの見出しに入れるかは
+matome/assignments.json (記事ID → ページと見出し) に書かれており、
+このスクリプトはその内容のとおりに4つのまとめページを直す。
+
+処理内容:
+1. Qiita APIから記事の統計を取得する
+2. matome/config.json にある見出しがページになければ作る
+3. matome/assignments.json のとおりに記事の行を追加・移動・削除する
+4. 冒頭の「定期的に更新しているページ」の枠を書き出す
+5. 人気マーカーを更新する
 """
 import os
 import re
@@ -13,6 +22,9 @@ from datetime import datetime, timedelta
 # Configuration
 QIITA_USER = "taka_yayoi"
 PUBLIC_DIR = "public"
+MATOME_DIR = "matome"
+ASSIGNMENTS_FILE = os.path.join(MATOME_DIR, "assignments.json")
+CONFIG_FILE = os.path.join(MATOME_DIR, "config.json")
 
 # まとめ記事の定義
 MATOME_FILES = {
@@ -21,104 +33,6 @@ MATOME_FILES = {
     "matome3": "6a39a3fc5d24780b09a0.md",  # 機械学習、生成AI/LLM
     "matome4": "51498e315d95692b243a.md",  # AIエージェント、MLflow、Apps等
 }
-
-# タグ → カテゴリマッピング
-TAG_TO_CATEGORY = {
-    # matome1: イベント、チュートリアル、Free Edition
-    "Databricks_Free_Edition": ("matome1", "## Databricks Free Edition"),
-    "Databricksチュートリアル": ("matome1", "# Databricksチュートリアル"),
-    # matome2: Spark, Delta, Unity Catalog等
-    "pyspark": ("matome2", "# Apache Spark"),
-    "Spark": ("matome2", "# Apache Spark"),
-    "DeltaLake": ("matome2", "# Delta Lake"),
-    "Delta_Lake": ("matome2", "# Delta Lake"),
-    "Unity_Catalog": ("matome2", "# Unity Catalog"),
-    "Lakeflow": ("matome2", "# Lakeflow"),
-    "DatabricksSQL": ("matome2", "# Databricks SQL"),
-    "Delta_Sharing": ("matome2", "# Delta Sharing"),
-    # matome3: 機械学習、生成AI/LLM
-    "LLM": ("matome3", "# Databricksにおける生成AI、大規模言語モデル(LLM)"),
-    "生成AI": ("matome3", "# Databricksにおける生成AI、大規模言語モデル(LLM)"),
-    "機械学習": ("matome3", "# Databricksにおける機械学習"),
-    "NLP": ("matome3", "# Databricksにおける自然言語処理(NLP)"),
-    # matome4: AIエージェント、MLflow、Apps等
-    "Databricks_AI_Agent": ("matome4", "# DatabricksにおけるAIエージェント開発"),
-    "AIエージェント": ("matome4", "# DatabricksにおけるAIエージェント開発"),
-    "MLflow": ("matome4", "# MLflow"),
-    "Databricks_AI_BI": ("matome4", "# Databricks AI/BI"),
-    "DatabricksApps": ("matome4", "# Databricks Apps"),
-    "MosaicAI": ("matome4", "# Mosaic AI"),
-    "FeatureStore": ("matome4", "# Databricks Feature Store"),
-}
-
-# キーワード定義（優先度付き）
-# priority: 高いほど優先（技術固有名 > 一般キーワード）
-KEYWORDS = [
-    # 高優先度: 具体的な技術名（これらが含まれていれば他のキーワードより優先）
-    {"keyword": "Lakeflow", "matome": "matome2", "section": "# Lakeflow", "priority": 100},
-    {"keyword": "Unity Catalog", "matome": "matome2", "section": "# Unity Catalog", "priority": 100},
-    {"keyword": "Delta Lake", "matome": "matome2", "section": "# Delta Lake", "priority": 100},
-    {"keyword": "Delta Sharing", "matome": "matome2", "section": "# Delta Sharing", "priority": 100},
-    {"keyword": "MLflow", "matome": "matome4", "section": "# MLflow", "priority": 100},
-    {"keyword": "Feature Store", "matome": "matome4", "section": "# Databricks Feature Store", "priority": 100},
-    {"keyword": "Mosaic", "matome": "matome4", "section": "# Mosaic AI", "priority": 100},
-    {"keyword": "Apps", "matome": "matome4", "section": "# Databricks Apps", "priority": 90},
-    {"keyword": "AI/BI", "matome": "matome4", "section": "# Databricks AI/BI", "priority": 90},
-    {"keyword": "Genie", "matome": "matome4", "section": "# Databricks AI/BI", "priority": 90},
-    # 中優先度: 技術カテゴリ
-    {"keyword": "Spark", "matome": "matome2", "section": "# Apache Spark", "priority": 80},
-    {"keyword": "PySpark", "matome": "matome2", "section": "# Apache Spark", "priority": 80},
-    {"keyword": "Delta", "matome": "matome2", "section": "# Delta Lake", "priority": 80},
-    {"keyword": "SQL", "matome": "matome2", "section": "# Databricks SQL", "priority": 70},
-    {"keyword": "DataFrame", "matome": "matome2", "section": "# Apache Spark", "priority": 70},
-    {"keyword": "pandas", "matome": "matome2", "section": "# Apache Spark", "priority": 70},
-    {"keyword": "Volume", "matome": "matome2", "section": "# Unity Catalog", "priority": 70},
-    {"keyword": "DLT", "matome": "matome2", "section": "# Lakeflow", "priority": 70},
-    {"keyword": "権限", "matome": "matome2", "section": "# Databricksのベストプラクティス", "priority": 70},
-    {"keyword": "ワークスペース", "matome": "matome2", "section": "# Databricksのベストプラクティス", "priority": 60},
-    {"keyword": "運用", "matome": "matome2", "section": "# Databricksのベストプラクティス", "priority": 50},
-    {"keyword": "LLM", "matome": "matome3", "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)", "priority": 80},
-    {"keyword": "生成AI", "matome": "matome3", "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)", "priority": 80},
-    {"keyword": "GPT", "matome": "matome3", "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)", "priority": 80},
-    {"keyword": "Claude", "matome": "matome3", "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)", "priority": 80},
-    {"keyword": "Gemini", "matome": "matome3", "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)", "priority": 80},
-    {"keyword": "機械学習", "matome": "matome3", "section": "# Databricksにおける機械学習", "priority": 80},
-    {"keyword": "NLP", "matome": "matome3", "section": "# Databricksにおける自然言語処理(NLP)", "priority": 80},
-    {"keyword": "自然言語", "matome": "matome3", "section": "# Databricksにおける自然言語処理(NLP)", "priority": 80},
-    {"keyword": "深層学習", "matome": "matome3", "section": "# Databricksにおける機械学習", "priority": 80},
-    {"keyword": "エージェント", "matome": "matome4", "section": "# DatabricksにおけるAIエージェント開発", "priority": 80},
-    {"keyword": "Agent", "matome": "matome4", "section": "# DatabricksにおけるAIエージェント開発", "priority": 80},
-    {"keyword": "MCP", "matome": "matome4", "section": "# DatabricksにおけるAIエージェント開発", "priority": 80},
-    {"keyword": "LLMOps", "matome": "matome4", "section": "# DatabricksにおけるLLMOps", "priority": 80},
-    {"keyword": "AutoML", "matome": "matome4", "section": "# Databricks AutoML", "priority": 80},
-    {"keyword": "Free Edition", "matome": "matome1", "section": "## Databricks Free Edition", "priority": 80},
-    {"keyword": "無料版", "matome": "matome1", "section": "## Databricks Free Edition", "priority": 80},
-    # CI/CD関連
-    {"keyword": "アセットバンドル", "matome": "matome2", "section": "# DatabricksにおけるCI/CD", "priority": 90},
-    {"keyword": "バンドル", "matome": "matome2", "section": "# DatabricksにおけるCI/CD", "priority": 70},
-    {"keyword": "デプロイ", "matome": "matome2", "section": "# DatabricksにおけるCI/CD", "priority": 70},
-    {"keyword": "CI/CD", "matome": "matome2", "section": "# DatabricksにおけるCI/CD", "priority": 90},
-    # 学習コンテンツ関連
-    {"keyword": "ロードマップ", "matome": "matome1", "section": "# Databricks学習コンテンツ", "priority": 80},
-    {"keyword": "学習", "matome": "matome1", "section": "# Databricks学習コンテンツ", "priority": 60},
-    {"keyword": "Colab", "matome": "matome1", "section": "# Databricks学習コンテンツ", "priority": 70},
-    {"keyword": "Jupyter", "matome": "matome1", "section": "# Databricks学習コンテンツ", "priority": 70},
-    # コンセプト関連
-    {"keyword": "機能一覧", "matome": "matome1", "section": "# Databricksのコンセプト", "priority": 80},
-    {"keyword": "とは", "matome": "matome1", "section": "# Databricksのコンセプト", "priority": 50},
-    # 低優先度: 一般的なキーワード（他にマッチしない場合のみ使用）
-    {"keyword": "入門", "matome": "matome1", "section": "# Databricksチュートリアル", "priority": 10},
-    {"keyword": "チュートリアル", "matome": "matome1", "section": "# Databricksチュートリアル", "priority": 10},
-    {"keyword": "はじめて", "matome": "matome1", "section": "# Databricksチュートリアル", "priority": 10},
-    {"keyword": "セミナー", "matome": "matome1", "section": "# Databricksイベント", "priority": 10},
-    {"keyword": "ハンズオン", "matome": "matome1", "section": "# Databricksイベント", "priority": 10},
-    {"keyword": "イベント", "matome": "matome1", "section": "# Databricksイベント", "priority": 10},
-    {"keyword": "振り返り", "matome": "matome1", "section": "# Databricksイベント", "priority": 10},
-    {"keyword": "アシスタント", "matome": "matome1", "section": "# Databricksアシスタント", "priority": 80},
-    {"keyword": "Assistant", "matome": "matome1", "section": "# Databricksアシスタント", "priority": 80},
-    {"keyword": "クックブック", "matome": "matome1", "section": "# 生成AIクックブック", "priority": 10},
-    {"keyword": "ユースケース", "matome": "matome1", "section": "# ユースケース", "priority": 10},
-]
 
 # 除外するID（まとめ記事自体、リリースノート等）
 EXCLUDE_IDS = set([
@@ -136,6 +50,14 @@ FIRE_THRESHOLD_LIKES = 20
 FIRE_THRESHOLD_VIEWS = 10000
 STAR_THRESHOLD_LIKES = 10
 STAR_THRESHOLD_VIEWS = 5000
+
+# 未分類の記事として報告する範囲（日数）
+UNASSIGNED_WINDOW_DAYS = 120
+
+QUICK_LINKS_TITLE = "**定期的に更新しているページ**"
+HEADING_PATTERN = re.compile(r"^#{1,3} ")
+ENTRY_DATE_PATTERN = re.compile(r"^- \[(\d{4}-\d{2}-\d{2})\]")
+ENTRY_ID_PATTERN = re.compile(r"https://qiita\.com/taka_yayoi/items/([a-f0-9]+)\)")
 
 
 def fetch_article_stats():
@@ -181,118 +103,218 @@ def fetch_article_stats():
     return stats
 
 
-def get_existing_article_ids():
-    """まとめ記事に既に含まれている記事IDを取得"""
-    existing_ids = set()
-    link_pattern = re.compile(r'https://qiita\.com/taka_yayoi/items/([a-f0-9]+)')
+def load_json(path, default):
+    if not os.path.exists(path):
+        return default
+    with open(path, "r", encoding="utf-8") as f:
+        return json.load(f)
 
-    for matome_file in MATOME_FILES.values():
-        filepath = os.path.join(PUBLIC_DIR, matome_file)
+
+def load_pages():
+    """4つのまとめページを行のリストとして読み込む"""
+    pages = {}
+    for key, filename in MATOME_FILES.items():
+        filepath = os.path.join(PUBLIC_DIR, filename)
         if os.path.exists(filepath):
             with open(filepath, "r", encoding="utf-8") as f:
-                content = f.read()
-            existing_ids.update(link_pattern.findall(content))
-
-    return existing_ids
+                pages[key] = f.read().split("\n")
+    return pages
 
 
-def categorize_article(title, tags):
-    """記事をカテゴリに分類（全体を見て最適なカテゴリを選択）"""
-
-    # 1. タグで完全一致を探す（最優先）
-    for tag in tags:
-        if tag in TAG_TO_CATEGORY:
-            matome_key, section = TAG_TO_CATEGORY[tag]
-            print(f"  -> Matched by tag '{tag}' -> {matome_key} ({section})")
-            return matome_key, section
-
-    # 2. タイトルとタグから全てのマッチを収集し、最高優先度のものを選択
-    title_lower = title.lower()
-    tags_str = " ".join(tags).lower()
-    search_text = f"{title_lower} {tags_str}"
-
-    matches = []
-    for kw_def in KEYWORDS:
-        keyword = kw_def["keyword"]
-        if keyword.lower() in search_text:
-            matches.append(kw_def)
-
-    if matches:
-        # 最高優先度のマッチを選択
-        best_match = max(matches, key=lambda x: x["priority"])
-        print(f"  -> Best match: '{best_match['keyword']}' (priority={best_match['priority']}) -> {best_match['matome']} ({best_match['section']})")
-        return best_match["matome"], best_match["section"]
-
-    # 3. デフォルトはmatome3（生成AI/LLM）
-    print(f"  -> No match, defaulting to matome3")
-    return "matome3", "# Databricksにおける生成AI、大規模言語モデル(LLM)"
+def save_pages(pages):
+    for key, lines in pages.items():
+        filepath = os.path.join(PUBLIC_DIR, MATOME_FILES[key])
+        with open(filepath, "w", encoding="utf-8") as f:
+            f.write("\n".join(lines))
 
 
-def add_article_to_matome(matome_key, section, article_id, title, date):
-    """まとめ記事に新記事を追加（日付降順で適切な位置に挿入）"""
-    filepath = os.path.join(PUBLIC_DIR, MATOME_FILES[matome_key])
+def find_heading(lines, heading):
+    """見出しの行番号を返す（行全体が一致するものだけ）"""
+    for i, line in enumerate(lines):
+        if line.strip() == heading:
+            return i
+    return None
 
-    with open(filepath, "r", encoding="utf-8") as f:
-        content = f.read()
 
-    # 日付フォーマット
-    date_str = date[:10]  # YYYY-MM-DD
-    new_line = f"- [{date_str}] [{title}](https://qiita.com/taka_yayoi/items/{article_id})"
+def section_end(lines, start):
+    """見出しの次の見出し（レベルを問わない）の行番号を返す"""
+    for i in range(start + 1, len(lines)):
+        if HEADING_PATTERN.match(lines[i]):
+            return i
+    return len(lines)
 
-    # セクションを探して追加
-    if section in content:
-        lines = content.split("\n")
-        new_lines = []
-        found_section = False
-        inserted = False
-        date_pattern = re.compile(r'^- \[(\d{4}-\d{2}-\d{2})\]')
 
+def heading_of(lines, index):
+    """指定した行が属する見出しを返す"""
+    for i in range(index, -1, -1):
+        if HEADING_PATTERN.match(lines[i]):
+            return lines[i].strip()
+    return None
+
+
+def ensure_sections(pages, sections):
+    """config.json にある見出しがページになければ作る"""
+    for section in sections:
+        lines = pages.get(section["page"])
+        if lines is None:
+            continue
+        if find_heading(lines, section["heading"]) is not None:
+            continue
+        before = find_heading(lines, section["before"])
+        if before is None:
+            print(f"Warning: '{section['before']}' が見つからないため '{section['heading']}' を作れません")
+            continue
+        lines[before:before] = [section["heading"], ""]
+        print(f"Created section: {section['page']} {section['heading']}")
+
+
+def find_entries(pages, article_id):
+    """記事の行を全ページから探す。(ページ, 行番号) のリストを返す"""
+    found = []
+    needle = f"items/{article_id})"
+    for key, lines in pages.items():
         for i, line in enumerate(lines):
-            if section in line and not found_section:
-                found_section = True
-                new_lines.append(line)
+            if line.startswith("- [") and needle in line:
+                found.append((key, i))
+    return found
+
+
+def insert_entry(lines, heading_index, new_line, date_str):
+    """見出しの下に、日付の新しい順になる位置で行を入れる"""
+    end = section_end(lines, heading_index)
+    entry_indexes = [i for i in range(heading_index + 1, end) if lines[i].startswith("- [")]
+
+    if not entry_indexes:
+        # 記事がまだない見出し: 見出し、空行、記事、空行の形にする
+        position = heading_index + 1
+        if position < len(lines) and lines[position].strip() == "":
+            position += 1
+        else:
+            lines.insert(position, "")
+            position += 1
+        lines.insert(position, new_line)
+        if position + 1 >= len(lines) or lines[position + 1].strip() != "":
+            lines.insert(position + 1, "")
+        return
+
+    for i in entry_indexes:
+        match = ENTRY_DATE_PATTERN.match(lines[i])
+        if match is None or date_str >= match.group(1):
+            lines.insert(i, new_line)
+            return
+
+    lines.insert(entry_indexes[-1] + 1, new_line)
+
+
+def apply_assignments(pages, assignments, article_stats):
+    """assignments.json のとおりに記事の行を追加・移動・削除する"""
+    changed = 0
+    for article_id, assignment in assignments.items():
+        target_page = assignment.get("page")
+        target_section = assignment.get("section")
+        entries = find_entries(pages, article_id)
+
+        # page が null の記事はまとめページに載せない
+        if not target_page or not target_section:
+            for key, index in sorted(entries, key=lambda e: -e[1]):
+                del pages[key][index]
+                changed += 1
+                print(f"Removed: {article_id}")
+            continue
+
+        if target_page not in pages:
+            print(f"Warning: 不明なページ {target_page} ({article_id})")
+            continue
+        if find_heading(pages[target_page], target_section) is None:
+            print(f"Warning: 見出し '{target_section}' が {target_page} にありません ({article_id})")
+            continue
+
+        # すでに正しい見出しに1行だけあれば何もしない
+        if len(entries) == 1:
+            key, index = entries[0]
+            if key == target_page and heading_of(pages[key], index) == target_section:
                 continue
 
-            if found_section and not inserted:
-                # 空行やiframeをスキップ
-                if line.strip() == "" or line.startswith("<iframe") or line.startswith("["):
-                    new_lines.append(line)
-                    continue
+        stats = article_stats.get(article_id, {})
+        date_str = (assignment.get("date") or stats.get("created_at") or "")[:10]
+        title = stats.get("title") or assignment.get("title")
+        if entries:
+            # 既存の行をそのまま使う（タイトルのエスケープを保つ）
+            key, index = entries[0]
+            new_line = pages[key][index]
+        elif title and date_str:
+            new_line = f"- [{date_str}] [{title}](https://qiita.com/taka_yayoi/items/{article_id})"
+        else:
+            print(f"Warning: タイトルか日付が分からないため追加できません ({article_id})")
+            continue
 
-                # 記事リスト行の場合、日付を比較して適切な位置に挿入
-                if line.startswith("- ["):
-                    match = date_pattern.match(line)
-                    if match:
-                        existing_date = match.group(1)
-                        # 新しい記事の日付が既存の日付より新しい場合、ここに挿入
-                        if date_str >= existing_date:
-                            new_lines.append(new_line)
-                            inserted = True
-                    else:
-                        # 日付パターンがない場合は先頭に挿入
-                        new_lines.append(new_line)
-                        inserted = True
+        match = ENTRY_DATE_PATTERN.match(new_line)
+        if match:
+            date_str = match.group(1)
 
-                # 次のセクション（#で始まる行）に到達した場合、セクション末尾に追加
-                elif line.startswith("#") and not inserted:
-                    new_lines.append(new_line)
-                    inserted = True
+        # 同じページ内で行番号がずれないよう、後ろの行から消す
+        for key, index in sorted(entries, key=lambda e: -e[1]):
+            del pages[key][index]
 
-            new_lines.append(line)
+        lines = pages[target_page]
+        insert_entry(lines, find_heading(lines, target_section), new_line, date_str)
+        changed += 1
+        print(f"Placed: {target_page} {target_section} <- {title or article_id}")
 
-        # セクションの最後まで到達した場合（ファイル末尾）
-        if found_section and not inserted:
-            # 最後の記事リストの後に追加
-            new_lines.append(new_line)
-            inserted = True
+    return changed
 
-        if inserted:
-            content = "\n".join(new_lines)
-            with open(filepath, "w", encoding="utf-8") as f:
-                f.write(content)
-            return True
 
-    return False
+def update_quick_links(pages, quick_links):
+    """冒頭の「定期的に更新しているページ」の枠を書き出す"""
+    if not quick_links:
+        return
+
+    block = [":::note", QUICK_LINKS_TITLE, ""]
+    for link in quick_links:
+        block.append(f"- [{link['title']}]({link['url']}) : {link['description']}")
+    block.append(":::")
+
+    for key, lines in pages.items():
+        # 既存の枠を消す
+        if QUICK_LINKS_TITLE in lines:
+            title_index = lines.index(QUICK_LINKS_TITLE)
+            start = title_index - 1
+            end = title_index
+            while end < len(lines) and lines[end].strip() != ":::":
+                end += 1
+            del lines[start:end + 1]
+            if start < len(lines) and lines[start].strip() == "":
+                del lines[start]
+
+        # 人気マークの説明の枠の直後に入れる
+        if ":::note info" not in lines:
+            print(f"Warning: {key} に人気マークの説明の枠がないため、定期更新ページの枠を入れられません")
+            continue
+        position = lines.index(":::note info")
+        while position < len(lines) and lines[position].strip() != ":::":
+            position += 1
+        lines[position + 1:position + 1] = [""] + block
+
+
+def report_unassigned(pages, assignments, article_stats):
+    """まとめページにも assignments.json にもない最近の記事を報告する"""
+    listed = set()
+    for lines in pages.values():
+        for line in lines:
+            listed.update(ENTRY_ID_PATTERN.findall(line))
+
+    cutoff = (datetime.now() - timedelta(days=UNASSIGNED_WINDOW_DAYS)).isoformat()
+    unassigned = []
+    for article_id, stats in article_stats.items():
+        if article_id in listed or article_id in assignments or article_id in EXCLUDE_IDS:
+            continue
+        if stats["created_at"] < cutoff:
+            continue
+        unassigned.append((stats["created_at"][:10], article_id, stats["title"]))
+
+    print(f"Unassigned recent articles: {len(unassigned)}")
+    for date_str, article_id, title in sorted(unassigned, reverse=True):
+        print(f"  {date_str} {article_id} {title}")
 
 
 def get_popularity_marker(stats):
@@ -350,34 +372,25 @@ def main():
             with open("article_stats.json", "r", encoding="utf-8") as f:
                 article_stats = json.load(f)
 
-    # 2. 既存の記事IDを取得
-    existing_ids = get_existing_article_ids()
-    print(f"Existing articles in matome: {len(existing_ids)}")
+    # 2. 対応表と設定を読む
+    assignments = load_json(ASSIGNMENTS_FILE, {})
+    config = load_json(CONFIG_FILE, {})
+    print(f"Assignments: {len(assignments)}")
 
-    # 3. 新しい記事を特定（過去30日以内）
-    cutoff_date = (datetime.now() - timedelta(days=30)).isoformat()
-    new_articles = []
+    # 3. 見出しを用意し、対応表のとおりに記事を配置する
+    pages = load_pages()
+    ensure_sections(pages, config.get("sections", []))
+    changed = apply_assignments(pages, assignments, article_stats)
+    print(f"Changed entries: {changed}")
 
-    for article_id, stats in article_stats.items():
-        if article_id in existing_ids:
-            continue
-        if article_id in EXCLUDE_IDS:
-            continue
-        if stats["created_at"] < cutoff_date:
-            continue
-        new_articles.append((article_id, stats))
+    # 4. 定期的に更新しているページの枠を書き出す
+    update_quick_links(pages, config.get("quick_links", []))
+    save_pages(pages)
 
-    print(f"New articles to add: {len(new_articles)}")
+    # 5. 対応表にない最近の記事を報告する
+    report_unassigned(pages, assignments, article_stats)
 
-    # 4. 新記事をまとめに追加
-    for article_id, stats in new_articles:
-        matome_key, section = categorize_article(stats["title"], stats["tags"])
-        if add_article_to_matome(matome_key, section, article_id, stats["title"], stats["created_at"]):
-            print(f"Added to {matome_key}: {stats['title']}")
-        else:
-            print(f"Failed to add: {stats['title']}")
-
-    # 5. 人気マーカーを更新
+    # 6. 人気マーカーを更新
     print("Updating popularity markers...")
     update_popularity_markers(article_stats)
 

@@ -171,48 +171,24 @@ GitHub Actionsで `QiitaNotFoundError: Not found` エラーが発生した場合
 - **その3** (`6a39a3fc5d24780b09a0.md`): 機械学習、NLP、生成AI/LLM
 - **その4** (`51498e315d95692b243a.md`): AIエージェント、LLMOps、MLflow、Apps、AI/BI
 
-### まとめ記事の更新手順
+### まとめ記事の更新のしくみ
 
-1. **Qiitaから最新を取得**
-   ```bash
-   npx qiita pull --force
-   ```
+まとめページの Markdown (`public/` の4ファイル) は直接編集しない。push すると `publish.yml` が最初に `qiita pull --force` を実行するので、編集内容は Qiita 側の内容で上書きされる。
 
-2. **統計情報を取得**
-   ```bash
-   python3 fetch_article_stats.py
-   ```
+記事をどの見出しに入れるかは `matome/assignments.json` に書く。分類のルールと見出しの定義は `matome/README.md` にある。
 
-3. **新記事を適切なまとめページに追加**（手動）
-   - 日付順（新しい順）で追加
-   - フォーマット: `- [YYYY-MM-DD] [タイトル](URL)`
+- `matome/assignments.json`: 記事ID → ページと見出しの対応表
+- `matome/config.json`: 新しく作る見出しと、冒頭の「定期的に更新しているページ」の枠の中身
+- `scripts/update_matome.py`: 対応表のとおりに4ページを直し、人気マーカーを更新する (分類はしない)
+- `.github/workflows/update-matome.yml`: 毎日の日本時間9時と、`matome/` 以下が push されたときに実行される
 
-4. **人気マーカーを更新**
-   ```bash
-   python3 add_popularity_markers.py
-   ```
-   - 🔥: いいね20件以上 または 閲覧数10,000以上
-   - ⭐: いいね10件以上 または 閲覧数5,000以上
+**役割分担:**
+1. 新しい記事の分類は Claude の定期タスクが毎日行い、`matome/assignments.json` に追記して push する
+2. GitHub Actions が Qiita から pull し、対応表のとおりに4ページを直して Qiita に公開する
 
-5. **コミット・プッシュ**
-   ```bash
-   git add . && git commit -m "まとめ記事を更新" && git push
-   ```
-
-### 自動更新（GitHub Actions）
-
-毎週月曜日の日本時間9時に自動実行されます。
-
-- ワークフロー: `.github/workflows/update-matome.yml`
-- スクリプト: `scripts/update_matome.py`
-- 手動実行: GitHub Actions画面から「Run workflow」
-
-**自動更新の処理内容:**
-1. Qiitaから最新記事をpull
-2. 過去30日以内の新記事を検出
-3. タイトル・タグからカテゴリを判定し適切なまとめに追加
-4. 人気マーカーを更新
-5. 自動コミット・プッシュ
+**人気マーカー:**
+- 🔥: いいね20件以上 または 閲覧数10,000以上
+- ⭐: いいね10件以上 または 閲覧数5,000以上
 
 ### 生成AI記事まとめの自動更新
 

@@ -6,6 +6,9 @@ on:
     branches:
       - main
       - master
+    # まとめページの対応表だけの push は update-matome.yml が処理する
+    paths-ignore:
+      - 'matome/**'
   workflow_dispatch:
 
 permissions:
