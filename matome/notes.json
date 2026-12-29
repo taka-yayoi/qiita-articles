@@ -1,0 +1,155 @@
+{
+ "3bb88b204f47bdf091eb": {
+  "title": "今さら聞けないPython - pandasを用いたデータ分析",
+  "note": [
+   ":::note warn",
+   "この記事は2023年3月時点の内容です。サンプルコードは `/dbfs/` や `dbfs:/` で始まるパスを使っています。DBFS ルートは現在は非推奨で、新しいアカウントでは使えません。コードが動かない場合は、ファイルを Unity Catalog ボリュームに置き、パスを `/Volumes/...` に読み替えてください。",
+   "",
+   "- [Databricksのボリュームとワークスペースファイルにおけるファイルパスの指定](https://qiita.com/taka_yayoi/items/e384f4958c3ffc84b820)",
+   "- [Databricksを使い始めたときに感じる疑問を、5年後のFree Editionで確かめ直してみた](https://qiita.com/taka_yayoi/items/9c58bcbd8b865aea6222)",
+   ":::"
+  ]
+ },
+ "5415db284b96c7c60d44": {
+  "title": "今さら聞けないPython - Sparkのご紹介",
+  "note": [
+   ":::note warn",
+   "この記事は2023年3月時点の内容です。サンプルコードは `dbfs:/` で始まるパスを使っています。DBFS ルートは現在は非推奨で、新しいアカウントでは使えません。コードが動かない場合は、ファイルを Unity Catalog ボリュームに置き、パスを `/Volumes/...` に読み替えてください。",
+   "",
+   "- [Databricksのボリュームとワークスペースファイルにおけるファイルパスの指定](https://qiita.com/taka_yayoi/items/e384f4958c3ffc84b820)",
+   "- [Databricksを使い始めたときに感じる疑問を、5年後のFree Editionで確かめ直してみた](https://qiita.com/taka_yayoi/items/9c58bcbd8b865aea6222)",
+   ":::"
+  ]
+ },
+ "b3275a1983c51a8bbe1a": {
+  "title": "Databricksにおけるジョブ管理",
+  "note": [
+   ":::note warn",
+   "この記事は2022年4月時点のドキュメントの翻訳です。Databricks のジョブは現在 Lakeflow ジョブと呼ばれており、画面と設定項目が変わっています。現在の内容は次のページをご覧ください。",
+   "",
+   "- [Lakeflowジョブの設定と編集 (Databricksドキュメント)](https://docs.databricks.com/aws/ja/jobs/configure-job)",
+   "- [Lakeflowジョブ入門：15分で始めるDatabricksのワークフロー自動化](https://qiita.com/taka_yayoi/items/b975cd6832fb94e787a5)",
+   ":::"
+  ]
+ },
+ "b89f199ff0d3a4c16140": {
+  "title": "Databricks ReposによるGit連携",
+  "note": [
+   ":::note warn",
+   "この記事は2022年2月時点のドキュメントの翻訳です。Repos は現在 Git フォルダーと呼ばれています。Git フォルダーは `/Repos` の下だけでなく、ワークスペースの任意の場所に作れます。現在の内容は次のページをご覧ください。",
+   "",
+   "- [Databricks Reposはどうなりましたか? (Databricksドキュメント)](https://docs.databricks.com/aws/ja/repos/what-happened-repos)",
+   "- [DatabricksのGitフォルダー](https://qiita.com/taka_yayoi/items/4bdcc027a93db9549f5b)",
+   ":::"
+  ]
+ },
+ "e16c7272a7feb5ec9a92": {
+  "title": "Databricksにおけるファイルシステム",
+  "note": [
+   ":::note warn",
+   "この記事は2021年3月時点の内容です。DBFS ルートと DBFS マウントは現在は非推奨で、新しいアカウントでは使えません。現在は、ファイルを Unity Catalog ボリュームかワークスペースファイルに置きます。現在の内容は次のページをご覧ください。",
+   "",
+   "- [DBFSとは (Databricksドキュメント)](https://docs.databricks.com/aws/ja/dbfs/)",
+   "- [Databricksファイルシステム、ワークスペースファイル、ボリュームの違い](https://qiita.com/taka_yayoi/items/d61a77747ec7325d6526)",
+   "- [Databricksを使い始めたときに感じる疑問を、5年後のFree Editionで確かめ直してみた](https://qiita.com/taka_yayoi/items/9c58bcbd8b865aea6222)",
+   ":::"
+  ]
+ },
+ "df143647dcf5942b51c6": {
+  "title": "DatabricksのAuto Loader",
+  "note": [
+   ":::note warn",
+   "この記事は2022年4月時点のドキュメントの翻訳です。サンプルコードの一部は `/FileStore` のパスを使っていますが、DBFS ルートは現在は非推奨で、新しいアカウントでは使えません。現在の内容は次のページをご覧ください。",
+   "",
+   "- [Auto Loaderとは (Databricksドキュメント)](https://docs.databricks.com/aws/ja/ingestion/cloud-object-storage/auto-loader/)",
+   "- [Databricks Auto Loaderのファイル検出3モード比較: ディレクトリ一覧 / クラシック通知 / ファイルイベント](https://qiita.com/taka_yayoi/items/0f577c3e06724f3f6e39)",
+   ":::"
+  ]
+ },
+ "897264c486e179d72247": {
+  "title": "Databricksファイルシステム(DBFS)",
+  "note": [
+   ":::note warn",
+   "この記事は2022年1月時点のドキュメントの翻訳です。DBFS ルートと DBFS マウントは現在は非推奨で、新しいアカウントでは使えません。現在は、ファイルを Unity Catalog ボリュームかワークスペースファイルに置きます。現在の内容は次のページをご覧ください。",
+   "",
+   "- [DBFSとは (Databricksドキュメント)](https://docs.databricks.com/aws/ja/dbfs/)",
+   "- [Databricksファイルシステム、ワークスペースファイル、ボリュームの違い](https://qiita.com/taka_yayoi/items/d61a77747ec7325d6526)",
+   ":::"
+  ]
+ },
+ "8d951b660cd87c6c5f18": {
+  "title": "Databricksクラスターの設定",
+  "note": [
+   ":::note warn",
+   "この記事は2022年10月時点のドキュメントの翻訳です。アクセスモードの名称は、Single User が「専用」、Shared が「標準」に変わっています。また、DBFS ルートは現在は非推奨で、新しいアカウントでは使えません。現在の内容は次の記事をご覧ください。",
+   "",
+   "- [[2025年5月版] Databricksにおける計算資源](https://qiita.com/taka_yayoi/items/0f6431eec4f8b6421e09)",
+   ":::"
+  ]
+ },
+ "d5ea3dede05a180091b2": {
+  "title": "Databricksの良いところ(Jupyter notebookとの比較)",
+  "note": [
+   ":::note warn",
+   "この記事は2021年7月時点の内容で、ハンズオンの環境として Databricks Community Edition を使っています。現在の無料版は Databricks Free Edition です。現在の内容は次の記事をご覧ください。",
+   "",
+   "- [Databricks Free Edition](https://qiita.com/taka_yayoi/items/33e9cfa7ca9ca9febe72)",
+   "- [Databricks Free Editionチュートリアル](https://qiita.com/taka_yayoi/items/d45da4e3048b35152208)",
+   ":::"
+  ]
+ },
+ "225c4db5dffa51cbbbae": {
+  "title": "Databricksにおけるデータオブジェクトのアクセス権管理",
+  "note": [
+   ":::note warn",
+   "この記事は2021年6月時点のドキュメントの翻訳で、Hive メタストアのテーブルアクセスコントロールを説明しています。この仕組みは現在はレガシーの扱いで、権限は Unity Catalog で管理することが推奨されています。現在の内容は次のページをご覧ください。",
+   "",
+   "- [Hive metastore権限とセキュリティ保護対象オブジェクト（レガシー） (Databricksドキュメント)](https://docs.databricks.com/aws/ja/data-governance/table-acls/object-privileges)",
+   "- [Unity Catalogを理解する](https://qiita.com/taka_yayoi/items/9095843d094637625e13)",
+   ":::"
+  ]
+ },
+ "a26a1fb49c0e217ad10b": {
+  "title": "DatabricksにおけるAmazon S3の取り扱い",
+  "note": [
+   ":::note warn",
+   "この記事は2021年9月時点のドキュメントの翻訳で、DBFS マウントで S3 バケットにアクセスする方法を説明しています。DBFS マウントは現在は非推奨で、新しいアカウントでは使えません。現在は、Unity Catalog のボリュームや外部ロケーションを使います。現在の内容は次のページをご覧ください。",
+   "",
+   "- [DBFSとは (Databricksドキュメント)](https://docs.databricks.com/aws/ja/dbfs/)",
+   "- [Unity Catalogを理解する](https://qiita.com/taka_yayoi/items/9095843d094637625e13)",
+   ":::"
+  ]
+ },
+ "4fa98b343a91b8eaa480": {
+  "title": "Databricksにおけるデータのインポート、読み込み、変更",
+  "note": [
+   ":::note warn",
+   "この記事は2021年3月時点のドキュメントの翻訳で、UI から DBFS にデータをアップロードする方法を説明しています。DBFS ルートは現在は非推奨で、新しいアカウントでは使えません。現在は、ファイルを Unity Catalog ボリュームにアップロードします。現在の内容は次のページをご覧ください。",
+   "",
+   "- [DBFSとは (Databricksドキュメント)](https://docs.databricks.com/aws/ja/dbfs/)",
+   "- [Databricksファイルシステム、ワークスペースファイル、ボリュームの違い](https://qiita.com/taka_yayoi/items/d61a77747ec7325d6526)",
+   ":::"
+  ]
+ },
+ "2e652c2796a8738acac8": {
+  "title": "今さら聞けない画像処理",
+  "note": [
+   ":::note warn",
+   "この記事は2022年10月時点の内容です。サンプルコードは `/dbfs/` や `/FileStore` で始まるパスを使っています。DBFS ルートは現在は非推奨で、新しいアカウントでは使えません。コードが動かない場合は、ファイルを Unity Catalog ボリュームに置き、パスを `/Volumes/...` に読み替えてください。",
+   "",
+   "- [Databricksのボリュームとワークスペースファイルにおけるファイルパスの指定](https://qiita.com/taka_yayoi/items/e384f4958c3ffc84b820)",
+   "- [Databricksを使い始めたときに感じる疑問を、5年後のFree Editionで確かめ直してみた](https://qiita.com/taka_yayoi/items/9c58bcbd8b865aea6222)",
+   ":::"
+  ]
+ },
+ "d3a46efdc1ad01a581d0": {
+  "title": "DatabricksのノートブックスコープPythonライブラリ",
+  "note": [
+   ":::note warn",
+   "この記事は2022年5月時点のドキュメントの翻訳です。DBFS に置いたパッケージを `%pip` でインストールする手順が含まれていますが、DBFS ルートは現在は非推奨で、新しいアカウントでは使えません。現在は、パッケージを Unity Catalog ボリュームかワークスペースファイルに置きます。",
+   "",
+   "- [Databricksのボリュームとワークスペースファイルにおけるファイルパスの指定](https://qiita.com/taka_yayoi/items/e384f4958c3ffc84b820)",
+   ":::"
+  ]
+ }
+}

@@ -64,6 +64,12 @@ jobs:
           npx qiita publish 68fc3d67880d2dcb32bb --force || true
           npx qiita publish 6a39a3fc5d24780b09a0 --force || true
           npx qiita publish 51498e315d95692b243a --force || true
+          # 冒頭に注記を入れた記事を公開する
+          if [ -s /tmp/changed_articles.txt ]; then
+            while read -r basename; do
+              npx qiita publish "$basename" --force || true
+            done < /tmp/changed_articles.txt
+          fi
 
       - name: Commit and push changes
         run: |

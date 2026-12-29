@@ -26,6 +26,9 @@ PUBLIC_DIR = "public"
 MATOME_DIR = "matome"
 ASSIGNMENTS_FILE = os.path.join(MATOME_DIR, "assignments.json")
 CONFIG_FILE = os.path.join(MATOME_DIR, "config.json")
+NOTES_FILE = os.path.join(MATOME_DIR, "notes.json")
+# 注記を入れて内容が変わった記事のファイル名を書き出す先（ワークフローが公開に使う）
+CHANGED_ARTICLES_FILE = os.environ.get("CHANGED_ARTICLES_FILE", "/tmp/changed_articles.txt")
 
 # まとめ記事の定義
 MATOME_FILES = {
@@ -365,6 +368,69 @@ def update_section_notes(pages, section_notes):
                 lines[index + 1:index + 1] = [""] + block + [""]
 
 
+def find_article_files():
+    """記事ID → ファイルパスの対応を作る（ファイル名が記事IDと違う記事があるため）"""
+    files = {}
+    id_pattern = re.compile(r"^id: '?([a-f0-9]+)'?\s*$", re.M)
+    for filename in os.listdir(PUBLIC_DIR):
+        if not filename.endswith(".md"):
+            continue
+        path = os.path.join(PUBLIC_DIR, filename)
+        with open(path, "r", encoding="utf-8") as f:
+            head = f.read(2000)
+        match = id_pattern.search(head)
+        if match:
+            files[match.group(1)] = path
+    return files
+
+
+def apply_article_notes(notes):
+    """notes.json にある注記を、記事本文の一番上に入れる。
+
+    本文が「:::note warn」で始まり、次の行が「この記事は20」で始まる場合は、
+    このスクリプトが入れた注記として扱い、notes.json の内容で置き換える。
+    """
+    changed = []
+    if not notes:
+        return changed
+    files = find_article_files()
+    for article_id, entry in notes.items():
+        path = files.get(article_id)
+        if path is None:
+            print(f"Warning: 注記を入れる記事が見つかりません ({article_id})")
+            continue
+        with open(path, "r", encoding="utf-8") as f:
+            content = f.read()
+        match = re.match(r"^---\n.*?\n---\n", content, re.S)
+        if match is None:
+            print(f"Warning: フロントマターが読めないため注記を入れられません ({article_id})")
+            continue
+        front, body = content[:match.end()], content[match.end():]
+
+        lines = body.split("\n")
+        start = 0
+        while start < len(lines) and lines[start].strip() == "":
+            start += 1
+        if (start + 1 < len(lines) and lines[start].strip() == ":::note warn"
+                and lines[start + 1].startswith("この記事は20")):
+            end = start + 1
+            while end < len(lines) and lines[end].strip() != ":::":
+                end += 1
+            rest = lines[end + 1:]
+            while rest and rest[0].strip() == "":
+                rest = rest[1:]
+        else:
+            rest = lines[start:]
+
+        new_content = front + "\n".join(entry["note"] + [""] + rest)
+        if new_content != content:
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(new_content)
+            changed.append(os.path.basename(path)[:-3])
+            print(f"Note added: {entry.get('title', article_id)}")
+    return changed
+
+
 def report_unassigned(pages, assignments, article_stats):
     """まとめページにも assignments.json にもない最近の記事を報告する"""
     listed = set()
@@ -459,6 +525,12 @@ def main():
     update_terms(pages, config.get("terms", []))
     update_section_notes(pages, config.get("section_notes", {}))
     save_pages(pages)
+
+    # 古くなった記事の冒頭に注記を入れる
+    changed_articles = apply_article_notes(load_json(NOTES_FILE, {}))
+    with open(CHANGED_ARTICLES_FILE, "w", encoding="utf-8") as f:
+        f.write("\n".join(changed_articles) + ("\n" if changed_articles else ""))
+    print(f"Articles with new or updated notes: {len(changed_articles)}")
 
     # 6. 対応表にない最近の記事を報告する
     report_unassigned(pages, assignments, article_stats)
