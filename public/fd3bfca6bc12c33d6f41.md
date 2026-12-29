@@ -3,7 +3,7 @@ title: Databricksアシスタントの新たなUIを試してみる
 tags:
   - Databricks
 private: false
-updated_at: '2023-12-10T18:20:29+09:00'
+updated_at: '2026-12-29T15:19:53+09:00'
 id: fd3bfca6bc12c33d6f41
 organization_url_name: databricks
 slide: false
@@ -11,6 +11,13 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+:::note warn
+この記事は2023年12月に公開した内容です。Databricksアシスタントは、2026年3月に Genie Code になりました。現在の内容は次のページをご覧ください。
+
+- [Databricks AIアシスタントの進化とGenie Code](https://qiita.com/taka_yayoi/items/4700868cdc287f19840a)
+- [新Genieの発表を受けて、Genieファミリーの変遷と構成、今後の方向性を整理する](https://qiita.com/taka_yayoi/items/49129c0d657364f3bd04)
+:::
+
 こちらのアップデートで、Databricksアシスタントがデフォルトで有効化されました。なお、管理者画面からオプトアウト(無効化)することが可能です。
 
 https://docs.databricks.com/ja/release-notes/product/2023/november.html#ai-assistive-features-are-enabled-by-default

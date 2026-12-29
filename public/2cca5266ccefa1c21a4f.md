@@ -5,7 +5,7 @@ tags:
   - Databricks_Community_Edition
   - Databricks
 private: false
-updated_at: '2024-07-27T15:58:32+09:00'
+updated_at: '2026-12-29T15:19:53+09:00'
 id: 2cca5266ccefa1c21a4f
 organization_url_name: databricks
 slide: false
@@ -13,6 +13,13 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+:::note warn
+この記事は2024年7月に公開した内容です。Databricks Community Edition を使っています。現在の無料版は Databricks Free Edition です。現在の内容は次のページをご覧ください。
+
+- [Databricks Free Edition](https://qiita.com/taka_yayoi/items/33e9cfa7ca9ca9febe72)
+- [Databricks Free Editionチュートリアル](https://qiita.com/taka_yayoi/items/d45da4e3048b35152208)
+:::
+
 こちらでは、無料で利用できるDatabricks Community Editionを用いて、分類の一手法であるXGBoostを使って、特徴量からアヤメ(iris)を種類を特定(分類)するとともに、Databricksの画面や機能に慣れていただきます。
 
 こちらの続編となります。前回は一年前でした。

@@ -4,7 +4,7 @@ tags:
   - Databricks
   - VectorSearch
 private: false
-updated_at: '2024-05-13T14:19:03+09:00'
+updated_at: '2026-12-29T15:19:53+09:00'
 id: 3bdffae4bd040d25ee60
 organization_url_name: databricks
 slide: false
@@ -12,6 +12,10 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+:::note warn
+この記事は2023年12月に公開した内容です。Vector Search は現在 Databricks AI Search と呼ばれています。
+:::
+
 こちらのウォークスルーです。まずは本当に一通り動かすところまでです。
 
 https://qiita.com/taka_yayoi/items/529b8ae9da0a7a5e2d9c

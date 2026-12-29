@@ -3,7 +3,7 @@ title: Databricks Reposでゴミ箱がサポートされました！
 tags:
   - Databricks
 private: false
-updated_at: '2023-07-22T07:39:25+09:00'
+updated_at: '2026-12-29T15:19:53+09:00'
 id: 41ed8fdaf5349cce0eb7
 organization_url_name: databricks
 slide: false
@@ -11,6 +11,13 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+:::note warn
+この記事は2023年7月に公開した内容です。Repos は現在 Git フォルダーと呼ばれています。Git フォルダーは `/Repos` の下だけでなく、ワークスペースの任意の場所に作れます。現在の内容は次のページをご覧ください。
+
+- [Databricks Reposはどうなりましたか? (Databricksドキュメント)](https://docs.databricks.com/aws/ja/repos/what-happened-repos)
+- [DatabricksのGitフォルダー](https://qiita.com/taka_yayoi/items/4bdcc027a93db9549f5b)
+:::
+
 こちらのアップデートです。
 
 https://docs.databricks.com/release-notes/product/2023/july.html#move-to-trash-enabled-for-repos

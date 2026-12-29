@@ -3,7 +3,7 @@ title: 4月にDatabricksワークフローに導入される新たなアップ�
 tags:
   - Databricks
 private: false
-updated_at: '2023-04-05T20:05:44+09:00'
+updated_at: '2026-12-29T15:19:54+09:00'
 id: 3bb1e90fbf06e92dcda5
 organization_url_name: databricks
 slide: false
@@ -11,6 +11,13 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+:::note warn
+この記事は2023年4月に公開した内容です。Databricks のジョブ (ワークフロー) は現在 Lakeflow ジョブと呼ばれており、画面と設定項目が変わっています。現在の内容は次のページをご覧ください。
+
+- [Lakeflowジョブの設定と編集 (Databricksドキュメント)](https://docs.databricks.com/aws/ja/jobs/configure-job)
+- [Lakeflowジョブ入門：15分で始めるDatabricksのワークフロー自動化](https://qiita.com/taka_yayoi/items/b975cd6832fb94e787a5)
+:::
+
 [Exciting new updates coming to Workflows in April \- The Databricks Blog](https://www.databricks.com/blog/2023/04/04/exciting-new-updates-coming-workflows-april.html)の翻訳です。
 
 :::note warn

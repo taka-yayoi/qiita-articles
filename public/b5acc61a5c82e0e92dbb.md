@@ -5,7 +5,7 @@ tags:
   - DeltaLiveTables
   - UnityCatalog
 private: false
-updated_at: '2023-06-21T09:25:20+09:00'
+updated_at: '2026-12-29T15:19:54+09:00'
 id: b5acc61a5c82e0e92dbb
 organization_url_name: databricks
 slide: false
@@ -13,6 +13,13 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+:::note warn
+この記事は2023年4月に公開した内容です。Delta Live Tables (DLT) は現在 Lakeflow Spark 宣言型パイプライン (SDP) と呼ばれており、書き方や画面が変わっています。現在の内容は次のページをご覧ください。
+
+- [Lakeflow SDP入門：基礎から実践まで](https://qiita.com/taka_yayoi/items/e15caec3c71a27aa12b1)
+- [Lakeflow Spark宣言型パイプライン(SDP)チュートリアルのウォークスルー](https://qiita.com/taka_yayoi/items/362d835b78dde24bb8de)
+:::
+
 [Use Unity Catalog with your Delta Live Tables pipelines \| Databricks on AWS](https://docs.databricks.com/delta-live-tables/unity-catalog.html) [2023/6/14時点]の翻訳です。
 
 :::note warn

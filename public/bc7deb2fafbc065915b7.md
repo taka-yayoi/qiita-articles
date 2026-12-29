@@ -6,7 +6,7 @@ tags:
   - LLMOps
   - Databricks_AI_BI
 private: false
-updated_at: '2026-03-04T11:03:58+09:00'
+updated_at: '2026-12-29T15:19:54+09:00'
 id: bc7deb2fafbc065915b7
 organization_url_name: databricks
 slide: false
@@ -14,6 +14,12 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+:::note warn
+この記事は2026年3月に公開した内容です。Genie スペースは、2026年6月に Genie Agent になりました。現在の内容は次のページをご覧ください。
+
+- [新Genieの発表を受けて、Genieファミリーの変遷と構成、今後の方向性を整理する](https://qiita.com/taka_yayoi/items/49129c0d657364f3bd04)
+:::
+
 # はじめに
 
 本記事は、Databricks AI/BI Genieスペースの設計・設定に関するベストプラクティスをまとめたものです。以下のソースをもとに構成しています。

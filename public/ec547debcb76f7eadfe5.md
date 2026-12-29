@@ -4,7 +4,7 @@ tags:
   - Databricks
   - DeltaLiveTables
 private: false
-updated_at: '2022-02-19T10:09:22+09:00'
+updated_at: '2026-12-29T15:19:53+09:00'
 id: ec547debcb76f7eadfe5
 organization_url_name: databricks
 slide: false
@@ -12,6 +12,13 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+:::note warn
+この記事は2022年2月に公開した内容です。Delta Live Tables (DLT) は現在 Lakeflow Spark 宣言型パイプライン (SDP) と呼ばれており、書き方や画面が変わっています。現在の内容は次のページをご覧ください。
+
+- [Lakeflow SDP入門：基礎から実践まで](https://qiita.com/taka_yayoi/items/e15caec3c71a27aa12b1)
+- [Lakeflow Spark宣言型パイプライン(SDP)チュートリアルのウォークスルー](https://qiita.com/taka_yayoi/items/362d835b78dde24bb8de)
+:::
+
 [Delta Live Tables(DLT)](https://qiita.com/taka_yayoi/items/7fe8ed2c2f95fd53cc3d)を用いることで、複雑なデータパイプラインであっても簡単かつ、信頼性高く構築、運用が行えるようになります。
 
 DLT単体でもパイプラインを実行できますが、これと[Databricks Jobs](https://qiita.com/taka_yayoi/items/b3275a1983c51a8bbe1a)とを組み合わせると、さらに複雑な処理を自動化することができます。

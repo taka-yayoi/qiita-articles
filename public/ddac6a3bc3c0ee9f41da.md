@@ -1,11 +1,11 @@
 ---
 title: Databricks Reposによるデータサイエンスの本格運用
 tags:
-  - GitHub
-  - Databricks
   - CICD
+  - Databricks
+  - GitHub
 private: false
-updated_at: '2021-03-24T04:38:37+09:00'
+updated_at: '2026-12-29T15:19:53+09:00'
 id: ddac6a3bc3c0ee9f41da
 organization_url_name: databricks
 slide: false
@@ -13,6 +13,13 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+:::note warn
+この記事は2021年3月に公開した内容です。Repos は現在 Git フォルダーと呼ばれています。Git フォルダーは `/Repos` の下だけでなく、ワークスペースの任意の場所に作れます。現在の内容は次のページをご覧ください。
+
+- [Databricks Reposはどうなりましたか? (Databricksドキュメント)](https://docs.databricks.com/aws/ja/repos/what-happened-repos)
+- [DatabricksのGitフォルダー](https://qiita.com/taka_yayoi/items/4bdcc027a93db9549f5b)
+:::
+
 [Databricks Repos Integrates With Git Providers for a Better Development Experience\- The Databricks Blog](https://databricks.com/blog/2021/03/16/productionize-data-science-with-repos-on-databricks.html)の翻訳です。
 
 **Gitベースのコラボレーション、再現性確保、CI/CDがより容易になりました**

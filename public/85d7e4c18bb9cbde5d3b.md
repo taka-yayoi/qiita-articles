@@ -2,12 +2,12 @@
 title: MLflowでDatabricks Genieスペースを評価・改善する — トレーシングからLLMジャッジ、自動改善案生成まで
 tags:
   - Databricks
-  - MLflow
-  - 生成AI
   - LLM
   - LLMOps
+  - MLflow
+  - 生成AI
 private: false
-updated_at: '2026-05-30T08:29:05+09:00'
+updated_at: '2026-12-29T15:19:54+09:00'
 id: 85d7e4c18bb9cbde5d3b
 organization_url_name: databricks
 slide: false
@@ -15,6 +15,12 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+:::note warn
+この記事は2026年5月に公開した内容です。Genie スペースは、2026年6月に Genie Agent になりました。現在の内容は次のページをご覧ください。
+
+- [新Genieの発表を受けて、Genieファミリーの変遷と構成、今後の方向性を整理する](https://qiita.com/taka_yayoi/items/49129c0d657364f3bd04)
+:::
+
 # はじめに
 
 Databrick Genieスペースは、ビジネスユーザーが自然言語でデータに質問できるtext-to-SQLのAIアシスタントです。Unity Catalogのテーブル群に対して、テキスト指示やSQL式、ベンチマークを設定しておくことで、Genieが質問をSQLに翻訳して回答します。
