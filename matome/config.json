@@ -140,7 +140,7 @@
    "where": "その4「Mosaic AI」"
   },
   {
-   "old": "AI Gateway、Unity AI Gateway",
+   "old": "AI Gateway (Mosaic AI Gateway)、Unity AI Gateway",
    "new": "Unity Gateway",
    "where": "その4「Unity Gateway」"
   }
@@ -275,7 +275,7 @@
    ],
    "# Unity Gateway": [
     "モデルの呼び出し、MCP、コーディングエージェントの利用を1か所で管理する Unity Gateway の記事です。",
-    "名称の変遷: AI Gateway → Unity AI Gateway → Unity Gateway。"
+    "名称の変遷: AI Gateway (Mosaic AI Gateway) → Unity AI Gateway → Unity Gateway。"
    ],
    "# Mosaic AI": [
     "名称の変遷: Mosaic AI という名称は、現在は使われていません。Mosaic AI Vector Search は、現在 Databricks AI Search と呼ばれています。"
