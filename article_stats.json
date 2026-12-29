@@ -2,7 +2,7 @@
   "22e20dec53ed16293c12": {
     "title": "Databricksの投稿記事から見る2026年の振り返り",
     "likes_count": 1,
-    "page_views_count": 304,
+    "page_views_count": 308,
     "created_at": "2026-12-27T08:08:51+09:00",
     "tags": [
       "Databricks",
@@ -28,7 +28,7 @@
   "9c58bcbd8b865aea6222": {
     "title": "Databricksを使い始めたときに感じる疑問を、5年後のFree Editionで確かめ直してみた",
     "likes_count": 0,
-    "page_views_count": 274,
+    "page_views_count": 275,
     "created_at": "2026-12-24T06:55:14+09:00",
     "tags": [
       "Databricks",
@@ -80,7 +80,7 @@
   "23adf440b90fc21dc275": {
     "title": "Databricks Free Edition で学ぶ AI エージェントの評価と改善：学生向けハンズオンの作り方",
     "likes_count": 3,
-    "page_views_count": 544,
+    "page_views_count": 545,
     "created_at": "2026-12-18T13:30:58+09:00",
     "tags": [
       "Databricks",
@@ -93,7 +93,7 @@
   "5c4af9c987404e5124a6": {
     "title": "Databricks が公開した Unity Ontology のオープンソース版をローカルで動かす",
     "likes_count": 5,
-    "page_views_count": 1377,
+    "page_views_count": 1382,
     "created_at": "2026-12-17T07:23:15+09:00",
     "tags": [
       "Databricks",
@@ -106,7 +106,7 @@
   "03a091729ee79043df96": {
     "title": "Databricks Genie Agent のベンチマークに LLMOps の評価の流れが入った: LLM ジャッジ、評価基準、人のレビューを試す",
     "likes_count": 2,
-    "page_views_count": 600,
+    "page_views_count": 602,
     "created_at": "2026-12-15T21:23:28+09:00",
     "tags": [
       "Databricks",
@@ -197,7 +197,7 @@
   "9ccb1f3602d4d246b07e": {
     "title": "Word の数式を LaTeX にする：OMML・埋め込み数式・画像の3つの形式を変換してみた",
     "likes_count": 0,
-    "page_views_count": 601,
+    "page_views_count": 602,
     "created_at": "2026-12-08T12:11:09+09:00",
     "tags": [
       "Databricks",
@@ -288,7 +288,7 @@
   "81b6578681e0e02c139a": {
     "title": "【2027年版】Databricks初心者のための学習ガイド: Genie Code に作らせて学ぶ、やりたいこと別のロードマップ",
     "likes_count": 4,
-    "page_views_count": 1671,
+    "page_views_count": 1674,
     "created_at": "2026-12-02T12:39:13+09:00",
     "tags": [
       "Databricks",
@@ -301,7 +301,7 @@
   "6b1a31347b2ae7fb6906": {
     "title": "LLM ジャッジを確かめる人のラベルは、20件で足りるのか: 選び方で kappa が0.04にも0.79にもなった",
     "likes_count": 2,
-    "page_views_count": 884,
+    "page_views_count": 885,
     "created_at": "2026-12-01T11:50:25+09:00",
     "tags": [
       "MLflow",
@@ -574,7 +574,7 @@
   "44109b31adf5a7f882c6": {
     "title": "Databricks ジョブの AI 関数タスクで、請求書 PDF の解析・抽出・分類を SQL なしで組んでみた",
     "likes_count": 0,
-    "page_views_count": 457,
+    "page_views_count": 458,
     "created_at": "2026-11-06T18:10:27+09:00",
     "tags": [
       "Databricks",
@@ -600,7 +600,7 @@
   "1beba4da59a900e293c8": {
     "title": "Databricks の Genie Code と Genie One のトレースを統合トレーステーブルで読む",
     "likes_count": 0,
-    "page_views_count": 928,
+    "page_views_count": 929,
     "created_at": "2026-11-04T14:37:58+09:00",
     "tags": [
       "Databricks",
@@ -704,7 +704,7 @@
   "3efc82120727a012c036": {
     "title": "「ハーネス」とは何か: Claude Code の裏側で起きていることから理解する",
     "likes_count": 13,
-    "page_views_count": 12379,
+    "page_views_count": 12383,
     "created_at": "2026-10-23T21:24:08+09:00",
     "tags": [
       "AIエージェント",
@@ -834,7 +834,7 @@
   "04b9c7e7ed713f16d3dc": {
     "title": "DatabricksのサービスポリシーでOpenJevをjudgeにしたガードレールを作る",
     "likes_count": 1,
-    "page_views_count": 796,
+    "page_views_count": 797,
     "created_at": "2026-10-10T14:25:12+09:00",
     "tags": [
       "Databricks",
@@ -1523,7 +1523,7 @@
   "41044c8808dfcc2b3ba6": {
     "title": "MMF AgentをGenie Codeで動かしてみた",
     "likes_count": 2,
-    "page_views_count": 1007,
+    "page_views_count": 1008,
     "created_at": "2026-07-28T12:30:16+09:00",
     "tags": [
       "Databricks",
@@ -1651,7 +1651,7 @@
   "7df29c4c809b469a6865": {
     "title": "「作って終わり」を卒業する: Databricks Free EditionでLLMOpsを1周する—JEDAIもくもく会ハンズオン",
     "likes_count": 4,
-    "page_views_count": 1447,
+    "page_views_count": 1448,
     "created_at": "2026-07-17T14:37:51+09:00",
     "tags": [
       "Databricks",
@@ -1859,7 +1859,7 @@
   "baaab4e6ed75a7c0dd0d": {
     "title": "【実践】Databricks Agent SkillsでClaude CodeにLakeflowパイプラインを作らせてみた",
     "likes_count": 2,
-    "page_views_count": 2425,
+    "page_views_count": 2426,
     "created_at": "2026-06-30T13:58:35+09:00",
     "tags": [
       "Databricks",
@@ -1898,7 +1898,7 @@
   "3014f6524ce548b3f2f2": {
     "title": "Databricks認定生成AIエンジニアアソシエイトに再認定で合格しました(2年前との差分まとめ)",
     "likes_count": 2,
-    "page_views_count": 1752,
+    "page_views_count": 1753,
     "created_at": "2026-06-25T15:06:24+09:00",
     "tags": [
       "Databricks",
@@ -1911,7 +1911,7 @@
   "61172460ee68638402d2": {
     "title": "【保存版】Databricksを日本語で学ぶための記事＆書籍ガイド：Spark・Delta Lake・MLflowまで",
     "likes_count": 16,
-    "page_views_count": 6275,
+    "page_views_count": 6276,
     "created_at": "2026-06-25T09:36:35+09:00",
     "tags": [
       "初心者",
@@ -2054,7 +2054,7 @@
   "2ff51f2df46cc1285ba3": {
     "title": "メタハーネスとは何か ― Databricks発のOSS『Omnigent』が解決しようとしていること",
     "likes_count": 23,
-    "page_views_count": 13053,
+    "page_views_count": 13054,
     "created_at": "2026-06-14T08:10:40+09:00",
     "tags": [
       "Databricks",
@@ -2371,7 +2371,7 @@
   "5ac13e790aed2df61159": {
     "title": "MLflowのトレースをUnity Catalogに保存してSQLで分析する ― OpenTelemetry連携ウォークスルー",
     "likes_count": 0,
-    "page_views_count": 903,
+    "page_views_count": 904,
     "created_at": "2026-05-20T15:27:29+09:00",
     "tags": [
       "Databricks",
@@ -2601,7 +2601,7 @@
   "7d9323474bb8a9637c4b": {
     "title": "ハーネスエンジニアリング入門:MLflow Tracing と LLM-as-a-Judge でAIエージェントを育てる (連載 第3回)",
     "likes_count": 3,
-    "page_views_count": 1776,
+    "page_views_count": 1777,
     "created_at": "2026-04-29T09:03:42+09:00",
     "tags": [
       "Databricks",
@@ -2784,7 +2784,7 @@
   "902f94064fc56789ce1d": {
     "title": "プラットフォーム管理者にとってのDatabricks Apps (Part 1): バックエンドアーキテクチャとアクセス制御",
     "likes_count": 0,
-    "page_views_count": 1049,
+    "page_views_count": 1051,
     "created_at": "2026-04-08T10:38:26+09:00",
     "tags": [
       "Databricks",
@@ -3062,7 +3062,7 @@
   "4700868cdc287f19840a": {
     "title": "Databricks AIアシスタントの進化とGenie Code",
     "likes_count": 7,
-    "page_views_count": 5224,
+    "page_views_count": 5229,
     "created_at": "2026-03-11T14:28:59+09:00",
     "tags": [
       "Databricks",
@@ -3263,7 +3263,7 @@
   "4ae610603aa7c8f75c00": {
     "title": "Databricks AppKit・AI Dev Kit・aitools MCPの違いと使い分け",
     "likes_count": 3,
-    "page_views_count": 2732,
+    "page_views_count": 2733,
     "created_at": "2026-02-19T12:09:28+09:00",
     "tags": [
       "AppKit",
@@ -3649,7 +3649,7 @@
   "05f8c2e8a8771b0bd7c0": {
     "title": "Databricks Free Edition講座 データエンジニアリング編",
     "likes_count": 4,
-    "page_views_count": 3122,
+    "page_views_count": 3123,
     "created_at": "2026-01-16T12:04:15+09:00",
     "tags": [
       "Databricks",
@@ -3735,7 +3735,7 @@
   "ad0acd6d5b7e24fb48bf": {
     "title": "Databricksワークスペースのデフォルト権限をコンシューマーアクセスに変更する際の注意点と運用設計",
     "likes_count": 0,
-    "page_views_count": 1192,
+    "page_views_count": 1193,
     "created_at": "2026-01-09T16:37:34+09:00",
     "tags": [
       "Databricks"
@@ -3830,7 +3830,7 @@
   "e642ffb8a3460dcefe34": {
     "title": "Databricksアドベントカレンダー2025の振り返り",
     "likes_count": 3,
-    "page_views_count": 1237,
+    "page_views_count": 1238,
     "created_at": "2025-12-27T09:23:46+09:00",
     "tags": [
       "Qiita",
@@ -4037,7 +4037,7 @@
   "b5f0dbe7d720dba369ca": {
     "title": "Databricks無料版で始めるGenie入門 〜自然言語でデータ分析を体験しよう〜",
     "likes_count": 6,
-    "page_views_count": 6433,
+    "page_views_count": 6434,
     "created_at": "2025-12-12T13:55:32+09:00",
     "tags": [
       "Databricks",
@@ -4154,7 +4154,7 @@
   "51498e315d95692b243a": {
     "title": "Databricks記事のまとめページ(その4)",
     "likes_count": 0,
-    "page_views_count": 2789,
+    "page_views_count": 2794,
     "created_at": "2025-11-27T21:13:30+09:00",
     "tags": [
       "Databricks"
@@ -4163,7 +4163,7 @@
   "6a39a3fc5d24780b09a0": {
     "title": "Databricks記事のまとめページ(その3)",
     "likes_count": 0,
-    "page_views_count": 2155,
+    "page_views_count": 2159,
     "created_at": "2025-11-27T20:47:44+09:00",
     "tags": [
       "Databricks"
@@ -4335,7 +4335,7 @@
   "2af61d3fa992a589ec26": {
     "title": "生成AIによるDatabricks最新記事まとめと著者傾向分析(自動生成)",
     "likes_count": 1,
-    "page_views_count": 3180,
+    "page_views_count": 3184,
     "created_at": "2025-11-14T16:21:51+09:00",
     "tags": [
       "Databricks"
@@ -4545,7 +4545,7 @@
   "0f5fd36bbc6cd540f669": {
     "title": "MLflow 3のLoggedModelデータモデル完全ガイド",
     "likes_count": 1,
-    "page_views_count": 2240,
+    "page_views_count": 2241,
     "created_at": "2025-10-25T13:43:45+09:00",
     "tags": [
       "Databricks",
@@ -5935,7 +5935,7 @@
   "c2686b7bc95beba4a8d1": {
     "title": "OpenAI Agents SDKを用いたマルチエージェントのポートフォリオコラボレーション",
     "likes_count": 5,
-    "page_views_count": 7086,
+    "page_views_count": 7087,
     "created_at": "2025-06-09T16:40:33+09:00",
     "tags": [
       "OpenAI",
@@ -6053,7 +6053,7 @@
   "0b57f38c05b2c4720ed1": {
     "title": "Databricksのメトリクスビュー",
     "likes_count": 8,
-    "page_views_count": 7196,
+    "page_views_count": 7202,
     "created_at": "2025-05-31T10:20:11+09:00",
     "tags": [
       "Databricks"
@@ -6514,7 +6514,7 @@
   "2c6b673162599c523359": {
     "title": "GPT-4.1とGPT-4oをDatabricksで比較してみる",
     "likes_count": 1,
-    "page_views_count": 9926,
+    "page_views_count": 9927,
     "created_at": "2025-04-29T13:12:08+09:00",
     "tags": [
       "OpenAI",
@@ -6555,7 +6555,7 @@
   "85b4838c9dd0d05c0459": {
     "title": "Databricks DLTのマルチファイルエディタ",
     "likes_count": 1,
-    "page_views_count": 940,
+    "page_views_count": 941,
     "created_at": "2025-04-23T15:51:34+09:00",
     "tags": [
       "Databricks",
@@ -6770,7 +6770,7 @@
   "1d5cce6164ab44a643cd": {
     "title": "DatabricksにおけるMLflow 3.0のサポート - ディープラーニング編",
     "likes_count": 0,
-    "page_views_count": 1211,
+    "page_views_count": 1212,
     "created_at": "2025-04-10T09:03:56+09:00",
     "tags": [
       "Databricks",
@@ -7029,7 +7029,7 @@
   "03421331485b6a50b8ac": {
     "title": "OpenAI Responses APIのWeb検索と状態",
     "likes_count": 3,
-    "page_views_count": 13006,
+    "page_views_count": 13007,
     "created_at": "2025-03-26T08:01:26+09:00",
     "tags": [
       "OpenAI",
@@ -7569,7 +7569,7 @@
   "58ab467b55830cc91cce": {
     "title": "Databricksでのファイル解凍のベストプラクティス",
     "likes_count": 0,
-    "page_views_count": 1680,
+    "page_views_count": 1681,
     "created_at": "2025-02-19T20:50:59+09:00",
     "tags": [
       "unzip",
@@ -7795,7 +7795,7 @@
   "579e8062d82517df24ff": {
     "title": "DatabricksにようこそBradeBridge: データウェアハウスのレイクハウスへの移行を加速",
     "likes_count": 2,
-    "page_views_count": 2368,
+    "page_views_count": 2369,
     "created_at": "2025-02-05T08:56:04+09:00",
     "tags": [
       "dwh",
@@ -8442,7 +8442,7 @@
   "57923e2d159a65a22118": {
     "title": "Databricksリリースノート(毎日更新)",
     "likes_count": 8,
-    "page_views_count": 19696,
+    "page_views_count": 19703,
     "created_at": "2024-12-14T15:43:09+09:00",
     "tags": [
       "Databricks"
@@ -9830,7 +9830,7 @@
   "6c2d6efd3496de3dc4b5": {
     "title": "Databricks AI/BIダッシュボードにおける次のレベルのインタラクティブ性",
     "likes_count": 1,
-    "page_views_count": 2604,
+    "page_views_count": 2605,
     "created_at": "2024-09-11T10:58:28+09:00",
     "tags": [
       "Databricks",
@@ -10181,7 +10181,7 @@
   "89eb95c0ed91b6e706ad": {
     "title": "Databricksノートブックでコマンドパレットが利用できるようになりました！",
     "likes_count": 2,
-    "page_views_count": 945,
+    "page_views_count": 946,
     "created_at": "2024-08-08T08:56:07+09:00",
     "tags": [
       "Databricks"
@@ -10576,7 +10576,7 @@
   "1cc43ffdd41935491519": {
     "title": "Databricks Container Service(DCS)のウォークスルー",
     "likes_count": 0,
-    "page_views_count": 2788,
+    "page_views_count": 2790,
     "created_at": "2024-07-03T11:33:25+09:00",
     "tags": [
       "Docker",
@@ -10687,7 +10687,7 @@
   "c1f76a39a43506fe7e33": {
     "title": "Databricks生成AIクックブック - ステップ5: 品質問題の根本原因の特定",
     "likes_count": 0,
-    "page_views_count": 1135,
+    "page_views_count": 1136,
     "created_at": "2024-06-25T17:10:16+09:00",
     "tags": [
       "Databricks",
@@ -10723,7 +10723,7 @@
   "981604b85a998ddf9b07": {
     "title": "Databricks生成AIクックブック - ステップ3: ステークホルダーのフィードバックから評価セットを作成",
     "likes_count": 0,
-    "page_views_count": 1035,
+    "page_views_count": 1036,
     "created_at": "2024-06-25T08:10:21+09:00",
     "tags": [
       "Databricks",
@@ -10993,7 +10993,7 @@
   "011f213d7de8e9f4c17b": {
     "title": "個人的Data + AI Summit 2024振り返り",
     "likes_count": 5,
-    "page_views_count": 5865,
+    "page_views_count": 5867,
     "created_at": "2024-06-16T09:55:16+09:00",
     "tags": [
       "Databricks",
@@ -11685,7 +11685,7 @@
   "dd4fe4af945c3c1eabe5": {
     "title": "Databricksにおけるデータパイプラインとオーケストレーション",
     "likes_count": 2,
-    "page_views_count": 5593,
+    "page_views_count": 5594,
     "created_at": "2024-04-27T11:46:08+09:00",
     "tags": [
       "ETL",
@@ -11757,7 +11757,7 @@
   "b21cceae9caf03faf41c": {
     "title": "50歳ITエンジニアが語る「Apache Spark徹底入門」出版への道",
     "likes_count": 8,
-    "page_views_count": 6131,
+    "page_views_count": 6132,
     "created_at": "2024-04-20T21:19:22+09:00",
     "tags": [
       "Spark",
@@ -12525,7 +12525,7 @@
   "06e06731a88af9debebc": {
     "title": "実践を通じて学ぶSpark SQL",
     "likes_count": 5,
-    "page_views_count": 13419,
+    "page_views_count": 13420,
     "created_at": "2024-02-26T21:45:53+09:00",
     "tags": [
       "SQL",
@@ -12771,7 +12771,7 @@
   "02940dae2e0effa1d917": {
     "title": "Delta LakeとUnity Catalogによる画像の管理",
     "likes_count": 4,
-    "page_views_count": 3379,
+    "page_views_count": 3381,
     "created_at": "2024-02-05T17:56:53+09:00",
     "tags": [
       "Databricks",
@@ -12792,7 +12792,7 @@
   "099a48116072a51d6bab": {
     "title": "DatabricksにおけるXMLのネイティブサポート",
     "likes_count": 1,
-    "page_views_count": 1457,
+    "page_views_count": 1458,
     "created_at": "2024-02-04T17:33:56+09:00",
     "tags": [
       "XML",
@@ -13079,7 +13079,7 @@
   "8dc72d083edb879a5e5d": {
     "title": "はじめてのDatabricks",
     "likes_count": 95,
-    "page_views_count": 63496,
+    "page_views_count": 63497,
     "created_at": "2024-01-07T22:13:36+09:00",
     "tags": [
       "Databricks"
@@ -13181,7 +13181,7 @@
   "4b3c4fe62e183cdf7d84": {
     "title": "Databricksアシスタントを用いた日本語によるLakeviewダッシュボードの作成",
     "likes_count": 4,
-    "page_views_count": 2061,
+    "page_views_count": 2062,
     "created_at": "2023-12-21T16:23:18+09:00",
     "tags": [
       "Databricks",
@@ -14190,7 +14190,7 @@
   "68fc3d67880d2dcb32bb": {
     "title": "Databricks記事のまとめページ(その2)",
     "likes_count": 6,
-    "page_views_count": 6888,
+    "page_views_count": 6889,
     "created_at": "2023-09-24T16:13:46+09:00",
     "tags": [
       "Databricks"
@@ -14695,7 +14695,7 @@
   "31190da754106b2d284e": {
     "title": "Apache Sparkとは何か",
     "likes_count": 109,
-    "page_views_count": 71721,
+    "page_views_count": 71722,
     "created_at": "2023-08-16T12:27:08+09:00",
     "tags": [
       "Spark",
@@ -14716,7 +14716,7 @@
   "f63921314c76a079f4f0": {
     "title": "DatabricksのレイクハウスフェデレーションによるRedshiftへの接続",
     "likes_count": 0,
-    "page_views_count": 1967,
+    "page_views_count": 1968,
     "created_at": "2023-08-14T16:25:51+09:00",
     "tags": [
       "AWS",
@@ -15030,7 +15030,7 @@
   "30357095822cd0c0ecb1": {
     "title": "DatabricksアシスタントのFAQ",
     "likes_count": 0,
-    "page_views_count": 2479,
+    "page_views_count": 2480,
     "created_at": "2023-07-21T09:11:48+09:00",
     "tags": [
       "Databricks",
@@ -15155,7 +15155,7 @@
   "c3ed7df9519f96900953": {
     "title": "DatabricksのTIMESTAMP_NTZタイプ",
     "likes_count": 0,
-    "page_views_count": 2152,
+    "page_views_count": 2153,
     "created_at": "2023-07-12T09:22:54+09:00",
     "tags": [
       "Databricks",
@@ -17004,7 +17004,7 @@
   "1bdbb59946ebff78a689": {
     "title": "[翻訳] GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models (前編)",
     "likes_count": 66,
-    "page_views_count": 37035,
+    "page_views_count": 37036,
     "created_at": "2023-03-21T17:08:49+09:00",
     "tags": [
       "OpenAI",
@@ -17048,7 +17048,7 @@
   "25f0e689de211c17f3d5": {
     "title": "ヘルスケア、ライフサイエンス向けレイクハウスの構築 - 大規模DICOM画像の処理を容易に",
     "likes_count": 2,
-    "page_views_count": 1719,
+    "page_views_count": 1720,
     "created_at": "2023-03-17T08:10:07+09:00",
     "tags": [
       "dicom",
@@ -17232,7 +17232,7 @@
   "bd95bfe6457e0daa12bf": {
     "title": "DatabricksとApache SparkクラスターにおけるRayのサポートの発表",
     "likes_count": 1,
-    "page_views_count": 2181,
+    "page_views_count": 2182,
     "created_at": "2023-03-02T09:23:13+09:00",
     "tags": [
       "Ray",
@@ -17344,7 +17344,7 @@
   "5c96612e462a7916eaa5": {
     "title": "Databricksにおけるノーコードのデータサイエンスと機械学習",
     "likes_count": 0,
-    "page_views_count": 1873,
+    "page_views_count": 1874,
     "created_at": "2023-02-22T12:23:58+09:00",
     "tags": [
       "Databricks",
@@ -19174,7 +19174,7 @@
   "19e1a02227e91f03121a": {
     "title": "モダンレイクハウスにおけるディメンションモデリングのベストプラクティスと実装",
     "likes_count": 0,
-    "page_views_count": 3445,
+    "page_views_count": 3446,
     "created_at": "2022-10-28T09:30:15+09:00",
     "tags": [
       "Databricks",
@@ -19761,7 +19761,7 @@
   "406b639a9dcd43dbcc54": {
     "title": "DBFSルートを操作する際の推奨事項",
     "likes_count": 0,
-    "page_views_count": 1680,
+    "page_views_count": 1681,
     "created_at": "2022-09-10T16:01:25+09:00",
     "tags": [
       "Databricks",
@@ -20068,7 +20068,7 @@
   "37acccb53284c7093413": {
     "title": "Mergeを用いたSCD(Slowly Changing Dimension) Type 2",
     "likes_count": 11,
-    "page_views_count": 16310,
+    "page_views_count": 16311,
     "created_at": "2022-08-25T17:27:11+09:00",
     "tags": [
       "Databricks",
@@ -20150,7 +20150,7 @@
   "903cfa102ab18081d85d": {
     "title": "DatabricksクラスターUIの変更",
     "likes_count": 2,
-    "page_views_count": 1899,
+    "page_views_count": 1900,
     "created_at": "2022-08-21T09:44:36+09:00",
     "tags": [
       "Databricks"
@@ -20327,7 +20327,7 @@
   "bd6a32383c5074d82570": {
     "title": "Databricksノートブックで地図ウィジェットを活用する",
     "likes_count": 0,
-    "page_views_count": 2252,
+    "page_views_count": 2253,
     "created_at": "2022-08-10T14:50:52+09:00",
     "tags": [
       "ipywidgets",
@@ -20801,7 +20801,7 @@
   "2739e39b3800ab96957e": {
     "title": "DatabricksにおけるSparkRの概要",
     "likes_count": 0,
-    "page_views_count": 2497,
+    "page_views_count": 2498,
     "created_at": "2022-07-12T21:40:40+09:00",
     "tags": [
       "R",
@@ -21409,7 +21409,7 @@
   "e27fd8b44308ea4ec8d8": {
     "title": "Databricksで初めてのETLワークロードを実行する",
     "likes_count": 2,
-    "page_views_count": 6183,
+    "page_views_count": 6184,
     "created_at": "2022-06-10T17:07:59+09:00",
     "tags": [
       "ETL",
@@ -22969,7 +22969,7 @@
   "3f2df6ddea81521ee786": {
     "title": "Unity Catalogを使い始める",
     "likes_count": 3,
-    "page_views_count": 9568,
+    "page_views_count": 9569,
     "created_at": "2022-03-13T08:30:39+09:00",
     "tags": [
       "Databricks",
@@ -23134,7 +23134,7 @@
   "47b58eb8696b278a3a82": {
     "title": "Delta Lakeテーブルのバッチ読み込み・書き込み",
     "likes_count": 7,
-    "page_views_count": 13489,
+    "page_views_count": 13490,
     "created_at": "2022-03-06T11:56:50+09:00",
     "tags": [
       "Databricks",
@@ -23568,7 +23568,7 @@
   "10194fd3b44e9575de26": {
     "title": "Databricks Jobsを使ってみる",
     "likes_count": 2,
-    "page_views_count": 11612,
+    "page_views_count": 11613,
     "created_at": "2022-02-01T13:00:03+09:00",
     "tags": [
       "Databricks",
@@ -23756,7 +23756,7 @@
   "ff4127e0d632f5e02603": {
     "title": "DatabricksのUIが日本語対応しました！",
     "likes_count": 3,
-    "page_views_count": 7369,
+    "page_views_count": 7370,
     "created_at": "2022-01-20T18:05:41+09:00",
     "tags": [
       "Databricks",
@@ -24096,7 +24096,7 @@
   "67c11c1cdd5e4e4ca0c9": {
     "title": "Pythonデータフレームを用いた構造化ストリーミング",
     "likes_count": 3,
-    "page_views_count": 4285,
+    "page_views_count": 4286,
     "created_at": "2021-12-17T09:50:59+09:00",
     "tags": [
       "Spark",
@@ -25003,7 +25003,7 @@
   "68452723299f90d3c3b8": {
     "title": "Databricksセミナー・ハンズオンまとめページ",
     "likes_count": 12,
-    "page_views_count": 21970,
+    "page_views_count": 21972,
     "created_at": "2021-10-11T07:13:11+09:00",
     "tags": [
       "セミナー",
@@ -25089,7 +25089,7 @@
   "c6907e2b861cb1070f4d": {
     "title": "Databricks記事のまとめページ(その1)",
     "likes_count": 46,
-    "page_views_count": 44906,
+    "page_views_count": 44910,
     "created_at": "2021-10-02T21:28:48+09:00",
     "tags": [
       "Databricks"
@@ -25676,7 +25676,7 @@
   "e7ce091f9d01da4b0294": {
     "title": "Databricks Connect: アプリケーション、マイクロサービスにApache Spark™の機能を",
     "likes_count": 2,
-    "page_views_count": 2404,
+    "page_views_count": 2405,
     "created_at": "2021-08-02T07:14:23+09:00",
     "tags": [
       "Python",
@@ -25887,7 +25887,7 @@
   "fcf396cf75418e87ec76": {
     "title": "ヘルスケアにおける大規模テキストデータへの自然言語処理の適用",
     "likes_count": 11,
-    "page_views_count": 8396,
+    "page_views_count": 8397,
     "created_at": "2021-07-08T11:22:22+09:00",
     "tags": [
       "NLP",
@@ -25918,7 +25918,7 @@
   "9cfe9c6862a477e9e06a": {
     "title": "Databricks Ingestのご紹介：様々なデータソースからDelta Lakeへの容易かつ効率的なデータ投入",
     "likes_count": 1,
-    "page_views_count": 3813,
+    "page_views_count": 3814,
     "created_at": "2021-07-05T10:30:49+09:00",
     "tags": [
       "ETL",
@@ -26791,7 +26791,7 @@
   "dfb53f63aed2fbd344fc": {
     "title": "Databricksノートブックでコードを開発する",
     "likes_count": 3,
-    "page_views_count": 14025,
+    "page_views_count": 14026,
     "created_at": "2021-04-11T20:00:29+09:00",
     "tags": [
       "Databricks",
