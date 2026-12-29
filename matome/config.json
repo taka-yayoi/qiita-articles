@@ -34,6 +34,26 @@
   },
   {
    "page": "matome3",
+   "heading": "## モデルを動かしてみる",
+   "before": "# AI関数"
+  },
+  {
+   "page": "matome3",
+   "heading": "## RAG・検索",
+   "before": "# AI関数"
+  },
+  {
+   "page": "matome3",
+   "heading": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+   "before": "# AI関数"
+  },
+  {
+   "page": "matome3",
+   "heading": "## ファインチューニング",
+   "before": "# AI関数"
+  },
+  {
+   "page": "matome3",
    "heading": "# AI関数",
    "before": "### はじめてのDatabricks"
   },
@@ -77,12 +97,12 @@
   {
    "old": "Delta Live Tables (DLT)",
    "new": "Lakeflow Spark 宣言型パイプライン (SDP)",
-   "where": "その2「DLT(Delta Live Tables)」「Lakeflow」"
+   "where": "その2「Lakeflow Spark 宣言型パイプライン」"
   },
   {
    "old": "Databricks Jobs、ワークフロー",
    "new": "Lakeflow Jobs",
-   "where": "その1「Databricksにおけるジョブ管理」、その2「Lakeflow」"
+   "where": "その1「Databricksにおけるジョブ管理」"
   },
   {
    "old": "Databricks Asset Bundles (DAB)",
@@ -211,13 +231,13 @@
     "名称の変遷: Genie Ontology は2026年12月に Unity Ontology になりました。"
    ],
    "# Lakeflow": [
-    "名称の変遷: Delta Live Tables (DLT) と Databricks Jobs は Lakeflow に取り込まれ、Lakeflow Spark 宣言型パイプライン (SDP)、Lakeflow Jobs になりました。DLT の頃の記事は、次の「DLT(Delta Live Tables)」にあります。"
-   ],
-   "# DLT(Delta Live Tables)": [
-    "名称の変遷: Delta Live Tables (DLT) → Lakeflow 宣言型パイプライン (2025年6月) → Lakeflow Spark 宣言型パイプライン (SDP)。この見出しには DLT の頃の記事を置いています。現在の名称になってからの記事は「Lakeflow」にあります。"
+    "名称の変遷: Delta Live Tables (DLT) と Databricks Jobs は Lakeflow に取り込まれ、Lakeflow Spark 宣言型パイプライン (SDP)、Lakeflow Jobs になりました。パイプラインの記事は、次の小見出しにあります。"
    ],
    "# Databricksクリーンルーム": [
     "生データを見せ合わずに、複数の組織でデータを突き合わせて分析するクリーンルームの記事です。"
+   ],
+   "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)": [
+    "名称の変遷: Delta Live Tables (DLT) → Lakeflow 宣言型パイプライン (2025年6月) → Lakeflow Spark 宣言型パイプライン (SDP)。DLT の頃の記事も、この見出しにまとめています。"
    ]
   },
   "matome3": {
@@ -225,10 +245,22 @@
     "テキストの分類や固有表現の抽出など、生成 AI が広まる前からの自然言語処理の記事です。"
    ],
    "# Databricksにおける生成AI、大規模言語モデル(LLM)": [
-    "LLM の呼び出し、RAG、基盤モデル API、モデルのファインチューニングなど、生成 AI 全般の記事です。エージェント、MLflow、Unity Gateway、Genie の記事は、その4にあります。"
+    "LLM の呼び出し、プロンプト、基盤モデル API、生成 AI の活用例など、生成 AI 全般の記事です。モデルごとの記事、RAG、フレームワーク、ファインチューニングは、下の小見出しに分けています。エージェント、MLflow、Unity Gateway、Genie の記事は、その4にあります。"
    ],
    "# AI関数": [
     "ai_query、ai_embed、ai_decide など、SQL から LLM を呼び出す AI 関数の記事です。"
+   ],
+   "## モデルを動かしてみる": [
+    "新しく使えるようになったモデルの紹介と、モデルを Databricks で動かしてみた記事です。"
+   ],
+   "## RAG・検索": [
+    "RAG (検索拡張生成) の作り方、評価、知識グラフや画像を使った検索の記事です。"
+   ],
+   "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)": [
+    "LangChain、LlamaIndex、DSPy、Hugging Face transformers など、LLM を扱うライブラリの使い方と、ドキュメントの翻訳です。"
+   ],
+   "## ファインチューニング": [
+    "LLM のファインチューニングと、モデルのトレーニングの記事です。"
    ]
   },
   "matome4": {
@@ -243,10 +275,10 @@
    ],
    "# Unity Gateway": [
     "モデルの呼び出し、MCP、コーディングエージェントの利用を1か所で管理する Unity Gateway の記事です。",
-    "名称の変遷: AI Gateway (Mosaic AI Gateway) → Unity AI Gateway → Unity Gateway。"
+    "名称の変遷: AI Gateway → Unity AI Gateway → Unity Gateway。"
    ],
    "# Mosaic AI": [
-    "名称の変遷: Mosaic AI Vector Search は、現在 Databricks AI Search と呼ばれています。"
+    "名称の変遷: Mosaic AI という名称は、現在は使われていません。Mosaic AI Vector Search は、現在 Databricks AI Search と呼ばれています。"
    ],
    "# Databricks One": [
     "名称の変遷: Databricks One は2026年4月に Genie に改称されました。2026年6月以降のビジネスユーザー向けの入口は Genie One です。新しい記事は「Genie One」にあります。"
@@ -277,8 +309,15 @@
  },
  "page_index": {
   "その1": "イベント、登壇・コミュニティ、振り返り・見解、チュートリアル、学習コンテンツ、コンセプト、生成AIクックブック、ユースケース、ソリューションアクセラレータ、導入、セキュリティ、ワークスペース、ノートブック、クラスター、ジョブ管理",
-  "その2": "ツール連携、ベストプラクティス、CI/CD、Apache Spark、Delta Lake、Unity Catalog、Lakebase、Lakeflow、DLT、Delta Sharing、Databricks SQL等",
-  "その3": "機械学習、自然言語処理(NLP)、生成AI/LLM、AI関数",
+  "その2": "ツール連携、ベストプラクティス、CI/CD、Apache Spark、Delta Lake、Unity Catalog、Lakebase、Lakeflow (SDP、旧DLT を含む)、Delta Sharing、Databricks SQL等",
+  "その3": "機械学習、自然言語処理(NLP)、生成AI/LLM (モデル、RAG、フレームワーク、ファインチューニング)、AI関数",
   "その4": "AIエージェント、Omnigent・ハーネス、LLMOps、LLMジャッジ、MLflow、Unity Gateway、Mosaic AI、Genie、Databricks Apps、AI/BI、Feature Store、AutoML"
- }
+ },
+ "renames": [
+  {
+   "page": "matome2",
+   "from": "# DLT(Delta Live Tables)",
+   "to": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)"
+  }
+ ]
 }

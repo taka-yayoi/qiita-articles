@@ -25,7 +25,7 @@
  },
  "176dbfba8d9ef0e2d58f": {
   "page": "matome2",
-  "section": "# Lakeflow",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
   "date": "2026-12-22",
   "title": "Databricks のバイテンポラル AUTO CDC を試す：SCDタイプ2との違いは、直す前の内容を残すかどうか"
  },
@@ -721,7 +721,7 @@
  },
  "893587087b94760e5d6c": {
   "page": "matome3",
-  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "section": "## モデルを動かしてみる",
   "date": "2026-07-26",
   "title": "Claude Opus 5がDatabricksホストモデルとして登場したので試してみた"
  },
@@ -775,7 +775,7 @@
  },
  "53e34d11e49eed2e9d88": {
   "page": "matome3",
-  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "section": "## モデルを動かしてみる",
   "date": "2026-07-16",
   "title": "Thinking Machines LabのInklingをDatabricks Unity AI Gatewayで試す"
  },
@@ -787,7 +787,7 @@
  },
  "405f799c4594d1403448": {
   "page": "matome3",
-  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "section": "## モデルを動かしてみる",
   "date": "2026-07-11",
   "title": "Databricks Free EditionでGLM-5.2のコーディング能力を試す"
  },
@@ -859,7 +859,7 @@
  },
  "baaab4e6ed75a7c0dd0d": {
   "page": "matome2",
-  "section": "# Lakeflow",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
   "date": "2026-06-30",
   "title": "【実践】Databricks Agent SkillsでClaude CodeにLakeflowパイプラインを作らせてみた"
  },
@@ -1021,7 +1021,7 @@
  },
  "24b177f7044b46cd94a5": {
   "page": "matome3",
-  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "section": "## RAG・検索",
   "date": "2026-06-05",
   "title": "Databricks の ai_parse_document で図入り PDF を RAG する - グラフの数値はテキストだけで拾えるのか"
  },
@@ -1033,7 +1033,7 @@
  },
  "5d9f01f739ed74c1ad35": {
   "page": "matome3",
-  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "section": "## モデルを動かしてみる",
   "date": "2026-06-03",
   "title": "もうフレーム抽出はいらない: Databricksで動画・音声を基盤モデルに直接入力する"
  },
@@ -1363,13 +1363,13 @@
  },
  "08635d5f7cae95549dc3": {
   "page": "matome2",
-  "section": "# Lakeflow",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
   "date": "2026-03-26",
   "title": "Spark宣言型パイプライン「How-To」シリーズ Part 2: ストリーミングテーブルとマテリアライズドビューをマスターする"
  },
  "36a5410ceb0b92946745": {
   "page": "matome2",
-  "section": "# Lakeflow",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
   "date": "2026-03-25",
   "title": "Spark宣言型パイプライン「How-To」シリーズ Part 1: テーブルに結果を保存する方法"
  },
@@ -1483,7 +1483,7 @@
  },
  "e190f5573e774133ab08": {
   "page": "matome2",
-  "section": "# Lakeflow",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
   "date": "2026-03-03",
   "title": "SQLだけで始めるDatabricks Lakeflow Spark Declarative Pipelines (SDP)"
  },
@@ -1543,7 +1543,7 @@
  },
  "dd5ef4c969949ed0cd2a": {
   "page": "matome3",
-  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "section": "## RAG・検索",
   "date": "2026-02-19",
   "title": "Databricks × Qwen3-Embedding-0.6Bで日英クロスリンガルRAGを試す"
  },
@@ -1633,7 +1633,7 @@
  },
  "238bace460b888db803f": {
   "page": "matome2",
-  "section": "# Lakeflow",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
   "date": "2026-02-04",
   "title": "Databricks Lakeflow SDPのQ&A集"
  },
@@ -1771,7 +1771,7 @@
  },
  "9dda5087f1a28f4bda5b": {
   "page": "matome2",
-  "section": "# Lakeflow",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
   "date": "2026-01-14",
   "title": "Databricks Free Editionで始めるLakeflow SDP"
  },
@@ -1795,7 +1795,7 @@
  },
  "f343c4f3a3284e41a3ab": {
   "page": "matome3",
-  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "section": "## RAG・検索",
   "date": "2026-01-11",
   "title": "MicrosoftのGraphRAGをDatabricksで動かしてみた"
  },
@@ -1813,7 +1813,7 @@
  },
  "3240be9cc4446139d233": {
   "page": "matome2",
-  "section": "# Lakeflow",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
   "date": "2026-01-09",
   "title": "宣言型パイプラインとforeachBatchの出会い: 高度なパイプライン向けカスタムストリーミング"
  },
@@ -1877,17 +1877,71 @@
   "date": "2025-12-24",
   "title": "Databricksエージェントエンドポイント+マネージドMCPによる本番運用レベルのデータチャットbotの構築"
  },
+ "c38069b6ddd93fbaacab": {
+  "page": "matome2",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
+  "date": "2025-12-22",
+  "title": "Lakeflow SDPの増分処理とストリーミングテーブル"
+ },
+ "3e966dee494d0800ec0c": {
+  "page": "matome2",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
+  "date": "2025-12-22",
+  "title": "Lakeflow SDPのフローを理解する"
+ },
+ "b1ee8cb73f9723ab1fed": {
+  "page": "matome2",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
+  "date": "2025-12-22",
+  "title": "Lakeflow SDPのAUTO CDCでマスターデータ同期"
+ },
+ "e15caec3c71a27aa12b1": {
+  "page": "matome2",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
+  "date": "2025-12-22",
+  "title": "Lakeflow SDP入門：基礎から実践まで"
+ },
+ "0b525cb05a095ad0bbe1": {
+  "page": "matome2",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
+  "date": "2025-12-21",
+  "title": "Lakeflow SDPでデータ品質を守るエクスペクテーション"
+ },
+ "e6368446040c9e979d0f": {
+  "page": "matome2",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
+  "date": "2025-12-20",
+  "title": "SQLだけで始めるLakeflow SDP"
+ },
+ "40073e5a9a60d7a08384": {
+  "page": "matome2",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
+  "date": "2025-12-19",
+  "title": "Lakeflow SDP入門者の鬼門：ストリーミングテーブルとマテリアライズドビューを完全理解する"
+ },
  "96f04b748e1ca6b0e20f": {
   "page": "matome2",
   "section": "# Unity Catalog",
   "date": "2025-12-18",
   "title": "SQLを知らなくても正しい数字が手に入る：Databricksのメトリクスビューで実現するセルフサービスBI"
  },
+ "362d835b78dde24bb8de": {
+  "page": "matome2",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
+  "date": "2025-12-18",
+  "title": "Lakeflow Spark宣言型パイプライン(SDP)チュートリアルのウォークスルー"
+ },
  "12f56f42700ff8641004": {
   "page": "matome3",
   "section": "# AI関数",
   "date": "2025-12-11",
   "title": "DatabricksのAI関数ai_parse_documentのデバッグ"
+ },
+ "6e9a588e69f87feef564": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2025-12-11",
+  "title": "どうやったらDatabricks上でRAGがストリーミングしてくれるのか"
  },
  "c2c6adca40870f158c2d": {
   "page": "matome2",
@@ -1912,6 +1966,12 @@
   "section": "# Databricks学習コンテンツ",
   "date": "2025-11-21",
   "title": "Databricks初心者のための完全学習ガイド：生成AI時代のデータ分析・機械学習・LLM入門"
+ },
+ "afac835f9d83c4f78968": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-11-19",
+  "title": "DatabricksのAWS東京リージョンでGPT-5.1が利用できるようになりました！"
  },
  "7df5147e501deb62b6f9": {
   "page": "matome4",
@@ -1949,6 +2009,36 @@
   "date": "2025-11-03",
   "title": "DatabricksでMAGIを実装してみる"
  },
+ "90adabd89a785f56f4f7": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-10-30",
+  "title": "DatabricksにGPT-5がやってきました！"
+ },
+ "6fb444f637a4eec3fe34": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-10-29",
+  "title": "DatabricksにGeminiがやってきました！"
+ },
+ "bb5ccb3fa1dae1b8915e": {
+  "page": "matome2",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
+  "date": "2025-10-28",
+  "title": "Lakeflow Spark宣言型パイプラインのチュートリアル"
+ },
+ "4bde67b98140c1d77fe8": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-10-23",
+  "title": "DatabricksにおけるAlibaba Cloud Qwen3-Next 80B A3B Instructのサポート"
+ },
+ "56b0978ea14b34e34527": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-10-15",
+  "title": "Databricksにおけるマルチモーダルモデルのサポート"
+ },
  "1da43cb2c9220867c2df": {
   "page": "matome3",
   "section": "# AI関数",
@@ -1960,6 +2050,12 @@
   "section": "# Databricksにおける機械学習",
   "date": "2025-10-03",
   "title": "DatabricksサーバレスGPUコンピュートを用いた物体検知モデルのファインチューニング"
+ },
+ "a6851a0cf1b556d2e5bd": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-10-01",
+  "title": "DatabricksでClaude Sonnet 4.5を動かしてみる"
  },
  "5c0c38bddd2ab9fcebaa": {
   "page": "matome4",
@@ -1973,11 +2069,29 @@
   "date": "2025-08-29",
   "title": "洞察の解放: Databricks AI関数を用いた品質と信頼性のベストプラクティス"
  },
+ "1906b02dc6aace6f1660": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-08-08",
+  "title": "DatabricksでGPT-5を動かしてみる"
+ },
+ "f2aec363e1840e0cb743": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-08-06",
+  "title": "OpenAIのオープンモデルgpt-ossがDatabricksで利用可能に"
+ },
  "519a4b789d08290120fd": {
   "page": "matome3",
   "section": "# AI関数",
   "date": "2025-07-26",
   "title": "AWS/Azure東京リージョンでDatabricksのai_parse_document関数が使えるようになりました！"
+ },
+ "b787542c36fc058950a0": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-07-23",
+  "title": "Databricksにおけるビジョンモデルに対するクエリー"
  },
  "ec76c5323753a86341fa": {
   "page": "matome1",
@@ -1987,7 +2101,7 @@
  },
  "2fea1a7a79a62762f9a8": {
   "page": "matome3",
-  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "section": "## モデルを動かしてみる",
   "date": "2025-07-16",
   "title": "DatabricksでGoogle Gemma 3 12Bが利用できるようになりました！"
  },
@@ -2009,17 +2123,59 @@
   "date": "2025-06-26",
   "title": "Databricksのai_parse_document関数"
  },
+ "0442b87c42d6aeceac99": {
+  "page": "matome2",
+  "section": "## Lakeflow Spark 宣言型パイプライン (SDP、旧 Delta Live Tables)",
+  "date": "2025-06-23",
+  "title": "LakeFlow宣言型パイプラインのイベントログ"
+ },
  "c75be35e17861c926d0c": {
   "page": "matome2",
   "section": "# Databricks SQL",
   "date": "2025-05-27",
   "title": "Databricksランタイム17.0における再起的クエリーのサポート"
  },
+ "0f40228bf2bf26688ab8": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-05-25",
+  "title": "DatabricksでClaude Sonnet 4がサポートされました！"
+ },
+ "0e9cbd385f70c2d44550": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-05-23",
+  "title": "Claude 4をDatabricksで試してみる"
+ },
+ "83c41ee50dc85829087d": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-05-19",
+  "title": "Databricksでgpt-image-1モデルを動かしてみる"
+ },
  "5dcd6381f06fb304a0b2": {
   "page": "matome3",
   "section": "# AI関数",
   "date": "2025-05-18",
   "title": "AI関数によるデータエンジニア向けファジーマッチングのバッチ処理"
+ },
+ "3b9319901311dfd5a8dd": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-05-10",
+  "title": "Databricksでgpt-4o-mini-ttsモデルを動かしてみる"
+ },
+ "586dac0ced42abad81c4": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2025-05-02",
+  "title": "DatabricksでLlamaExtractを動かしてみる"
+ },
+ "2c6b673162599c523359": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-04-29",
+  "title": "GPT-4.1とGPT-4oをDatabricksで比較してみる"
  },
  "e812a528d86a27ef2784": {
   "page": "matome1",
@@ -2035,7 +2191,7 @@
  },
  "7a8f2953446918d126c4": {
   "page": "matome3",
-  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "section": "## モデルを動かしてみる",
   "date": "2025-04-06",
   "title": "DatabricksにMeta Llama 4がやってきました！"
  },
@@ -2045,17 +2201,101 @@
   "date": "2025-03-27",
   "title": "MLflow Community Meetup 3/26のまとめ"
  },
+ "9ccf1949933936a28264": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-03-27",
+  "title": "DatabricksでClaude Sonnet 3.7が利用できるようになりました！"
+ },
  "6f002cdb081e4edf93a6": {
   "page": "matome4",
   "section": "# Unity Gateway",
   "date": "2025-03-24",
   "title": "Databricks Mosaic AI Gatewayによる生成AIのガバナンス"
  },
+ "43d8ca930fc3788a6b2a": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-03-21",
+  "title": "OpenAI API経由で音声モデルを試す"
+ },
+ "fa12466f024642654c11": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2025-03-10",
+  "title": "Langchainとpython-pptxによるスライド生成を試してみる"
+ },
  "bcc29b31016dcc8ef528": {
   "page": "matome4",
   "section": "# Databricks Feature Store",
   "date": "2025-03-05",
   "title": "Databricks Unity Catalogにおける特徴量エンジニアリングの高度なサンプル"
+ },
+ "b979f0b6982d95e2675f": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2025-03-03",
+  "title": "[翻訳] なぜLangChainなのか？"
+ },
+ "352bff5f19789f299341": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-02-28",
+  "title": "GPT-4.5をDatabricksで動かしてみる"
+ },
+ "f0fd89e2c93808423102": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-02-26",
+  "title": "GPTの視覚的機能とTTS APIを用いた動画の処理とナレーション生成"
+ },
+ "5fcbfe89409cdb86dcf2": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2025-02-21",
+  "title": "LangMemのホットパスクイックスタートをDatabricksで動かしてみる"
+ },
+ "39c548f9cf3cbf9d5a2b": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-02-18",
+  "title": "rinna/qwen2.5-bakeneko-32b-instructをDatabricksで動かしてみる"
+ },
+ "844f6b6cf98082641be4": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2025-02-17",
+  "title": "LangchainのPySparkデータフレームローダーをDatabricksで動かしてみる"
+ },
+ "cb7294f3450674af1d21": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-02-03",
+  "title": "[翻訳] DeepSeek-R1: 強化学習を通じたLLMの論理的思考能力の動機付け"
+ },
+ "30ff228f1e5d73f03465": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-02-01",
+  "title": "DeepSeek R1 on Databricks"
+ },
+ "0cbe5f7a8fea22924efc": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-02-01",
+  "title": "DatabricksによるDeepSeek R1(distilled Llama 8B)のサービング"
+ },
+ "0f2d6f3fb7c2a7f8ed5f": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-01-30",
+  "title": "SakanaAI/TinySwallow-1.5B-InstructをDatabricksで動かしてみる"
+ },
+ "31668d2555ca7568a30a": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2025-01-28",
+  "title": "cyberagent/DeepSeek-R1-Distill-Qwen-32B-JapaneseをDatabricksで動かしてみる"
  },
  "5eed8e7ad88df0938e62": {
   "page": "matome2",
@@ -2068,6 +2308,30 @@
   "section": "# Databricksにおけるジョブ管理",
   "date": "2025-01-20",
   "title": "Databricksジョブ監視ダッシュボード"
+ },
+ "20c73eb634df4c86cdf9": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2025-01-15",
+  "title": "[翻訳] DSPyプログラミング"
+ },
+ "2429e5276f5dabf320a6": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2025-01-15",
+  "title": "[翻訳] DSPyにおける最適化"
+ },
+ "95e0ae78ee76da1657bf": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2025-01-15",
+  "title": "[翻訳] DSPyにおける評価"
+ },
+ "df31bd8f1918855fd552": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2025-01-15",
+  "title": "[翻訳] DSPyを学ぶ"
  },
  "83a97ab6ed1cb2eeab35": {
   "page": "matome2",
@@ -2123,6 +2387,18 @@
   "date": "2024-11-29",
   "title": "Databricksにおけるオンデマンド特徴量の計算"
  },
+ "1f7074bd1b70967e447c": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-11-26",
+  "title": "Stability AIのdepth-to-imageモデルをDatabricksで動かしてみる"
+ },
+ "507de21c7001ef3726ef": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-11-22",
+  "title": "Databricksでstable-diffusion-xl-1.0-inpaintingを使って顔ハメ看板を作ってみる"
+ },
  "e70843b6795e010f5425": {
   "page": "matome4",
   "section": "# DatabricksにおけるLLMOps",
@@ -2141,11 +2417,41 @@
   "date": "2024-10-12",
   "title": "Databricksのai_query関数を用いたLLMのバッチ推論"
  },
+ "60cccd8a34e5f8b7ad9c": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-10-07",
+  "title": "MLflowとUnity Catalogによるgoogle/gemma-2-2b-jpn-itの記録とモデルサービング"
+ },
+ "755d1e52b6b07b760ebe": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2024-10-06",
+  "title": "DatabricksにおけるシングルGPUにおけるHugging Faceモデルのファインチューニング"
+ },
+ "27a9b95c8df901c3299e": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-10-03",
+  "title": "Googleのgemma-2-2b-jpn-itをDatabricksで動かしてみる"
+ },
  "8f11fd1fdebca515942f": {
   "page": "matome3",
   "section": "# AI関数",
   "date": "2024-10-02",
   "title": "Databricksのvector_search関数"
+ },
+ "d37fb0c08784f2cdac1c": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-09-26",
+  "title": "DatabricksでMeta Llama 3.2を動かしてみる"
+ },
+ "0e0b64583f1977907ad1": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-09-26",
+  "title": "DatabricksでMeta Llama 3.2 11B Visionを動かしてみる"
  },
  "080ff1d1a0430e9fb3a0": {
   "page": "matome3",
@@ -2165,6 +2471,12 @@
   "date": "2024-09-24",
   "title": "箱の中を考える：Ray on Databricksによるビンパッキング問題の解決"
  },
+ "0fca152c5e2b5dc1b8df": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-09-19",
+  "title": "DatabricksでTwelveLabsのマルチモーダルEmbed APIを動かしてみる"
+ },
  "7ab597d7a49c47d8b990": {
   "page": "matome3",
   "section": "# AI関数",
@@ -2183,9 +2495,75 @@
   "date": "2024-09-13",
   "title": "[翻訳] OpenAI o1-previewのご紹介"
  },
+ "be5fd1d627dc479eb1bb": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2024-08-27",
+  "title": "Databricksにおけるchronosモデルのファインチューニング"
+ },
+ "df7e9080db214c71b1a7": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-08-22",
+  "title": "Phi-3.5をDatabricksで動かしてみる"
+ },
+ "b3876f33ff6b456947ba": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-08-19",
+  "title": "Databricksにおけるchronosモデルを用いた時系列予測"
+ },
+ "432182027f86fd104dcc": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2024-08-01",
+  "title": "DeepSpeedディストリビューターによるLlama 2 7B Chatのファインチューニング"
+ },
+ "b9e30968d80fd224e004": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2024-07-28",
+  "title": "DatabricksにおけるDeepSpeed Distributorのご紹介"
+ },
+ "fdf409f2cf6e7e1f7f22": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2024-07-26",
+  "title": "DatabricksにおけるHugging Faceモデルの分散ファインチューニング"
+ },
+ "ecf3564d62b3c1d1e1cb": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2024-07-25",
+  "title": "[翻訳] Hugging FaceのマルチGPUにおける効率的なトレーニング"
+ },
+ "2d6b9b6e6e8b230a9f1f": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-07-24",
+  "title": "Llama 3.1がDatabricksにやってきました！"
+ },
+ "8f81d96753ed645f3e26": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-07-07",
+  "title": "[翻訳] DatabricksとLLaVAを用いたマルチモーダルAI"
+ },
+ "23cdbd25a9d1cb684c23": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-07-05",
+  "title": "LLaVAを用いたビジョンチャットアシスタントの作成"
+ },
+ "032a2961c1f643b05286": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2024-07-04",
+  "title": "LlamaParseとExcelスプレッドシートを用いたRAG"
+ },
  "7d6e13ebc0200c71babc": {
   "page": "matome3",
-  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "section": "## RAG・検索",
   "date": "2024-06-17",
   "title": "UnstructuredによるPDFからの画像抽出"
  },
@@ -2207,11 +2585,71 @@
   "date": "2024-06-06",
   "title": "DatabricksにおけるRay Coreサンプルのウォークスルー(前編)"
  },
+ "cdd95f41098fd9f29f90": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2024-05-23",
+  "title": "DatabricksにおけるRAGの実践"
+ },
  "6378214c39d8ddf668d8": {
   "page": "matome4",
   "section": "# MLflow",
   "date": "2024-05-20",
   "title": "MLflowによるRAGのリトリーバ評価のチュートリアル"
+ },
+ "a3c9d7c3be4d665a5341": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2024-05-19",
+  "title": "RAGのリトリーバ評価のための質問生成"
+ },
+ "ab94920205199ec59155": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-05-17",
+  "title": "DatabricksでDSPyのマルチホップQ&Aのサンプルを動かす"
+ },
+ "0c4aee06ec708bac9c53": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-05-16",
+  "title": "gpt-4oの動画処理サンプルをDatabricksで動かしてみる"
+ },
+ "791604d09d1695e6b3c1": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-05-15",
+  "title": "gpt-4oをDatabricksで動かしてみる"
+ },
+ "1092bdf5284a664c145a": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-05-15",
+  "title": "LINEヤフーのclip-japanese-baseをDatabricksで動かしてみる"
+ },
+ "a4a98c18e0216b34dbcb": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-05-11",
+  "title": "Fugaku-LLMをDatabricksで動かしてみる"
+ },
+ "75700804a801bd60b3ea": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-05-09",
+  "title": "Japanese Stable LM 2 1.6BをDatabricksで動かしてみる"
+ },
+ "f174599e4721e51e9e1d": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2024-05-06",
+  "title": "DatabricksにおけるRAGの実践(前編)"
+ },
+ "cd23bf48142db120e70d": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2024-05-06",
+  "title": "DatabricksにおけるRAGの実践(後編)"
  },
  "b28a97522422c16a2d63": {
   "page": "matome4",
@@ -2219,17 +2657,107 @@
   "date": "2024-05-02",
   "title": "新たなDatabricksダッシュボードのウォークスルー"
  },
+ "322e6f9282c05f9f63b3": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-04-30",
+  "title": "LLM-jp-13B v2.0をDatabricksで動かしてみる"
+ },
+ "fda6bf45bf0fdae3d6d7": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-04-27",
+  "title": "Databricksによる新たなSOTAオープンLLM「DBRX」のご紹介"
+ },
  "cf62b8e840efbc68530d": {
   "page": "matome3",
   "section": "# Databricksにおける機械学習",
   "date": "2024-04-22",
   "title": "DatabricksにおけるRayサポートがGAになりました"
  },
+ "3454f1d94e2e4a1ea7bb": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-04-19",
+  "title": "DatabricksでLlama3を動かしてみる"
+ },
+ "a9827246cd214f3f8f4e": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-04-16",
+  "title": "DSPyによるRAGの構築、最適化および評価"
+ },
+ "2985f7ad17062446efab": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-04-15",
+  "title": "DSPyのMinimal Working Exampleのウォークスルー"
+ },
+ "a6a8cd0329e412f4d6ee": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-04-14",
+  "title": "DatabricksにおけるDSPy"
+ },
+ "4884dc4e350a206b25e9": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-04-14",
+  "title": "DatabricksでrinnaのNekomataを動かしてみる"
+ },
  "253095126e81aa6b1ee4": {
   "page": "matome4",
   "section": "# Databricks AI/BI",
   "date": "2024-04-11",
   "title": "Lakeviewでクイックにダッシュボードを作成"
+ },
+ "3c05590650d5b5383a5a": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-04-10",
+  "title": "DatabricksでLlamaIndexのSentenceTransformerRerankを動かしてみる"
+ },
+ "3bbf70806b31a7ca148c": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-04-07",
+  "title": "LlamaIndexでDBRXを使う"
+ },
+ "bf9a20b83fb57caaa95a": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-04-03",
+  "title": "githubのDBRXを動かしてみる"
+ },
+ "c67b3f5fb168342a4b90": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-03-31",
+  "title": "Hugging Faceのdbrx-instructを動かしてみる"
+ },
+ "ea6293f8c72d6b1c4018": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-03-30",
+  "title": "DBRXのご紹介: 新たなSOTAオープンLLM"
+ },
+ "e1446fc1be64afc9b449": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-03-28",
+  "title": "DatabricksのLLM「DBRX」を動かしてみる"
+ },
+ "f09678fe6dcd57c8d2b3": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-03-19",
+  "title": "[翻訳] LangChain Expression Languageを使い始める"
+ },
+ "8cb2aa56523898385193": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-03-11",
+  "title": "LangChainのSummarizationサンプルノートブックのウォークスルー"
  },
  "5ca55c17e382fce961ef": {
   "page": "matome3",
@@ -2249,11 +2777,101 @@
   "date": "2024-03-02",
   "title": "ai_extract関数によるテキストデータの構造化"
  },
+ "d1916056d64f78d295a8": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-03-01",
+  "title": "LlamaIndexとOpenAIを用いて自分のエージェントを構築する"
+ },
+ "04ee506b35bc0f7bc780": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-02-27",
+  "title": "LlamaIndexとGeminiを用いた半構造化画像の検索"
+ },
+ "597bdb77b00c99a6eebf": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-02-24",
+  "title": "LangSmithを試してみる"
+ },
+ "5d788b10ec8939ed3474": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2024-02-23",
+  "title": "CLIPエンべディングを用いた画像による画像検索およびGPT4Vを用いた画像関連性の理由づけ"
+ },
  "ce05501edcda0f57b8ae": {
   "page": "matome1",
   "section": "# Databricksワークスペース",
   "date": "2024-02-20",
   "title": "Databricksのインタフェースでダークモードがサポートされました！"
+ },
+ "49fc74e01a134f4a2f28": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-02-17",
+  "title": "LlamaIndexとGPT4Vによるマルチモーダル検索"
+ },
+ "f387cd1ee276e3e86195": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2024-01-23",
+  "title": "DatabricksでNebulaGraphを用いた知識グラフベースRAGを動かしてみる(日本語編)"
+ },
+ "f5e26b06af038082a4b6": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2024-01-22",
+  "title": "DatabricksでNebulaGraphを用いた知識グラフベースRAGを動かしてみる"
+ },
+ "912a25a3ae9ea934a53c": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-01-21",
+  "title": "Databricks上でLlamaIndexのフルスタックWebアプリケーションを動かしてみる"
+ },
+ "88ec0e401bf7b2f3057a": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-01-19",
+  "title": "DatabricksからAzure OpenAIとLlamaIndexを利用してみる"
+ },
+ "ef62d14a4f7d4874e68c": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-01-17",
+  "title": "Databricksのデータを用いたLlamaIndexの活用"
+ },
+ "e56ee77ad6779088b790": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2024-01-16",
+  "title": "DatabricksでLlamaIndexを動かしてみる"
+ },
+ "1f7825b06c16e8b721da": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2024-01-15",
+  "title": "DatabricksにおけるRetrieval Augmented Generation(RAG)"
+ },
+ "59c01bc3a1731da3ce04": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-01-05",
+  "title": "DatabricksでOpenDalleV1.1を動かしてみる"
+ },
+ "85525979ef2b56950c5f": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-01-04",
+  "title": "Mixtral 8x7Bを用いたDatabricksモデルサービングのご紹介"
+ },
+ "c121c4d5f52dd966dab6": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2024-01-04",
+  "title": "DatabricksでMixtral 8x7Bを動かしてみる"
  },
  "a7aafb8585bd3922c947": {
   "page": "matome1",
@@ -2279,6 +2897,30 @@
   "date": "2023-12-14",
   "title": "DatabricksでMLflowとLLMを用いたRAGシステムの評価(日本語編)"
  },
+ "ff59c0f18bcf9e2050f0": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-11-30",
+  "title": "LangChainのPySparkデータフレームローダーとMLflowの活用"
+ },
+ "77884271568f6713a1fd": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-11-30",
+  "title": "LangChainのSparkデータフレームエージェント"
+ },
+ "e213281e17112561858c": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-11-28",
+  "title": "周回遅れでLLaVAをDatabricksで動かしてみる"
+ },
+ "e0f5392c79638bab6b29": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-11-02",
+  "title": "CyberAgentLM2-7B-ChatをDatabricksで動かしてみる"
+ },
  "540702b408c02f11e9b4": {
   "page": "matome4",
   "section": "# LLMジャッジ",
@@ -2291,17 +2933,35 @@
   "date": "2023-10-28",
   "title": "DatabricksにおけるLLMOps"
  },
+ "0a8e6572ea04f9730e1d": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-10-09",
+  "title": "DatabricksのLLM最適化モデルサービングにLlama2モデルをデプロイしてみる"
+ },
  "6ea1b89fa845f9998981": {
   "page": "matome1",
   "section": "# 登壇・コミュニティ",
   "date": "2023-10-08",
   "title": "Databricksユーザー会JEDAIのメンバー数を分析する"
  },
+ "ea80ae072b2706e399b1": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2023-10-03",
+  "title": "RAGアプリケーションにおけるLLM評価のベストプラクティス"
+ },
  "161fe382efad41415198": {
   "page": "matome4",
   "section": "# Databricks AI/BI",
   "date": "2023-10-02",
   "title": "レイクビューダッシュボードのパブリックプレビューの発表！"
+ },
+ "4b326739c93cea7b6f26": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-09-30",
+  "title": "Preferred NetworksのPLaMo-13BをDatabricksで動かしてみる"
  },
  "e146907224aa4b927675": {
   "page": "matome1",
@@ -2321,11 +2981,95 @@
   "date": "2023-09-23",
   "title": "DatabricksのLakeviewを使ってみる"
  },
+ "2d6ee09600d89b58c523": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-09-16",
+  "title": "Databricksでllama.cppを動かしてみる"
+ },
+ "a42691495a890fe81238": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2023-09-08",
+  "title": "Databricks上でRAG Q&A botを画面含めて動かしてみる"
+ },
+ "7f50d3ebbe4bebd6877c": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2023-09-02",
+  "title": "LoRAによる効率的なファインチューニング：大規模言語モデルにおける最適パラメータ選択のガイド"
+ },
+ "3180882bc5b0e048ef91": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-08-30",
+  "title": "ELYZA-japanese-Llama-2-7b-instructをDatabricksで動かしてみる"
+ },
+ "e80e9a307612ae1dce9f": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-08-18",
+  "title": "東京大学松尾研究室のweblab-10b-instruction-sftをDatabricksで動かしてみる"
+ },
+ "daab11a3926e16802aa3": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-08-17",
+  "title": "LangchainのDatabricksサポートを試す"
+ },
+ "31dcb8be6bdecf73954d": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-08-14",
+  "title": "LINEのjapanese-large-lmをDatabricksで動かしてみる"
+ },
+ "278948f608645d536e65": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-08-11",
+  "title": "Stability AIのJapanese StableLM Instruct Alpha 7BをDatabricksで動かしてみる"
+ },
+ "57d66fb499e7e8d065dd": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-08-09",
+  "title": "Stockmarkのgpt-neox-japanese-1.4bをDatabricksで動かしてみる"
+ },
  "fcf9ab81ad8b27551e8b": {
   "page": "matome1",
   "section": "# Databricks学習コンテンツ",
   "date": "2023-08-02",
   "title": "Databricks on AWSのマニュアルが日本語に対応しました"
+ },
+ "a973fa2d08062224d422": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2023-07-30",
+  "title": "MetaのLlama 2をDatabricksでQLoRAを使ってファインチューニングしてみる"
+ },
+ "4714b233eff0bf354124": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-07-24",
+  "title": "MetaのLlama 2をDatabricksでサービングしてみる"
+ },
+ "bb9845de64b3ad7edfce": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-07-22",
+  "title": "MetaのLlama 2をDatabricksでロギングしてみる"
+ },
+ "bc1da42144826da56ab4": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-07-20",
+  "title": "MetaのLlama 2をDatabricksで動かしてみる"
+ },
+ "3a4c720844ada9bb7bd6": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-07-19",
+  "title": "Falcon-7b-instructをDatabricksで動かしてみる"
  },
  "2603e95169de8de70e62": {
   "page": "matome3",
@@ -2345,17 +3089,149 @@
   "date": "2023-07-10",
   "title": "SQLからLLMを利用できるDatabricksのai_generate_text()のセットアップと検討事項"
  },
+ "17f5510226a8707dba65": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-06-27",
+  "title": "Databricksで mosaicml / mpt-30b を動かしてみる"
+ },
+ "a2a72cc842afbdbd4ad8": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-06-26",
+  "title": "[翻訳] LangChainによるChatGPTクローンの作成"
+ },
+ "8d7d2d279b46e8f574b6": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-06-25",
+  "title": "[翻訳] LangChainのLLM"
+ },
+ "164d195efb5e2625b832": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-06-19",
+  "title": "LangchainのSQLDatabaseチェーンを使ってDatabricksのデータベースを操作する"
+ },
  "7759f31341b91bc707f4": {
   "page": "matome3",
-  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
   "date": "2023-06-18",
   "title": "[翻訳] LangChainのSQLDatabaseChain"
+ },
+ "6c6e0744de5681f21d96": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-06-17",
+  "title": "[翻訳] LangChainによるDatabricksでサービングされているLLMの呼び出し"
+ },
+ "1cb89cf58c428fa9bf89": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2023-06-16",
+  "title": "DatabricksでオープンソースLLM dolly-japanese-gpt-1bを活用してQ&A botを構築してみる"
+ },
+ "073057f869a0c5cecd78": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-06-14",
+  "title": "[翻訳] LangChainのDatabricksインテグレーション"
  },
  "3afeea6edb4f1eb022b4": {
   "page": "matome3",
   "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
   "date": "2023-06-06",
   "title": "Chainlitを試してみる"
+ },
+ "688438ff8ec58cbbfe8f": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-06-05",
+  "title": "[翻訳] LangChainのチャットプロンプトテンプレート"
+ },
+ "f855a9d6eba41e6b723c": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-06-02",
+  "title": "[翻訳] LangChainにようこそ"
+ },
+ "0bb8ff1903d12f11bc44": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-06-01",
+  "title": "rinnaの人間の評価を利用したGPT言語モデルをDatabricksで動かしてみる"
+ },
+ "3effed7c88dd3d2f4a85": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-30",
+  "title": "[翻訳] LangChainにおけるプロンプトテンプレートのGetting Started"
+ },
+ "6860127b4f7950365694": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-30",
+  "title": "[翻訳] LangChainにおけるプロンプトのコンセプトガイド"
+ },
+ "7f655dd053ddf03dd43d": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-30",
+  "title": "[翻訳] LangChainにおけるプロンプトのGetting Started"
+ },
+ "99c7e4bb830ef9284b90": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-30",
+  "title": "LangChainドキュメントのまとめページ"
+ },
+ "43302d79369a36b66ee4": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2023-05-29",
+  "title": "大規模言語モデルを活用したDatabricksの日本語Q&A bot構築のウォークスルー"
+ },
+ "2f537069c5a196ef91b1": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-28",
+  "title": "[翻訳] LangChainで使用するコンセプト"
+ },
+ "805fbbfcf3276b06b4c9": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-28",
+  "title": "[翻訳] LangChainのクイックスタートガイド"
+ },
+ "8f3251b44f4a6c7f5c64": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-28",
+  "title": "[翻訳] LangChainにおけるドキュメントに対するQ&Aのコンセプトガイド"
+ },
+ "aa9c53bd0fb97e0a4513": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-28",
+  "title": "[翻訳] LangChainにおけるドキュメントに対するQ&AのPythonガイド"
+ },
+ "c8c612b18ebc9f5cae8c": {
+  "page": "matome3",
+  "section": "## RAG・検索",
+  "date": "2023-05-27",
+  "title": "大規模言語モデルを活用したDatabricksのQ&A bot構築のウォークスルー"
+ },
+ "67950183d32b112246ba": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-26",
+  "title": "[翻訳] Hugging faceのPEFT"
+ },
+ "9196444274d6a63cda76": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-26",
+  "title": "[翻訳] Hugging faceのPEFTのクイックツアー"
  },
  "1e04a67f1c0b8b6b9231": {
   "page": "matome3",
@@ -2369,17 +3245,155 @@
   "date": "2023-05-24",
   "title": "DatabricksのAI Functionsを使ってみる"
  },
+ "044caf839e83b210042b": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-23",
+  "title": "[翻訳] Hugging Face transformersにおける質問応答"
+ },
+ "e053b8d4232c5ba03110": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2023-05-21",
+  "title": "サイバーエージェントの日本語LLM OpenCALMをDatabricksでファインチューニングしてみる"
+ },
+ "5c7c550e10a52e7479b1": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-05-18",
+  "title": "rinnaのjapanese-gpt-neox-3.6bをDatabricksで動かしてみる"
+ },
+ "f28037d969b15c037c9e": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-05-17",
+  "title": "サイバーエージェントの日本語LLM OpenCALMをDatabricksで動かしてみる"
+ },
+ "155f97efbff594df4386": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-14",
+  "title": "Hugging Face transformersドキュメントのまとめページ"
+ },
+ "af736dd515c0d12faaf7": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-14",
+  "title": "[翻訳] Hugging Face transformersにおけるAutoClassを用いた事前学習済みインスタンスのロード"
+ },
+ "d6300140765b9b1406c5": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-14",
+  "title": "[翻訳] Hugging Face transformersにおける前処理"
+ },
+ "fe841afc78c27b153b44": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-14",
+  "title": "[翻訳] Hugging Face transformersの推論パイプライン"
+ },
+ "597c6b1c36abaf9c1b3c": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-13",
+  "title": "[翻訳] Hugging Face transformersにおける事前学習済みモデルのファインチューン"
+ },
+ "6d5118e5af6f34bdda49": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-05-08",
+  "title": "Databricksでdolly-japanese-gpt-1bを試す(その2)"
+ },
+ "fdeac44d063f090a9987": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2023-05-07",
+  "title": "DatabricksでrinnaのファインチューニングからGUI構築までやってみる"
+ },
+ "0142c1e1b4a21dde45b7": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-05-06",
+  "title": "Databricksでmpt-7b-instructを動かしてみる"
+ },
+ "f3c74c8a242368412615": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-05-03",
+  "title": "[翻訳] Hugging Face transformersのクイックスタート"
+ },
  "cc266223c169a59373a6": {
   "page": "matome1",
   "section": "# 登壇・コミュニティ",
   "date": "2023-05-02",
   "title": "[勉強会抜粋] とりあえず使えるChatGPT"
  },
+ "17be2b5f7136c4af86e9": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2023-05-02",
+  "title": "Databricksで日本語GPT-2モデルをファインチューニングして文章生成をやってみる"
+ },
+ "665da50ddf7920d33677": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-04-27",
+  "title": "Databricks ❤️ Hugging Face"
+ },
+ "89d7b078e80fed931243": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2023-04-23",
+  "title": "Databricksでrinnaの日本語GPT-2モデルのファインチューニングを試す"
+ },
+ "d45ff7b0237327dcb476": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-04-22",
+  "title": "[翻訳] TransformersとTokenizersを用いてスクラッチで新規に言語モデルをトレーニングする方法"
+ },
  "fd4d4ba4cd9b01572a38": {
   "page": "matome3",
   "section": "# AI関数",
   "date": "2023-04-19",
   "title": "AI Functionsのご紹介：Databricks SQLによる大規模言語モデルのインテグレーション"
+ },
+ "e82af6a504dce3d0be1f": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2023-04-17",
+  "title": "Databricksで日本語DollyデータセットによるDollyのトレーニングを試す"
+ },
+ "a59cc0b01ac67524f618": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2023-04-16",
+  "title": "DatabricksでDollyデータセットによるRWKVのファインチューニングを試す"
+ },
+ "74634c4b1c59c0841412": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-04-16",
+  "title": "Databricksでdolly-japanese-gpt-1bを試す"
+ },
+ "e1964d4c0648aac0b3c9": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2023-04-15",
+  "title": "DatabricksでRWKVのファインチューニングを試す"
+ },
+ "1aeef630ad09dd0a1669": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-04-14",
+  "title": "DatabricksでDolly 2.0を動かしてみる"
+ },
+ "59f0ba1a07c620a70a75": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-04-13",
+  "title": "Free Dolly: 世界初の真にオープンな指示でチューニングされたLLM"
  },
  "cbf1e279c9c161b66bf0": {
   "page": "matome1",
@@ -2392,6 +3406,42 @@
   "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
   "date": "2023-04-10",
   "title": "[翻訳] OpenAI APIのテキストコンプリーション"
+ },
+ "e8bc4dad7481e25e2d57": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-04-10",
+  "title": "DatabricksでRWKVを試す"
+ },
+ "d60200adac75812b69ad": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-03-31",
+  "title": "HuggingFaceバージョンのDollyを試してみる"
+ },
+ "abf83e29057def13e5ad": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2023-03-29",
+  "title": "オープンソース大規模言語モデルDollyをトレーニングしてみる"
+ },
+ "fadf3ce5b3d4e954ef83": {
+  "page": "matome3",
+  "section": "## ファインチューニング",
+  "date": "2023-03-25",
+  "title": "Hugging FaceとDeepSpeedによる大規模言語モデルのファインチューニング"
+ },
+ "e9c895c169da652c6efb": {
+  "page": "matome3",
+  "section": "## モデルを動かしてみる",
+  "date": "2023-03-25",
+  "title": "Hello Dolly: オープンなモデルでChatGPTの魔法を民主化する"
+ },
+ "f0540a29b3cfa9868585": {
+  "page": "matome3",
+  "section": "## フレームワーク・ライブラリ (LangChain、LlamaIndex、DSPy、Hugging Face)",
+  "date": "2023-03-22",
+  "title": "Hugging Faceトランスフォーマーパイプラインを用いてNLPをスタートする"
  },
  "3ac9cf3565fb3f389178": {
   "page": "matome3",

@@ -18,7 +18,7 @@ import os
 import re
 import json
 import requests
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 # Configuration
 QIITA_USER = "taka_yayoi"
@@ -27,6 +27,12 @@ MATOME_DIR = "matome"
 ASSIGNMENTS_FILE = os.path.join(MATOME_DIR, "assignments.json")
 CONFIG_FILE = os.path.join(MATOME_DIR, "config.json")
 NOTES_FILE = os.path.join(MATOME_DIR, "notes.json")
+SEMINAR_EVENTS_FILE = os.path.join(MATOME_DIR, "seminar_events.json")
+# セミナー・ハンズオンまとめページ
+SEMINAR_FILE = "68452723299f90d3c3b8.md"
+SEMINAR_UPCOMING_HEADING = "# 開催予定"
+SEMINAR_PAST_HEADING = "# 開催済み"
+SEMINAR_ENTRY_PATTERN = re.compile(r"^- \*\*(\d{4})/(\d{1,2})/(\d{1,2})")
 # 注記を入れて内容が変わった記事のファイル名を書き出す先（ワークフローが公開に使う）
 CHANGED_ARTICLES_FILE = os.environ.get("CHANGED_ARTICLES_FILE", "/tmp/changed_articles.txt")
 
@@ -155,6 +161,18 @@ def heading_of(lines, index):
         if HEADING_PATTERN.match(lines[i]):
             return lines[i].strip()
     return None
+
+
+def rename_sections(pages, renames):
+    """config.json の renames にある見出しを、新しい見出しに書き換える"""
+    for rename in renames:
+        lines = pages.get(rename["page"])
+        if lines is None:
+            continue
+        index = find_heading(lines, rename["from"])
+        if index is not None:
+            lines[index] = rename["to"]
+            print(f"Renamed section: {rename['from']} -> {rename['to']}")
 
 
 def ensure_sections(pages, sections):
@@ -443,6 +461,98 @@ def apply_article_notes(notes):
     return changed
 
 
+def today_in_japan():
+    return datetime.now(timezone(timedelta(hours=9))).date()
+
+
+def update_seminar_page(events, today=None):
+    """セミナー・ハンズオンまとめページを更新する。
+
+    - seminar_events.json にあってページにないイベントを「開催予定」に足す
+    - 開催日を過ぎたイベントを「開催済み」の末尾に移す
+    内容が変わったら True を返す。
+    """
+    path = os.path.join(PUBLIC_DIR, SEMINAR_FILE)
+    if not os.path.exists(path):
+        return False
+    today = today or today_in_japan()
+    with open(path, "r", encoding="utf-8") as f:
+        content = f.read()
+    lines = content.split("\n")
+
+    upcoming_index = find_heading(lines, SEMINAR_UPCOMING_HEADING)
+    past_index = find_heading(lines, SEMINAR_PAST_HEADING)
+    if upcoming_index is None or past_index is None or past_index < upcoming_index:
+        print("Warning: セミナーページの「開催予定」「開催済み」の見出しが見つかりません")
+        return False
+    footer_index = section_end(lines, past_index)
+
+    def split_blocks(region):
+        """日付で始まる行ごとに、イベント1件分の行のまとまりに分ける"""
+        head, blocks = [], []
+        for line in region:
+            match = SEMINAR_ENTRY_PATTERN.match(line)
+            if match:
+                event_date = date(int(match.group(1)), int(match.group(2)), int(match.group(3)))
+                blocks.append([event_date, [line]])
+            elif blocks:
+                blocks[-1][1].append(line)
+            else:
+                head.append(line)
+        for block in blocks:
+            while block[1] and block[1][-1].strip() == "":
+                block[1].pop()
+        return head, blocks
+
+    upcoming_head, upcoming = split_blocks(lines[upcoming_index + 1:past_index])
+    past_region = lines[past_index + 1:footer_index]
+    while past_region and past_region[-1].strip() == "":
+        past_region.pop()
+
+    # 新しいイベントを足す（URL がページにまだないものだけ）
+    for event in events:
+        if event["url"] in content:
+            continue
+        match = SEMINAR_ENTRY_PATTERN.match(f"- **{event['when']}")
+        if match is None:
+            print(f"Warning: 日付が読めないイベントは追加できません ({event['title']})")
+            continue
+        block = [f"- **{event['when']}** [{event['title']}]({event['url']})"]
+        for paragraph in event.get("description", []):
+            block += ["", f"    {paragraph}"]
+        event_date = date(int(match.group(1)), int(match.group(2)), int(match.group(3)))
+        upcoming.append([event_date, block])
+        print(f"Seminar added: {event['title']}")
+
+    upcoming.sort(key=lambda block: block[0])
+    finished = [block for block in upcoming if block[0] < today]
+    remaining = [block for block in upcoming if block[0] >= today]
+    for block in finished:
+        print(f"Seminar moved to past: {block[1][0][:80]}")
+
+    def join_blocks(blocks):
+        out = []
+        for block in blocks:
+            out += block[1] + [""]
+        return out
+
+    while upcoming_head and upcoming_head[-1].strip() == "":
+        upcoming_head.pop()
+    new_lines = (
+        lines[:upcoming_index + 1]
+        + upcoming_head + [""] + join_blocks(remaining)
+        + [SEMINAR_PAST_HEADING]
+        + past_region + [""] + join_blocks(finished)
+        + lines[footer_index:]
+    )
+    new_content = "\n".join(new_lines)
+    if finished or len(remaining) + len(finished) != len(split_blocks(lines[upcoming_index + 1:past_index])[1]):
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(new_content)
+        return True
+    return False
+
+
 def report_unassigned(pages, assignments, article_stats):
     """まとめページにも assignments.json にもない最近の記事を報告する"""
     listed = set()
@@ -526,6 +636,7 @@ def main():
 
     # 3. 見出しを用意し、対応表のとおりに記事を配置する
     pages = load_pages()
+    rename_sections(pages, config.get("renames", []))
     ensure_sections(pages, config.get("sections", []))
     changed = apply_assignments(pages, assignments, article_stats)
     print(f"Changed entries: {changed}")
@@ -541,6 +652,10 @@ def main():
 
     # 古くなった記事の冒頭に注記を入れる
     changed_articles = apply_article_notes(load_json(NOTES_FILE, {}))
+    # セミナー・ハンズオンまとめページを更新する
+    if update_seminar_page(load_json(SEMINAR_EVENTS_FILE, [])):
+        changed_articles.append(SEMINAR_FILE[:-3])
+
     with open(CHANGED_ARTICLES_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(changed_articles) + ("\n" if changed_articles else ""))
     print(f"Articles with new or updated notes: {len(changed_articles)}")
