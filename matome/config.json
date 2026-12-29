@@ -72,5 +72,207 @@
    "heading": "## Genie Code",
    "before": "# Databricks Apps"
   }
- ]
+ ],
+ "terms": [
+  {
+   "old": "Delta Live Tables (DLT)",
+   "new": "Lakeflow Spark 宣言型パイプライン (SDP)",
+   "where": "その2「DLT(Delta Live Tables)」「Lakeflow」"
+  },
+  {
+   "old": "Databricks Jobs、ワークフロー",
+   "new": "Lakeflow Jobs",
+   "where": "その1「Databricksにおけるジョブ管理」、その2「Lakeflow」"
+  },
+  {
+   "old": "Databricks Asset Bundles (DAB)",
+   "new": "Declarative Automation Bundles (宣言型自動化バンドル)",
+   "where": "その2「DatabricksにおけるCI/CD」"
+  },
+  {
+   "old": "Databricks Community Edition",
+   "new": "Databricks Free Edition",
+   "where": "その1「Databricks Free Edition」"
+  },
+  {
+   "old": "Databricksアシスタント",
+   "new": "Genie Code",
+   "where": "その1「Databricksアシスタント」、その4「Genie Code」"
+  },
+  {
+   "old": "Databricks One",
+   "new": "Genie One",
+   "where": "その4「Databricks One」「Genie One」"
+  },
+  {
+   "old": "Genie スペース",
+   "new": "Genie Agent",
+   "where": "その4「Databricks AI/BI」「Genie Agent」"
+  },
+  {
+   "old": "Genie Ontology",
+   "new": "Unity Ontology",
+   "where": "その2「Unity Catalog」"
+  },
+  {
+   "old": "Mosaic AI Vector Search",
+   "new": "Databricks AI Search",
+   "where": "その4「Mosaic AI」"
+  },
+  {
+   "old": "AI Gateway、Unity AI Gateway",
+   "new": "Unity Gateway",
+   "where": "その4「Unity Gateway」"
+  }
+ ],
+ "section_notes": {
+  "matome1": {
+   "# Databricksイベント": [
+    "Data + AI Summit や Data + AI World Tour など、Databricks のイベントで発表された内容や参加レポートの記事です。"
+   ],
+   "# 登壇・コミュニティ": [
+    "自分の登壇の報告、ユーザー会 JEDAI やもくもく会の開催レポート、アドベントカレンダーの記事です。"
+   ],
+   "# 振り返り・見解": [
+    "年ごとの振り返りや、製品の歴史、生成 AI との向き合い方についての考えを書いた記事です。"
+   ],
+   "# Databricksチュートリアル": [
+    "Databricks を初めて使う方が、手を動かしながら一通りの操作を学べる記事です。"
+   ],
+   "# Databricks学習コンテンツ": [
+    "学習の進め方のガイド、資格試験の体験記、トレーニング資料の記事です。"
+   ],
+   "## Databricks Free Edition": [
+    "名称の変遷: 以前の無料版は Databricks Community Edition でした。現在は Databricks Free Edition です。"
+   ],
+   "# Databricksのアーキテクチャ": [
+    "Databricks がどのような構成で動いているかを説明している記事です。"
+   ],
+   "# Databricksの導入": [
+    "アカウントやワークスペースの作成、クラウドごとのセットアップ、管理者が最初に行う設定の記事です。"
+   ],
+   "# Databricksのセキュリティ": [
+    "認証、ネットワーク、暗号化、監査ログなど、Databricks を安全に使うための記事です。"
+   ],
+   "# Databricksワークスペース": [
+    "ワークスペースの画面の使い方、ファイルやフォルダの管理、設定の記事です。"
+   ],
+   "# Databricksアシスタント": [
+    "ノートブックや SQL エディタでコードの生成や修正を手伝う AI アシスタントの記事です。",
+    "名称の変遷: Databricksアシスタントは2026年3月に Genie Code になりました。それ以降の記事は、その4の「Genie Code」にあります。"
+   ],
+   "# Databricksにおけるテーブル・データベース": [
+    "テーブル、ビュー、データベース (スキーマ) の作成と管理の記事です。"
+   ],
+   "# Databricksにおけるファイルシステム": [
+    "DBFS、ワークスペースファイル、ボリュームなど、ファイルの置き場所と扱い方の記事です。"
+   ],
+   "# Databricksノートブック": [
+    "ノートブックの機能、便利な操作、可視化、デバッグの記事です。"
+   ],
+   "# Databricksクラスター": [
+    "クラスター (コンピュート) の種類、設定、サイジング、サーバーレスの記事です。"
+   ],
+   "# Databricksにおけるジョブ管理": [
+    "ノートブックやパイプラインを定期実行するジョブの記事です。",
+    "名称の変遷: Databricks Jobs、Databricksワークフローは、現在 Lakeflow Jobs と呼ばれています。"
+   ],
+   "# Databricksにおけるライブラリ管理": [
+    "Python などのライブラリをノートブックやクラスターにインストールする方法の記事です。"
+   ],
+   "# Databricksにおける最適化とパフォーマンスの推奨事項": [
+    "処理を速く、安くするための設定や書き方の記事です。"
+   ],
+   "# Databricksにおけるデータエンジニアリング": [
+    "データの取り込みから加工までのパイプラインを作る考え方の記事です。個別の機能の記事は、その2の「Lakeflow」「Delta Lake」「Apache Spark」にあります。"
+   ]
+  },
+  "matome2": {
+   "# Databricksのベストプラクティス": [
+    "ワークスペースの設計、権限、運用、コスト管理について、推奨される進め方をまとめた記事です。"
+   ],
+   "# Databricksにおけるゲノム解析": [
+    "Glow などを使ってゲノムデータを分析する記事です。"
+   ],
+   "# DatabricksにおけるCI/CD": [
+    "Git 連携、テスト、環境ごとのデプロイを自動化する記事です。",
+    "名称の変遷: Databricks Asset Bundles (DAB、Databricksアセットバンドル) は、2026年3月に Declarative Automation Bundles (宣言型自動化バンドル) になりました。"
+   ],
+   "# Databricksにおける地理空間情報分析": [
+    "位置情報や地図データを分析する記事です。"
+   ],
+   "# Apache Spark": [
+    "Databricks の処理エンジンである Apache Spark の使い方、仕組み、チューニングの記事です。"
+   ],
+   "## DatabricksとSpark UIで学ぶSparkのパーティション": [
+    "Spark UI を見ながら、Spark がデータをどう分割して処理するかを学ぶ連載です。"
+   ],
+   "# Unity Catalog": [
+    "名称の変遷: Genie Ontology は2026年12月に Unity Ontology になりました。"
+   ],
+   "# Lakeflow": [
+    "名称の変遷: Delta Live Tables (DLT) と Databricks Jobs は Lakeflow に取り込まれ、Lakeflow Spark 宣言型パイプライン (SDP)、Lakeflow Jobs になりました。DLT の頃の記事は、次の「DLT(Delta Live Tables)」にあります。"
+   ],
+   "# DLT(Delta Live Tables)": [
+    "名称の変遷: Delta Live Tables (DLT) → Lakeflow 宣言型パイプライン (2025年6月) → Lakeflow Spark 宣言型パイプライン (SDP)。この見出しには DLT の頃の記事を置いています。現在の名称になってからの記事は「Lakeflow」にあります。"
+   ],
+   "# Databricksクリーンルーム": [
+    "生データを見せ合わずに、複数の組織でデータを突き合わせて分析するクリーンルームの記事です。"
+   ]
+  },
+  "matome3": {
+   "# Databricksにおける自然言語処理(NLP)": [
+    "テキストの分類や固有表現の抽出など、生成 AI が広まる前からの自然言語処理の記事です。"
+   ],
+   "# Databricksにおける生成AI、大規模言語モデル(LLM)": [
+    "LLM の呼び出し、RAG、基盤モデル API、モデルのファインチューニングなど、生成 AI 全般の記事です。エージェント、MLflow、Unity Gateway、Genie の記事は、その4にあります。"
+   ],
+   "# AI関数": [
+    "ai_query、ai_embed、ai_decide など、SQL から LLM を呼び出す AI 関数の記事です。"
+   ]
+  },
+  "matome4": {
+   "# DatabricksにおけるAIエージェント開発": [
+    "ツールを使って自律的に動く AI エージェントの作り方、MCP、デプロイ、評価の記事です。"
+   ],
+   "# Omnigent・ハーネス": [
+    "コーディングエージェントを動かすしくみであるハーネスと、複数のハーネスを束ねる Databricks 発の OSS「Omnigent」の記事です。"
+   ],
+   "# LLMジャッジ": [
+    "LLM に回答の良し悪しを判定させる LLM ジャッジの作り方、人のラベルとの突き合わせ、使い分けの記事です。判定モデルの Jev もここに入れています。"
+   ],
+   "# Unity Gateway": [
+    "モデルの呼び出し、MCP、コーディングエージェントの利用を1か所で管理する Unity Gateway の記事です。",
+    "名称の変遷: AI Gateway (Mosaic AI Gateway) → Unity AI Gateway → Unity Gateway。"
+   ],
+   "# Mosaic AI": [
+    "名称の変遷: Mosaic AI Vector Search は、現在 Databricks AI Search と呼ばれています。"
+   ],
+   "# Databricks One": [
+    "名称の変遷: Databricks One は2026年4月に Genie に改称されました。2026年6月以降のビジネスユーザー向けの入口は Genie One です。新しい記事は「Genie One」にあります。"
+   ],
+   "# Genie": [
+    "自然言語でデータに質問できる Genie の全体像と、小見出しに入らない機能 (ZeroOps など) の記事です。",
+    "名称の変遷は「[新Genieの発表を受けて、Genieファミリーの変遷と構成、今後の方向性を整理する](https://qiita.com/taka_yayoi/items/49129c0d657364f3bd04)」にまとめています。2026年5月までの Genie の記事は「Databricks AI/BI」にあります。"
+   ],
+   "## Genie Agent": [
+    "部門やチームが、データ、ファイル、指示をまとめて作るドメイン専用のエージェントの記事です。",
+    "名称の変遷: Genie スペースは2026年6月に Genie Agent になりました。"
+   ],
+   "## Genie One": [
+    "ビジネスユーザーが Genie と仕事をする入口である Genie One の記事です。",
+    "名称の変遷: Databricks One → Genie (2026年4月) → Genie One (2026年6月)。"
+   ],
+   "## Genie Code": [
+    "データエンジニアやデータサイエンティスト向けのエージェント Genie Code と、Genie Code CLI の記事です。",
+    "名称の変遷: Databricksアシスタントは2026年3月に Genie Code になりました。それより前の記事は、その1の「Databricksアシスタント」にあります。"
+   ],
+   "# Databricks Apps": [
+    "Databricks の上で Web アプリを動かす Databricks Apps の記事です。"
+   ],
+   "# Databricks AI/BI": [
+    "AI/BI ダッシュボードと、2026年5月までの Genie (Genie スペース) の記事です。2026年6月以降の Genie の記事は「Genie」にあります。"
+   ]
+  }
+ }
 }

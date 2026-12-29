@@ -6,6 +6,8 @@ Databricks記事のまとめページ(その1〜その4)に、記事をどの見
 
 - `assignments.json`: 記事ID → ページと見出しの対応表。`scripts/update_matome.py` がこのとおりに4ページを直す
 - `config.json`: 新しく作る見出し (`sections`) と、4ページの冒頭に出す「定期的に更新しているページ」の枠 (`quick_links`)
+  - `terms`: 4ページの冒頭に出す「名称が変わった製品・機能」の表
+  - `section_notes`: 見出しの直後に出す説明文と名称の変遷。引用 (`>`) の形で書き出される。見出しの直後にある引用はスクリプトが毎回書き直すので、文を直すときは `config.json` を編集する
 
 ## assignments.json の書き方
 

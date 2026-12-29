@@ -11,7 +11,8 @@ matome/assignments.json (記事ID → ページと見出し) に書かれてお�
 2. matome/config.json にある見出しがページになければ作る
 3. matome/assignments.json のとおりに記事の行を追加・移動・削除する
 4. 冒頭の「定期的に更新しているページ」の枠を書き出す
-5. 人気マーカーを更新する
+5. 冒頭の「名称が変わった製品・機能」の表と、見出しごとの説明文を書き出す
+6. 人気マーカーを更新する
 """
 import os
 import re
@@ -55,6 +56,7 @@ STAR_THRESHOLD_VIEWS = 5000
 UNASSIGNED_WINDOW_DAYS = 120
 
 QUICK_LINKS_TITLE = "**定期的に更新しているページ**"
+TERMS_SUMMARY = "<details><summary>名称が変わった製品・機能</summary>"
 HEADING_PATTERN = re.compile(r"^#{1,3} ")
 ENTRY_DATE_PATTERN = re.compile(r"^- \[(\d{4}-\d{2}-\d{2})\]")
 ENTRY_ID_PATTERN = re.compile(r"https://qiita\.com/taka_yayoi/items/([a-f0-9]+)\)")
@@ -296,6 +298,72 @@ def update_quick_links(pages, quick_links):
         lines[position + 1:position + 1] = [""] + block
 
 
+def update_terms(pages, terms):
+    """冒頭の「名称が変わった製品・機能」の表を書き出す"""
+    if not terms:
+        return
+
+    block = [TERMS_SUMMARY, "", "| 以前の名称 | 現在の名称 | 記事のある見出し |", "|---|---|---|"]
+    for term in terms:
+        block.append(f"| {term['old']} | {term['new']} | {term['where']} |")
+    block += ["", "</details>"]
+
+    for key, lines in pages.items():
+        # 既存の表を消す
+        if TERMS_SUMMARY in lines:
+            start = lines.index(TERMS_SUMMARY)
+            end = start
+            while end < len(lines) and lines[end].strip() != "</details>":
+                end += 1
+            del lines[start:end + 1]
+            if start < len(lines) and lines[start].strip() == "":
+                del lines[start]
+
+        # 「定期的に更新しているページ」の枠の直後に入れる
+        if QUICK_LINKS_TITLE not in lines:
+            print(f"Warning: {key} に定期更新ページの枠がないため、名称の表を入れられません")
+            continue
+        position = lines.index(QUICK_LINKS_TITLE)
+        while position < len(lines) and lines[position].strip() != ":::":
+            position += 1
+        lines[position + 1:position + 1] = [""] + block
+
+
+def update_section_notes(pages, section_notes):
+    """見出しの直後に、説明文と名称の変遷を引用の形で書き出す。
+
+    見出しの直後 (空行をはさんだ次) にある引用 (> で始まる行) は
+    このスクリプトが管理する。もとからある説明文には触らない。
+    """
+    for key, notes in section_notes.items():
+        lines = pages.get(key)
+        if lines is None:
+            continue
+        for heading, note_lines in notes.items():
+            index = find_heading(lines, heading)
+            if index is None:
+                print(f"Warning: 見出し '{heading}' が {key} にないため、説明文を入れられません")
+                continue
+
+            # 既存の引用を消す
+            start = index + 1
+            if start < len(lines) and lines[start].strip() == "":
+                start += 1
+            end = start
+            while end < len(lines) and lines[end].startswith(">"):
+                end += 1
+            if end > start:
+                del lines[start:end]
+                if start < len(lines) and lines[start].strip() == "":
+                    del lines[start]
+
+            block = [f"> {text}" for text in note_lines]
+            if index + 1 < len(lines) and lines[index + 1].strip() == "":
+                lines[index + 2:index + 2] = block + [""]
+            else:
+                lines[index + 1:index + 1] = [""] + block + [""]
+
+
 def report_unassigned(pages, assignments, article_stats):
     """まとめページにも assignments.json にもない最近の記事を報告する"""
     listed = set()
@@ -385,12 +453,16 @@ def main():
 
     # 4. 定期的に更新しているページの枠を書き出す
     update_quick_links(pages, config.get("quick_links", []))
+
+    # 5. 名称の表と、見出しごとの説明文を書き出す
+    update_terms(pages, config.get("terms", []))
+    update_section_notes(pages, config.get("section_notes", {}))
     save_pages(pages)
 
-    # 5. 対応表にない最近の記事を報告する
+    # 6. 対応表にない最近の記事を報告する
     report_unassigned(pages, assignments, article_stats)
 
-    # 6. 人気マーカーを更新
+    # 7. 人気マーカーを更新
     print("Updating popularity markers...")
     update_popularity_markers(article_stats)
 
