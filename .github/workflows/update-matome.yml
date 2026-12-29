@@ -60,16 +60,13 @@ jobs:
         env:
           QIITA_TOKEN: ${{ secrets.QIITA_TOKEN }}
         run: |
-          npx qiita publish c6907e2b861cb1070f4d --force || true
-          npx qiita publish 68fc3d67880d2dcb32bb --force || true
-          npx qiita publish 6a39a3fc5d24780b09a0 --force || true
-          npx qiita publish 51498e315d95692b243a --force || true
-          # 冒頭に注記を入れた記事を公開する
+          # qiita publish は実行のたびに全記事を Qiita と同期するので、1回の実行にまとめる
+          targets="c6907e2b861cb1070f4d 68fc3d67880d2dcb32bb 6a39a3fc5d24780b09a0 51498e315d95692b243a"
+          # 冒頭に注記を入れた記事も一緒に公開する
           if [ -s /tmp/changed_articles.txt ]; then
-            while read -r basename; do
-              npx qiita publish "$basename" --force || true
-            done < /tmp/changed_articles.txt
+            targets="$targets $(tr '\n' ' ' < /tmp/changed_articles.txt)"
           fi
+          npx qiita publish $targets --force || true
 
       - name: Commit and push changes
         run: |

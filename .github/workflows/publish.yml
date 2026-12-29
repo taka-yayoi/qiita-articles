@@ -9,6 +9,9 @@ on:
     # まとめページの対応表だけの push は update-matome.yml が処理する
     paths-ignore:
       - 'matome/**'
+      # スクリプトやワークフローだけの変更では記事を公開しない
+      - 'scripts/**'
+      - '.github/**'
   workflow_dispatch:
 
 permissions:
