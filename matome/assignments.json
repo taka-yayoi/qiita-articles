@@ -1637,6 +1637,12 @@
   "date": "2026-02-04",
   "title": "Databricks Lakeflow SDPのQ&A集"
  },
+ "9fd0176dca136264a8b5": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2026-02-04",
+  "title": "Databricks Japanユーザー会JEDAIもくもく会まとめページ"
+ },
  "caa39287c32d62e569da": {
   "page": "matome4",
   "section": "# Databricks Apps",
@@ -1852,5 +1858,557 @@
   "section": "# MLflow",
   "date": "2026-01-01",
   "title": "Databricksにおけるユーザーと環境のトレースと分析"
+ },
+ "e642ffb8a3460dcefe34": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2025-12-27",
+  "title": "Databricksアドベントカレンダー2025の振り返り"
+ },
+ "307ef99a386051e27b78": {
+  "page": "matome1",
+  "section": "# 振り返り・見解",
+  "date": "2025-12-26",
+  "title": "Databricksの投稿記事から見る2025年の振り返り"
+ },
+ "ba57541c3b9dcafab506": {
+  "page": "matome4",
+  "section": "# DatabricksにおけるAIエージェント開発",
+  "date": "2025-12-24",
+  "title": "Databricksエージェントエンドポイント+マネージドMCPによる本番運用レベルのデータチャットbotの構築"
+ },
+ "96f04b748e1ca6b0e20f": {
+  "page": "matome2",
+  "section": "# Unity Catalog",
+  "date": "2025-12-18",
+  "title": "SQLを知らなくても正しい数字が手に入る：Databricksのメトリクスビューで実現するセルフサービスBI"
+ },
+ "12f56f42700ff8641004": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2025-12-11",
+  "title": "DatabricksのAI関数ai_parse_documentのデバッグ"
+ },
+ "c2c6adca40870f158c2d": {
+  "page": "matome2",
+  "section": "# Unity Catalog",
+  "date": "2025-11-25",
+  "title": "Databricks Unity Catalogの進化の歴史：Hiveメタストア時代から現在まで"
+ },
+ "b975cd6832fb94e787a5": {
+  "page": "matome1",
+  "section": "# Databricksにおけるジョブ管理",
+  "date": "2025-11-24",
+  "title": "Lakeflowジョブ入門：15分で始めるDatabricksのワークフロー自動化"
+ },
+ "b687ffc1a8901839e46b": {
+  "page": "matome2",
+  "section": "# Apache Spark",
+  "date": "2025-11-22",
+  "title": "pandas経験者のためのApache Spark完全学習ガイド：ステップバイステップでSparkをマスター"
+ },
+ "1fe076a0f87a7442d39a": {
+  "page": "matome1",
+  "section": "# Databricks学習コンテンツ",
+  "date": "2025-11-21",
+  "title": "Databricks初心者のための完全学習ガイド：生成AI時代のデータ分析・機械学習・LLM入門"
+ },
+ "7df5147e501deb62b6f9": {
+  "page": "matome4",
+  "section": "# DatabricksにおけるAIエージェント開発",
+  "date": "2025-11-18",
+  "title": "5つの簡単なステップでAIアプリを構築する(しない)方法"
+ },
+ "c0788e77b12437454b93": {
+  "page": "matome1",
+  "section": "# 振り返り・見解",
+  "date": "2025-11-16",
+  "title": "Databricksに入社して5年目の振り返り"
+ },
+ "8b57fc93d525be94f4f8": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2025-11-13",
+  "title": "DatabricksによるClaude Codeのトレース"
+ },
+ "ae47e1953cbfc886d113": {
+  "page": "matome1",
+  "section": "## Databricks Free Edition",
+  "date": "2025-11-11",
+  "title": "Databricks Free Edition HackathonのつもりでNetflixデータを分析してみる"
+ },
+ "f27a44aad1f17d2a8080": {
+  "page": "matome3",
+  "section": "# Databricksにおける機械学習",
+  "date": "2025-11-05",
+  "title": "DatabricksにおけるALSを用いたレコメンデーション"
+ },
+ "a006ed18c5acf0846479": {
+  "page": "matome3",
+  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "date": "2025-11-03",
+  "title": "DatabricksでMAGIを実装してみる"
+ },
+ "1da43cb2c9220867c2df": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2025-10-07",
+  "title": "Databricksのai_parse_documentと構造化出力で非構造化データを構造化データに"
+ },
+ "abb0af7f65e73ff7926c": {
+  "page": "matome3",
+  "section": "# Databricksにおける機械学習",
+  "date": "2025-10-03",
+  "title": "DatabricksサーバレスGPUコンピュートを用いた物体検知モデルのファインチューニング"
+ },
+ "5c0c38bddd2ab9fcebaa": {
+  "page": "matome4",
+  "section": "# DatabricksにおけるAIエージェント開発",
+  "date": "2025-09-26",
+  "title": "Databricks Lakebaseを用いたステートフルAIエージェント"
+ },
+ "eccca7dcba6ace27505f": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2025-08-29",
+  "title": "洞察の解放: Databricks AI関数を用いた品質と信頼性のベストプラクティス"
+ },
+ "519a4b789d08290120fd": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2025-07-26",
+  "title": "AWS/Azure東京リージョンでDatabricksのai_parse_document関数が使えるようになりました！"
+ },
+ "ec76c5323753a86341fa": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2025-07-19",
+  "title": "[Databricksユーザー会レポート] Data + AI Summit 2025をみんなで振り返ろう！"
+ },
+ "2fea1a7a79a62762f9a8": {
+  "page": "matome3",
+  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "date": "2025-07-16",
+  "title": "DatabricksでGoogle Gemma 3 12Bが利用できるようになりました！"
+ },
+ "1cf44c51be709058ff80": {
+  "page": "matome1",
+  "section": "# Databricks学習コンテンツ",
+  "date": "2025-07-14",
+  "title": "Databricks体験型学習アプリ"
+ },
+ "e238973c848b7115af61": {
+  "page": "matome1",
+  "section": "# Databricksにおけるジョブ管理",
+  "date": "2025-07-08",
+  "title": "Databricksの新たなLakeflowジョブUI"
+ },
+ "3708e5b7520f3f73f199": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2025-06-26",
+  "title": "Databricksのai_parse_document関数"
+ },
+ "5dcd6381f06fb304a0b2": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2025-05-18",
+  "title": "AI関数によるデータエンジニア向けファジーマッチングのバッチ処理"
+ },
+ "e812a528d86a27ef2784": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2025-04-27",
+  "title": "Databricksユーザー会JEDAI in Osaka 2025 春"
+ },
+ "aa6b05d4017d9778a1f8": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2025-04-21",
+  "title": "Databricksのai_query関数の基礎から高度な使い方"
+ },
+ "7a8f2953446918d126c4": {
+  "page": "matome3",
+  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "date": "2025-04-06",
+  "title": "DatabricksにMeta Llama 4がやってきました！"
+ },
+ "8ebc58c04f7889438eb1": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2025-03-27",
+  "title": "MLflow Community Meetup 3/26のまとめ"
+ },
+ "6f002cdb081e4edf93a6": {
+  "page": "matome4",
+  "section": "# Unity Gateway",
+  "date": "2025-03-24",
+  "title": "Databricks Mosaic AI Gatewayによる生成AIのガバナンス"
+ },
+ "bcc29b31016dcc8ef528": {
+  "page": "matome4",
+  "section": "# Databricks Feature Store",
+  "date": "2025-03-05",
+  "title": "Databricks Unity Catalogにおける特徴量エンジニアリングの高度なサンプル"
+ },
+ "5eed8e7ad88df0938e62": {
+  "page": "matome2",
+  "section": "# Unity Catalog",
+  "date": "2025-01-22",
+  "title": "Databricksの予測的最適化システムテーブルの活用"
+ },
+ "d9174c1598bdee130fb8": {
+  "page": "matome1",
+  "section": "# Databricksにおけるジョブ管理",
+  "date": "2025-01-20",
+  "title": "Databricksジョブ監視ダッシュボード"
+ },
+ "28121d8972a04905f44d": {
+  "page": "matome1",
+  "section": "# 振り返り・見解",
+  "date": "2024-12-27",
+  "title": "Databricksの投稿記事から見る2024年の振り返り"
+ },
+ "c7a84a375aee8a48a291": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2024-12-25",
+  "title": "Databricksアドベントカレンダー2024の振り返り"
+ },
+ "ab22865c8fa7920a62af": {
+  "page": "matome3",
+  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "date": "2024-12-18",
+  "title": "[翻訳] 大規模なOpenAI APIのクエリー"
+ },
+ "f6c5d0108c66a3525429": {
+  "page": "matome3",
+  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "date": "2024-12-15",
+  "title": "生成AIを用いたDatabricksリリースノートの翻訳、拡張"
+ },
+ "07f87381bf6b9ab144ab": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2024-11-29",
+  "title": "Databricksアドベントカレンダーの傾向分析"
+ },
+ "e0182ce6724efd76e560": {
+  "page": "matome4",
+  "section": "# Databricks Feature Store",
+  "date": "2024-11-29",
+  "title": "Databricks Unity Catalogにおける特徴量エンジニアリングの基本的なサンプル"
+ },
+ "86d9a3854787ad6f70df": {
+  "page": "matome4",
+  "section": "# Databricks Feature Store",
+  "date": "2024-11-29",
+  "title": "Databricks Unity Catalogにおける特徴量エンジニアリングの高度な例"
+ },
+ "153ac1ecf05e3dc5b3b5": {
+  "page": "matome4",
+  "section": "# Databricks Feature Store",
+  "date": "2024-11-29",
+  "title": "Databricksにおけるオンデマンド特徴量の計算"
+ },
+ "e70843b6795e010f5425": {
+  "page": "matome4",
+  "section": "# DatabricksにおけるLLMOps",
+  "date": "2024-11-07",
+  "title": "DatabricksにおけるLLMOpsのベストプラクティス"
+ },
+ "77879d253540f675036f": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2024-11-03",
+  "title": "Databricksユーザー会イベント - JEDAI in Osaka 2024 "
+ },
+ "00c736d656e0cf8434bb": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2024-10-12",
+  "title": "Databricksのai_query関数を用いたLLMのバッチ推論"
+ },
+ "8f11fd1fdebca515942f": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2024-10-02",
+  "title": "Databricksのvector_search関数"
+ },
+ "9308260d64a3d8b53456": {
+  "page": "matome3",
+  "section": "# Databricksにおける自然言語処理(NLP)",
+  "date": "2024-09-24",
+  "title": "DatabricksでのBERTとPytorch Lightningによる文書分類"
+ },
+ "7ab597d7a49c47d8b990": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2024-09-15",
+  "title": "Databricksのai_forecast関数"
+ },
+ "a59b6c19289df195c709": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2024-09-15",
+  "title": "Databricksのai_forecastによる時系列予測"
+ },
+ "3d922ea3f839ad4e469a": {
+  "page": "matome3",
+  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "date": "2024-09-13",
+  "title": "[翻訳] OpenAI o1-previewのご紹介"
+ },
+ "7d6e13ebc0200c71babc": {
+  "page": "matome3",
+  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "date": "2024-06-17",
+  "title": "UnstructuredによるPDFからの画像抽出"
+ },
+ "343475d9f48867599f36": {
+  "page": "matome4",
+  "section": "# Databricks AI/BI",
+  "date": "2024-06-07",
+  "title": "DatabricksアカウントコンソールからLakeviewダッシュボードの作成"
+ },
+ "6378214c39d8ddf668d8": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2024-05-20",
+  "title": "MLflowによるRAGのリトリーバ評価のチュートリアル"
+ },
+ "b28a97522422c16a2d63": {
+  "page": "matome4",
+  "section": "# Databricks AI/BI",
+  "date": "2024-05-02",
+  "title": "新たなDatabricksダッシュボードのウォークスルー"
+ },
+ "253095126e81aa6b1ee4": {
+  "page": "matome4",
+  "section": "# Databricks AI/BI",
+  "date": "2024-04-11",
+  "title": "Lakeviewでクイックにダッシュボードを作成"
+ },
+ "5ca55c17e382fce961ef": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2024-03-06",
+  "title": "DatabricksのAI Functionsを活用した顧客レビューの分析"
+ },
+ "9b4a6a2b458959afec7d": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2024-03-02",
+  "title": "Databricks SQLの新たなAI Functions"
+ },
+ "3134a3c9b426f9ab96ee": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2024-03-02",
+  "title": "ai_extract関数によるテキストデータの構造化"
+ },
+ "ce05501edcda0f57b8ae": {
+  "page": "matome1",
+  "section": "# Databricksワークスペース",
+  "date": "2024-02-20",
+  "title": "Databricksのインタフェースでダークモードがサポートされました！"
+ },
+ "a7aafb8585bd3922c947": {
+  "page": "matome1",
+  "section": "# 振り返り・見解",
+  "date": "2023-12-29",
+  "title": "Databricksの投稿記事から見る2023年の振り返り"
+ },
+ "6757f4b3cb82dd5f0670": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2023-12-14",
+  "title": "MLflowによる大規模言語モデルの評価"
+ },
+ "110818e5691be47fd96a": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2023-12-14",
+  "title": "DatabricksでMLflowとLLMを用いたRAGシステムの評価"
+ },
+ "b7ef9ccd64d4dd662aad": {
+  "page": "matome4",
+  "section": "# MLflow",
+  "date": "2023-12-14",
+  "title": "DatabricksでMLflowとLLMを用いたRAGシステムの評価(日本語編)"
+ },
+ "540702b408c02f11e9b4": {
+  "page": "matome4",
+  "section": "# LLMジャッジ",
+  "date": "2023-11-01",
+  "title": "MLflow 2.8における審判としてのLLMの発表、およびRAGアプリケーションにおけるLLM評価のベストプラクティスパート2"
+ },
+ "10106bdc8c39b0582d63": {
+  "page": "matome4",
+  "section": "# DatabricksにおけるLLMOps",
+  "date": "2023-10-28",
+  "title": "DatabricksにおけるLLMOps"
+ },
+ "6ea1b89fa845f9998981": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2023-10-08",
+  "title": "Databricksユーザー会JEDAIのメンバー数を分析する"
+ },
+ "161fe382efad41415198": {
+  "page": "matome4",
+  "section": "# Databricks AI/BI",
+  "date": "2023-10-02",
+  "title": "レイクビューダッシュボードのパブリックプレビューの発表！"
+ },
+ "e146907224aa4b927675": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2023-09-28",
+  "title": "JEDAI勉強会：生成AIとは何か？"
+ },
+ "4175cac499b5629de5a3": {
+  "page": "matome4",
+  "section": "# Databricks AI/BI",
+  "date": "2023-09-23",
+  "title": "DatabricksのLakeviewダッシュボードの作成と共有"
+ },
+ "32afd1566b5bc3bedbec": {
+  "page": "matome4",
+  "section": "# Databricks AI/BI",
+  "date": "2023-09-23",
+  "title": "DatabricksのLakeviewを使ってみる"
+ },
+ "fcf9ab81ad8b27551e8b": {
+  "page": "matome1",
+  "section": "# Databricks学習コンテンツ",
+  "date": "2023-08-02",
+  "title": "Databricks on AWSのマニュアルが日本語に対応しました"
+ },
+ "2603e95169de8de70e62": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2023-07-18",
+  "title": "SQLからLLMを活用できるDatabricksのAI Functionsのウォークスルー"
+ },
+ "55fcd42778e98f435048": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2023-07-11",
+  "title": "Databricksのai_generate_text()とOpenAIを用いた顧客レビュー分析"
+ },
+ "7b23e334a7b0e1e5c01c": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2023-07-10",
+  "title": "SQLからLLMを利用できるDatabricksのai_generate_text()のセットアップと検討事項"
+ },
+ "7759f31341b91bc707f4": {
+  "page": "matome3",
+  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "date": "2023-06-18",
+  "title": "[翻訳] LangChainのSQLDatabaseChain"
+ },
+ "3afeea6edb4f1eb022b4": {
+  "page": "matome3",
+  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "date": "2023-06-06",
+  "title": "Chainlitを試してみる"
+ },
+ "1e04a67f1c0b8b6b9231": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2023-05-24",
+  "title": "SQLからLLMを呼び出すDatabricksのai_generate_text関数"
+ },
+ "e0650e87dc33ded094e7": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2023-05-24",
+  "title": "DatabricksのAI Functionsを使ってみる"
+ },
+ "cc266223c169a59373a6": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2023-05-02",
+  "title": "[勉強会抜粋] とりあえず使えるChatGPT"
+ },
+ "fd4d4ba4cd9b01572a38": {
+  "page": "matome3",
+  "section": "# AI関数",
+  "date": "2023-04-19",
+  "title": "AI Functionsのご紹介：Databricks SQLによる大規模言語モデルのインテグレーション"
+ },
+ "74af579a2bd835a26f3c": {
+  "page": "matome3",
+  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "date": "2023-04-10",
+  "title": "[翻訳] OpenAI APIのテキストコンプリーション"
+ },
+ "3ac9cf3565fb3f389178": {
+  "page": "matome3",
+  "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
+  "date": "2023-03-21",
+  "title": "[翻訳] GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models (後編)"
+ },
+ "69edceb96139ada695e4": {
+  "page": "matome3",
+  "section": "# Databricksにおける自然言語処理(NLP)",
+  "date": "2023-02-21",
+  "title": "Databricks、Delta、トランスフォーマーを用いた迅速なNLP開発"
+ },
+ "0fa40bac6ba306473dc1": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2023-01-09",
+  "title": "Databricksユーザー会(JEDAI)の振り返り"
+ },
+ "598f1929860d794242f7": {
+  "page": "matome1",
+  "section": "# 振り返り・見解",
+  "date": "2022-12-29",
+  "title": "Databricksの投稿記事から見る2022年の振り返り(後編)"
+ },
+ "5ec50a398e6525254c26": {
+  "page": "matome1",
+  "section": "# 振り返り・見解",
+  "date": "2022-12-28",
+  "title": "Databricksの投稿記事から見る2022年の振り返り(前編)"
+ },
+ "0115bc0db7623d13fa10": {
+  "page": "matome1",
+  "section": "# Databricksチュートリアル",
+  "date": "2022-12-03",
+  "title": "Databricksチュートリアル：エンドツーエンドのレイクハウス分析パイプラインの実行"
+ },
+ "739ecba97a35d720a466": {
+  "page": "matome1",
+  "section": "# 登壇・コミュニティ",
+  "date": "2022-11-28",
+  "title": "JEDAI勉強会 第2回: エンドツーエンド・レコメンデーションを学ぼうの準備"
+ },
+ "8f2c4276927f9c66aae6": {
+  "page": "matome1",
+  "section": "# Databricksの導入",
+  "date": "2022-11-19",
+  "title": "Databricks on GCPが東京リージョンでオープンしました！"
+ },
+ "e9e34a418c6acca3ab05": {
+  "page": "matome4",
+  "section": "# Databricks AutoML",
+  "date": "2022-08-17",
+  "title": "Databricks AutoMLのサンプル集"
+ },
+ "05d476c9e8847e4f3487": {
+  "page": "matome1",
+  "section": "# 振り返り・見解",
+  "date": "2022-08-04",
+  "title": "私はなぜDatabricksの記事をアップし続けているのか"
+ },
+ "125231c126a602693610": {
+  "page": "matome1",
+  "section": "# Databricksチュートリアル",
+  "date": "2021-04-12",
+  "title": "Databricksクイックスタートガイド"
  }
 }

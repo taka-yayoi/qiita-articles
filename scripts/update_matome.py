@@ -176,7 +176,8 @@ def find_entries(pages, article_id):
     needle = f"items/{article_id})"
     for key, lines in pages.items():
         for i, line in enumerate(lines):
-            if line.startswith("- [") and needle in line:
+            # 日付つきの記事の行だけを対象にする（冒頭の枠のリンクは対象外）
+            if ENTRY_DATE_PATTERN.match(line) and needle in line:
                 found.append((key, i))
     return found
 
