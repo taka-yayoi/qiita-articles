@@ -274,5 +274,11 @@
     "AI/BI ダッシュボードと、2026年5月までの Genie (Genie スペース) の記事です。2026年6月以降の Genie の記事は「Genie」にあります。"
    ]
   }
+ },
+ "page_index": {
+  "その1": "イベント、登壇・コミュニティ、振り返り・見解、チュートリアル、学習コンテンツ、コンセプト、生成AIクックブック、ユースケース、ソリューションアクセラレータ、導入、セキュリティ、ワークスペース、ノートブック、クラスター、ジョブ管理",
+  "その2": "ツール連携、ベストプラクティス、CI/CD、Apache Spark、Delta Lake、Unity Catalog、Lakebase、Lakeflow、DLT、Delta Sharing、Databricks SQL等",
+  "その3": "機械学習、自然言語処理(NLP)、生成AI/LLM、AI関数",
+  "その4": "AIエージェント、Omnigent・ハーネス、LLMOps、LLMジャッジ、MLflow、Unity Gateway、Mosaic AI、Genie、Databricks Apps、AI/BI、Feature Store、AutoML"
  }
 }

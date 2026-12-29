@@ -302,6 +302,18 @@ def update_quick_links(pages, quick_links):
         lines[position + 1:position + 1] = [""] + block
 
 
+def update_page_index(pages, page_index):
+    """冒頭の「その1〜その4」の案内文を、config.json の内容に合わせる"""
+    if not page_index:
+        return
+    pattern = re.compile(r"^(- \*\*(?:\[)?(その[1-4])(?:（このページ）)?(?:\]\([^)]*\))?\*\* : ).*$")
+    for lines in pages.values():
+        for i, line in enumerate(lines):
+            match = pattern.match(line)
+            if match and match.group(2) in page_index:
+                lines[i] = match.group(1) + page_index[match.group(2)]
+
+
 def update_terms(pages, terms):
     """冒頭の「名称が変わった製品・機能」の表を書き出す"""
     if not terms:
@@ -522,6 +534,7 @@ def main():
     update_quick_links(pages, config.get("quick_links", []))
 
     # 5. 名称の表と、見出しごとの説明文を書き出す
+    update_page_index(pages, config.get("page_index", {}))
     update_terms(pages, config.get("terms", []))
     update_section_notes(pages, config.get("section_notes", {}))
     save_pages(pages)

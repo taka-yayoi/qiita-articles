@@ -2009,6 +2009,12 @@
   "date": "2025-06-26",
   "title": "Databricksのai_parse_document関数"
  },
+ "c75be35e17861c926d0c": {
+  "page": "matome2",
+  "section": "# Databricks SQL",
+  "date": "2025-05-27",
+  "title": "Databricksランタイム17.0における再起的クエリーのサポート"
+ },
  "5dcd6381f06fb304a0b2": {
   "page": "matome3",
   "section": "# AI関数",
@@ -2062,6 +2068,12 @@
   "section": "# Databricksにおけるジョブ管理",
   "date": "2025-01-20",
   "title": "Databricksジョブ監視ダッシュボード"
+ },
+ "83a97ab6ed1cb2eeab35": {
+  "page": "matome2",
+  "section": "# Databricks SQL",
+  "date": "2025-01-06",
+  "title": "Databricksランタイム16.1で導入された新たなSQL関数"
  },
  "28121d8972a04905f44d": {
   "page": "matome1",
@@ -2135,11 +2147,23 @@
   "date": "2024-10-02",
   "title": "Databricksのvector_search関数"
  },
+ "080ff1d1a0430e9fb3a0": {
+  "page": "matome3",
+  "section": "# Databricksにおける機械学習",
+  "date": "2024-09-25",
+  "title": "Ray on Databricksによるビンパッキングの最適化"
+ },
  "9308260d64a3d8b53456": {
   "page": "matome3",
   "section": "# Databricksにおける自然言語処理(NLP)",
   "date": "2024-09-24",
   "title": "DatabricksでのBERTとPytorch Lightningによる文書分類"
+ },
+ "c49b942690a804298d5e": {
+  "page": "matome3",
+  "section": "# Databricksにおける機械学習",
+  "date": "2024-09-24",
+  "title": "箱の中を考える：Ray on Databricksによるビンパッキング問題の解決"
  },
  "7ab597d7a49c47d8b990": {
   "page": "matome3",
@@ -2171,6 +2195,18 @@
   "date": "2024-06-07",
   "title": "DatabricksアカウントコンソールからLakeviewダッシュボードの作成"
  },
+ "8348ce94b7b9134966a7": {
+  "page": "matome3",
+  "section": "# Databricksにおける機械学習",
+  "date": "2024-06-07",
+  "title": "DatabricksにおけるRay Coreサンプルのウォークスルー(後編)"
+ },
+ "380eb04181b82518f3f6": {
+  "page": "matome3",
+  "section": "# Databricksにおける機械学習",
+  "date": "2024-06-06",
+  "title": "DatabricksにおけるRay Coreサンプルのウォークスルー(前編)"
+ },
  "6378214c39d8ddf668d8": {
   "page": "matome4",
   "section": "# MLflow",
@@ -2182,6 +2218,12 @@
   "section": "# Databricks AI/BI",
   "date": "2024-05-02",
   "title": "新たなDatabricksダッシュボードのウォークスルー"
+ },
+ "cf62b8e840efbc68530d": {
+  "page": "matome3",
+  "section": "# Databricksにおける機械学習",
+  "date": "2024-04-22",
+  "title": "DatabricksにおけるRayサポートがGAになりました"
  },
  "253095126e81aa6b1ee4": {
   "page": "matome4",
@@ -2339,6 +2381,12 @@
   "date": "2023-04-19",
   "title": "AI Functionsのご紹介：Databricks SQLによる大規模言語モデルのインテグレーション"
  },
+ "cbf1e279c9c161b66bf0": {
+  "page": "matome1",
+  "section": "# Databricksにおけるファイルシステム",
+  "date": "2023-04-11",
+  "title": "Databricksにおけるインターネットからのデータのダウンロード"
+ },
  "74af579a2bd835a26f3c": {
   "page": "matome3",
   "section": "# Databricksにおける生成AI、大規模言語モデル(LLM)",
@@ -2356,6 +2404,12 @@
   "section": "# Databricksにおける自然言語処理(NLP)",
   "date": "2023-02-21",
   "title": "Databricks、Delta、トランスフォーマーを用いた迅速なNLP開発"
+ },
+ "d0f872d0d8d9c6b20beb": {
+  "page": "matome1",
+  "section": "# Databricks学習コンテンツ",
+  "date": "2023-02-17",
+  "title": "Databricksのデモを簡単に体験できるdbdemos"
  },
  "0fa40bac6ba306473dc1": {
   "page": "matome1",
@@ -2387,11 +2441,53 @@
   "date": "2022-11-28",
   "title": "JEDAI勉強会 第2回: エンドツーエンド・レコメンデーションを学ぼうの準備"
  },
+ "d58525efa9e19b7b2fa0": {
+  "page": "matome2",
+  "section": "# Delta Lake",
+  "date": "2022-11-21",
+  "title": "Databricksランタイム11.2における取り込み時間クラスタリングのご紹介"
+ },
  "8f2c4276927f9c66aae6": {
   "page": "matome1",
   "section": "# Databricksの導入",
   "date": "2022-11-19",
   "title": "Databricks on GCPが東京リージョンでオープンしました！"
+ },
+ "a195b1fc636a4613852b": {
+  "page": "matome2",
+  "section": "# Apache Spark",
+  "date": "2022-11-12",
+  "title": "GraphFramesを用いたグラフ分析のチュートリアル"
+ },
+ "6d90f8cb8bd661e8e26b": {
+  "page": "matome2",
+  "section": "# Apache Spark",
+  "date": "2022-11-12",
+  "title": "Databricksにおけるグラフ分析"
+ },
+ "0833aaad871c3d7e4af6": {
+  "page": "matome1",
+  "section": "# Databricksにおける最適化とパフォーマンスの推奨事項",
+  "date": "2022-10-04",
+  "title": "DatabricksにおけるBloomフィルターインデックスのノートブックのウォークスルー"
+ },
+ "6efefabe544a25678b40": {
+  "page": "matome2",
+  "section": "# Databricks SQL",
+  "date": "2022-09-22",
+  "title": "Databricksの高階関数"
+ },
+ "f28a9af7a7e06e7722ed": {
+  "page": "matome2",
+  "section": "# Databricks SQL",
+  "date": "2022-09-22",
+  "title": "Databricksにおける高階関数のイントロダクション"
+ },
+ "2a5beabd82fc4aaf2aea": {
+  "page": "matome3",
+  "section": "# Databricksにおける機械学習",
+  "date": "2022-09-16",
+  "title": "時系列解析のためのDatabricks Tempoへのディープダイブ"
  },
  "e9e34a418c6acca3ab05": {
   "page": "matome4",
@@ -2399,11 +2495,65 @@
   "date": "2022-08-17",
   "title": "Databricks AutoMLのサンプル集"
  },
+ "68b2f388ddac0e13e6e1": {
+  "page": "matome1",
+  "section": "# Databricksにおけるファイルシステム",
+  "date": "2022-08-09",
+  "title": "Databricksファイルシステム(DBFS)上のファイルを圧縮してダウンロードする"
+ },
  "05d476c9e8847e4f3487": {
   "page": "matome1",
   "section": "# 振り返り・見解",
   "date": "2022-08-04",
   "title": "私はなぜDatabricksの記事をアップし続けているのか"
+ },
+ "0435dab820dea19df339": {
+  "page": "matome1",
+  "section": "# Databricksにおけるファイルシステム",
+  "date": "2022-07-29",
+  "title": "Databricksにおけるバイナリーファイルの取り扱い"
+ },
+ "87833c1b09f8cde67601": {
+  "page": "matome2",
+  "section": "# Apache Spark",
+  "date": "2022-07-13",
+  "title": "Databricksにおけるsparklyr"
+ },
+ "2739e39b3800ab96957e": {
+  "page": "matome2",
+  "section": "# Apache Spark",
+  "date": "2022-07-12",
+  "title": "DatabricksにおけるSparkRの概要"
+ },
+ "1c02542125bc327282d5": {
+  "page": "matome3",
+  "section": "# Databricksにおける機械学習",
+  "date": "2022-06-14",
+  "title": "Databricks Community Editionで画像データを分析してみる"
+ },
+ "6bdd655310492d473e1e": {
+  "page": "matome2",
+  "section": "# DatabricksにおけるCI/CD",
+  "date": "2022-04-24",
+  "title": "Databricks Reposにおける任意のファイルの取り扱い"
+ },
+ "0197d5c985089255f16a": {
+  "page": "matome1",
+  "section": "# Databricksにおけるファイルシステム",
+  "date": "2021-11-09",
+  "title": "Databricksにおけるzipファイルの取り扱い"
+ },
+ "3594a0105e30aba835e1": {
+  "page": "matome3",
+  "section": "# Databricksにおける機械学習",
+  "date": "2021-06-27",
+  "title": "DatabricksでPyTorchを学ぶ7つの理由"
+ },
+ "41be81691df3f7c8e6bf": {
+  "page": "matome3",
+  "section": "# Databricksにおける機械学習",
+  "date": "2021-05-17",
+  "title": "画像アプリケーションに対するDatabricksリファレンスソリューション"
  },
  "125231c126a602693610": {
   "page": "matome1",
