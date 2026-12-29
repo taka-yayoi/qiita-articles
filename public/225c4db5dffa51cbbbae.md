@@ -3,7 +3,7 @@ title: Databricksにおけるデータオブジェクトのアクセス権管理
 tags:
   - Databricks
 private: false
-updated_at: '2021-07-03T19:51:13+09:00'
+updated_at: '2026-12-29T12:15:42+09:00'
 id: 225c4db5dffa51cbbbae
 organization_url_name: databricks
 slide: false
@@ -11,6 +11,13 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+:::note warn
+この記事は2021年6月時点のドキュメントの翻訳で、Hive メタストアのテーブルアクセスコントロールを説明しています。この仕組みは現在はレガシーの扱いで、権限は Unity Catalog で管理することが推奨されています。現在の内容は次のページをご覧ください。
+
+- [Hive metastore権限とセキュリティ保護対象オブジェクト（レガシー） (Databricksドキュメント)](https://docs.databricks.com/aws/ja/data-governance/table-acls/object-privileges)
+- [Unity Catalogを理解する](https://qiita.com/taka_yayoi/items/9095843d094637625e13)
+:::
+
 [Data object privileges \| Databricks on AWS](https://docs.databricks.com/security/access-control/table-acls/object-privileges.html) [2021/6/21時点]の翻訳です。
 
 Databricksのデータガバナンスモデルによって、Spark SQLからデータへのアクセスに対してプログラムから許可、拒否、無効化することができます。このモデルによって、カタログ、データベース、ビュー、関数のようなオブジェクトに対するセキュアなアクセスコントロールが可能になります。また、任意のクエリーから生成される派生ビューに対してアクセス権を設定することで、きめ細かい(例えばテーブルの特定のサブセットに対して)アクセス権管理が可能になります。DatabricksのSQLクエリーアナライザは、テーブルアクセスコントロールが有効化されたDatabricksクラスターのランタイム、および、すべてのSQLエンドポイントでこれらのアクセスコントロールポリシーを強制します。
