@@ -4,7 +4,7 @@ tags:
   - Databricks
   - UnityCatalog
 private: false
-updated_at: '2022-12-20T17:26:45+09:00'
+updated_at: '2027-01-01T15:08:07+09:00'
 id: 15aede468bdca58ec6a3
 organization_url_name: databricks
 slide: false
@@ -12,6 +12,13 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+:::note info
+**2027年1月追記**
+この記事は2022年12月時点のドキュメントの翻訳です。今の Unity Catalog については、次の記事をご覧ください。
+
+[Databricks の Unity Catalog とは (2027年版): 2022年の記事から変わったもの、変わっていないもの](https://qiita.com/taka_yayoi/items/968e66da95880c07903d)
+:::
+
 [What is Unity Catalog? \| Databricks on AWS](https://docs.databricks.com/data-governance/unity-catalog/index.html) [2022/12/9時点]の翻訳です。
 
 :::note warn
